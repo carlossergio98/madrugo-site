@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Manual do MadruGO</title>
+<meta name="description" content="Como usar o MadruGO: o robô do WhatsApp que anota venda, fiado e pagamento e faz o recibo para o seu cliente.">
+<meta name="theme-color" content="#0E1A3A">
+<link rel="icon" href="../assets/icone-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:ital,wght@0,800;1,800&display=swap" rel="stylesheet">
+<style>
+:root{--noite:#0E1A3A;--aurora:#FFB800;--nascer:#FF6B2C;--dia:#FFF8EC;--tinta:#131A2E;--cinza:#5B6480;--verde:#1FAF6B;--linha:#F0E3CC}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:400 17px/1.65 Inter,system-ui,"PingFang SC","Noto Sans SC",sans-serif;color:var(--tinta);background:var(--dia)}
+a{color:inherit}:focus-visible{outline:3px solid var(--aurora);outline-offset:3px;border-radius:6px}
+header{background:var(--noite);color:#fff}
+.miolo{width:min(860px,100% - 36px);margin-inline:auto}
+.topo{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:20px 0 10px}
+.topo img{height:40px;width:auto}
+.linguas{display:flex;gap:6px}
+.linguas button{font:700 .9rem Inter,sans-serif;color:#fff;background:transparent;border:1.5px solid rgba(255,255,255,.35);border-radius:999px;padding:7px 14px;cursor:pointer}
+.linguas button[aria-pressed=true]{background:var(--aurora);color:var(--noite);border-color:var(--aurora)}
+.capa{padding:26px 0 34px}
+h1,h2,h3{font-family:Montserrat,"PingFang SC","Noto Sans SC",system-ui,sans-serif;font-weight:800;line-height:1.15;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(2rem,6vw,3rem);font-style:italic}
+.capa p{color:#D9DEF0;margin:12px 0 0;max-width:58ch}
+nav.indice{background:#fff;border-bottom:1px solid var(--linha);position:sticky;top:0;z-index:2}
+nav.indice ol{list-style:none;margin:0;padding:10px 0;display:flex;gap:8px;overflow-x:auto}
+nav.indice a{display:block;white-space:nowrap;text-decoration:none;font-weight:600;font-size:.92rem;padding:6px 12px;border-radius:999px;background:var(--dia)}
+main{padding:10px 0 60px}
+section{padding:34px 0 6px;border-bottom:1px solid var(--linha)}
+section:last-of-type{border:0}
+h2{font-size:1.6rem;margin-bottom:12px}
+h3{font-size:1.1rem;margin:22px 0 6px}
+p{margin:8px 0;max-width:68ch}
+ol.passos{padding-left:1.3em}ol.passos li{margin:6px 0}
+.wa{display:flex;flex-direction:column;gap:8px;background:#E9E4DA;border-radius:18px;padding:14px;margin:14px 0;max-width:460px}
+.wa div{max-width:85%;padding:8px 12px;border-radius:12px;font-size:.95rem;line-height:1.45;white-space:pre-line}
+.wa .eu{align-self:flex-end;background:#D7F5C9}
+.wa .robo{align-self:flex-start;background:#fff}
+.wa .robo b{color:var(--noite)}
+.dica{background:#fff;border:1px solid var(--linha);border-left:5px solid var(--aurora);border-radius:12px;padding:12px 16px;margin:14px 0}
+.alerta{border-left-color:var(--nascer)}
+code{font:600 .95em Inter,sans-serif;background:#fff;border:1px solid var(--linha);border-radius:6px;padding:1px 6px}
+table{border-collapse:collapse;width:100%;margin:10px 0;background:#fff;border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--linha);font-size:.95rem;vertical-align:top}
+th{background:var(--noite);color:#fff;font-weight:600}
+footer{background:var(--noite);color:#AEB7D6;padding:26px 0;font-size:.9rem}
+[data-l]{display:none}
+html[lang=pt-BR] [data-l=pt],html[lang=es] [data-l=es],html[lang=zh-CN] [data-l=zh]{display:revert}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="miolo topo">
+    <a href="/" aria-label="MadruGO"><img src="../assets/madrugo-logo-claro.svg" alt="MadruGO" width="185" height="40"></a>
+    <div class="linguas" role="group" aria-label="Língua · Idioma · 语言">
+      <button type="button" data-set="pt" aria-pressed="true">PT</button>
+      <button type="button" data-set="es" aria-pressed="false">ES</button>
+      <button type="button" data-set="zh" aria-pressed="false">中文</button>
+    </div>
+  </div>
+  <div class="miolo capa">
+    <h1><span data-l="pt">Manual do MadruGO</span><span data-l="es">Manual de MadruGO</span><span data-l="zh">MadruGO 使用说明</span></h1>
+    <p data-l="pt">Tudo o que você precisa pra anotar venda, fiado e pagamento pelo WhatsApp e mandar o recibo pro seu cliente.</p>
+    <p data-l="es">Todo lo que necesitas para anotar ventas, fiado y pagos por WhatsApp y mandarle el recibo a tu cliente.</p>
+    <p data-l="zh">通过 WhatsApp 记录销售、赊账和收款，并把收据发给客户——你需要知道的都在这里。</p>
+  </div>
+</header>
+
+<nav class="indice" aria-label="Índice">
+  <div class="miolo"><ol>
+    <li><a href="#comecar"><span data-l="pt">Começar</span><span data-l="es">Empezar</span><span data-l="zh">开始</span></a></li>
+    <li><a href="#vender"><span data-l="pt">Anotar venda</span><span data-l="es">Anotar venta</span><span data-l="zh">记录销售</span></a></li>
+    <li><a href="#pagar"><span data-l="pt">Pagamento</span><span data-l="es">Pago</span><span data-l="zh">收款</span></a></li>
+    <li><a href="#corrigir"><span data-l="pt">Corrigir</span><span data-l="es">Corregir</span><span data-l="zh">修改</span></a></li>
+    <li><a href="#consultar"><span data-l="pt">Perguntar</span><span data-l="es">Consultar</span><span data-l="zh">查询</span></a></li>
+    <li><a href="#recibo"><span data-l="pt">Recibo</span><span data-l="es">Recibo</span><span data-l="zh">收据</span></a></li>
+    <li><a href="#relatorio"><span data-l="pt">Relatório</span><span data-l="es">Reporte</span><span data-l="zh">报表</span></a></li>
+    <li><a href="#pin"><span data-l="pt">PIN</span><span data-l="es">PIN</span><span data-l="zh">密码</span></a></li>
+    <li><a href="#computador"><span data-l="pt">Computador</span><span data-l="es">Computadora</span><span data-l="zh">电脑</span></a></li>
+  </ol></div>
+</nav>
+
+<main class="miolo">
+
+<section id="comecar">
+  <h2><span data-l="pt">1. Começar</span><span data-l="es">1. Empezar</span><span data-l="zh">1. 开始使用</span></h2>
+  <div data-l="pt">
+    <p>Salve o número do MadruGO no seu celular e mande um <b>oi</b> no WhatsApp. O cadastro leva um minuto:</p>
+    <ol class="passos"><li>Escolha a língua: <b>1</b> português, <b>2</b> espanhol, <b>3</b> chinês.</li><li>Diga o que você vende: bolsas, estojos, papelaria e brinquedos, roupas ou outra coisa.</li><li>Mande o nome da sua fábrica ou loja.</li><li>Crie um <b>PIN de 4 números</b> (ex.: 4827). Ele protege seus dados.</li></ol>
+    <div class="dica">Pronto: o seu número de WhatsApp é a sua conta. Não tem senha pra decorar além do PIN.</div>
+  </div>
+  <div data-l="es">
+    <p>Guarda el número de MadruGO en tu celular y mándale un <b>hola</b> por WhatsApp. El registro toma un minuto:</p>
+    <ol class="passos"><li>Elige el idioma: <b>1</b> portugués, <b>2</b> español, <b>3</b> chino.</li><li>Di qué vendes: bolsos, cartucheras, papelería y juguetes, ropa u otra cosa.</li><li>Manda el nombre de tu fábrica o tienda.</li><li>Crea un <b>PIN de 4 números</b> (ej.: 4827). Protege tus datos.</li></ol>
+    <div class="dica">Listo: tu número de WhatsApp es tu cuenta. No hay contraseña que recordar aparte del PIN.</div>
+  </div>
+  <div data-l="zh">
+    <p>把 MadruGO 的号码存进手机，在 WhatsApp 上发一句 <b>你好</b>。注册只要一分钟：</p>
+    <ol class="passos"><li>选择语言：<b>1</b> 葡萄牙语，<b>2</b> 西班牙语，<b>3</b> 中文。</li><li>说说你卖什么：箱包、笔袋、文具玩具、服装或其他。</li><li>发你的工厂或店铺名字。</li><li>设置一个 <b>4位数字密码</b>（例如 4827），用来保护你的数据。</li></ol>
+    <div class="dica">好了：你的 WhatsApp 号码就是你的账号。除了这个密码，不用记别的。</div>
+  </div>
+</section>
+
+<section id="vender">
+  <h2><span data-l="pt">2. Anotar uma venda</span><span data-l="es">2. Anotar una venta</span><span data-l="zh">2. 记录一笔销售</span></h2>
+  <div data-l="pt">
+    <p>Mande do jeito que você fala, por texto ou <b>áudio</b>. Diga o cliente, o que vendeu, quantidade e, se quiser, preço e parcelas.</p>
+    <div class="wa"><div class="eu">🎤 “vendi 10 dúzias de caneta do Mario a 18 pro Wang, 3 vezes toda semana”</div><div class="robo"><b>Venda pra Wang</b> — confere:
+• 10 dz caneta do Mario (novo) — R$ 180,00
+Parcelas: 3x toda semana
+Responde <b>SIM</b> pra anotar.</div><div class="eu">sim</div><div class="robo">Anotado ✅ + 🧾 recibo</div></div>
+    <h3>Produto novo</h3><p>Se for a primeira vez que você vende um produto, ele aparece com <b>(novo)</b>. Quando você responde SIM, o produto fica cadastrado com o preço. Da próxima vez nem precisa falar o preço.</p>
+    <h3>Unidades</h3><p>Ele entende <b>unidade, dúzia, pacote, caixa e fardo</b>. Se você vende estojo, também entende os fardos e pacotes do catálogo de estojo (ex.: “2 fardos 2Z meio a meio”).</p>
+    <h3>Cliente novo</h3><p>Se o cliente ainda não existe, o robô pergunta se quer cadastrar, o WhatsApp dele (ou “pula”) e em que língua vai o recibo dele.</p>
+    <div class="dica">Nada é anotado sem o seu <b>SIM</b>. Se a conta não bater, é só não confirmar.</div>
+  </div>
+  <div data-l="es">
+    <p>Mándalo como hablas, por texto o <b>audio</b>. Di el cliente, qué vendiste, la cantidad y, si quieres, el precio y las cuotas.</p>
+    <div class="wa"><div class="eu">🎤 “vendí 10 docenas de lapicero de Mario a 18 a Wang, en 3 cuotas cada semana”</div><div class="robo"><b>Venta para Wang</b>, revisa:
+• 10 doc. lapicero de Mario (nuevo) — R$ 180,00
+Cuotas: 3, cada semana
+Responde <b>SÍ</b> para anotar.</div><div class="eu">sí</div><div class="robo">Anotado ✅ + 🧾 recibo</div></div>
+    <h3>Producto nuevo</h3><p>La primera vez que vendes un producto aparece con <b>(nuevo)</b>. Cuando respondes SÍ, queda registrado con el precio. La próxima vez ni hace falta decir el precio.</p>
+    <h3>Unidades</h3><p>Entiende <b>unidad, docena, paquete, caja y fardo</b>.</p>
+    <h3>Cliente nuevo</h3><p>Si el cliente no existe, el robot pregunta si quieres registrarlo, su WhatsApp (o “no tiene”) y en qué idioma va su recibo.</p>
+    <div class="dica">No se anota nada sin tu <b>SÍ</b>. Si la cuenta no cuadra, no confirmes.</div>
+  </div>
+  <div data-l="zh">
+    <p>像平时说话一样发，打字或<b>语音</b>都可以。说清楚客户、卖了什么、数量，需要的话再说价格和分期。</p>
+    <div class="wa"><div class="eu">🎤 “卖给 Wang 10打马里奥笔，每打18，分3期，每周一期”</div><div class="robo"><b>卖给 Wang</b>，请确认：
+• 10打 马里奥笔（新）— R$ 180,00
+分3期，每周一期
+回复 <b>是</b> 就记下来。</div><div class="eu">是</div><div class="robo">已记录 ✅ + 🧾 收据</div></div>
+    <h3>新产品</h3><p>第一次卖的产品会显示<b>（新）</b>。你回复“是”以后，这个产品和价格就保存了，下次不用再说价格。</p>
+    <h3>单位</h3><p>能听懂 <b>个、打、包、箱、大包</b>。</p>
+    <h3>新客户</h3><p>如果客户还没登记，机器人会问要不要添加、他的 WhatsApp 号码（或“跳过”），以及他的收据用哪种语言。</p>
+    <div class="dica">没有你的 <b>是</b>，什么都不会记录。金额不对就别确认。</div>
+  </div>
+</section>
+
+<section id="pagar">
+  <h2><span data-l="pt">3. Anotar um pagamento</span><span data-l="es">3. Anotar un pago</span><span data-l="zh">3. 记录收款</span></h2>
+  <div data-l="pt"><div class="wa"><div class="eu">“Luiz pagou 500 no pix”</div><div class="robo"><b>Pagamento de Luiz</b>: R$ 500,00 (Pix) hoje.
+Responde <b>SIM</b> pra anotar.</div><div class="eu">sim</div><div class="robo">Anotado ✅ Ainda deve R$ 780,00. + 🧾 recibo</div></div><p>Formas: Pix, dinheiro, cartão e transferência. O pagamento abate primeiro as parcelas mais antigas.</p></div>
+  <div data-l="es"><div class="wa"><div class="eu">“Luiz pagó 500 por pix”</div><div class="robo"><b>Pago de Luiz</b>: R$ 500,00 (Pix) hoy.
+Responde <b>SÍ</b> para anotar.</div><div class="eu">sí</div><div class="robo">Anotado ✅ Todavía debe R$ 780,00. + 🧾 recibo</div></div><p>Formas: Pix, efectivo, tarjeta y transferencia. El pago descuenta primero las cuotas más antiguas.</p></div>
+  <div data-l="zh"><div class="wa"><div class="eu">“Luiz 用 pix 付了 500”</div><div class="robo"><b>Luiz 的付款</b>：R$ 500,00（Pix），今天。
+回复 <b>是</b> 就记下来。</div><div class="eu">是</div><div class="robo">已记录 ✅ 还欠 R$ 780,00。+ 🧾 收据</div></div><p>付款方式：Pix、现金、刷卡、转账。收款先抵最早的分期。</p></div>
+</section>
+
+<section id="corrigir">
+  <h2><span data-l="pt">4. Corrigir e desfazer</span><span data-l="es">4. Corregir y deshacer</span><span data-l="zh">4. 修改和撤销</span></h2>
+  <div data-l="pt"><ul><li><b>Antes do SIM:</b> fale o que muda — “não, é todo mês”, “não, é pro Chinês Luiz”, “não, foi 600”.</li><li><b>Mudou de ideia:</b> “não” ou “cancela”.</li><li><b>Depois do SIM:</b> “desfaz” apaga a última anotação, até 10 minutos depois. Depois disso, corrija no computador.</li></ul></div>
+  <div data-l="es"><ul><li><b>Antes del SÍ:</b> di qué cambia — “no, es cada mes”, “no, es para Rosa Quispe”, “no, fueron 600”.</li><li><b>Cambiaste de idea:</b> “no” o “cancela”.</li><li><b>Después del SÍ:</b> “deshacer” borra la última anotación, hasta 10 minutos después. Luego, corrígelo en la computadora.</li></ul></div>
+  <div data-l="zh"><ul><li><b>回复“是”之前：</b>直接说要改什么——“不对，是每月”、“不对，是给王先生的”、“不对，是600”。</li><li><b>不想要了：</b>回复“不”或“取消”。</li><li><b>回复“是”之后：</b>发“撤销”可以删除最后一条记录（10分钟内）。超过10分钟请在电脑上改。</li></ul></div>
+</section>
+
+<section id="consultar">
+  <h2><span data-l="pt">5. Perguntar</span><span data-l="es">5. Consultar</span><span data-l="zh">5. 查询</span></h2>
+  <div data-l="pt"><table><tr><th>Você manda</th><th>Ele responde</th></tr><tr><td>quanto o Luiz me deve?</td><td>Saldo, quanto está vencido e a próxima parcela</td></tr><tr><td>quem tá atrasado?</td><td>Lista de clientes com parcela vencida</td></tr><tr><td>quanto entrou hoje?</td><td>Tudo que você recebeu hoje</td></tr></table></div>
+  <div data-l="es"><table><tr><th>Tú mandas</th><th>Él responde</th></tr><tr><td>¿cuánto me debe Luiz?</td><td>Saldo, lo vencido y la próxima cuota</td></tr><tr><td>¿quién está atrasado?</td><td>Clientes con cuotas vencidas</td></tr><tr><td>¿cuánto entró hoy?</td><td>Todo lo que cobraste hoy</td></tr></table></div>
+  <div data-l="zh"><table><tr><th>你发</th><th>机器人回复</th></tr><tr><td>Luiz 欠我多少？</td><td>欠款、逾期金额和下一期</td></tr><tr><td>谁逾期了？</td><td>有逾期的客户名单</td></tr><tr><td>今天收了多少？</td><td>今天所有收款</td></tr></table></div>
+</section>
+
+<section id="recibo">
+  <h2><span data-l="pt">6. Recibo pro cliente</span><span data-l="es">6. Recibo para el cliente</span><span data-l="zh">6. 给客户的收据</span></h2>
+  <div data-l="pt"><p>Depois de cada venda ou pagamento chega a <b>imagem do recibo</b> e um <b>link</b>. Toque no link: abre o WhatsApp do cliente com a mensagem pronta, saindo do <b>seu</b> número. Depois encaminhe a imagem pra ele.</p><p>O recibo sai na <b>língua do cliente</b> (português, espanhol ou chinês), não na sua. Pra mudar: “recibo da Rosa em espanhol”.</p></div>
+  <div data-l="es"><p>Después de cada venta o pago llega la <b>imagen del recibo</b> y un <b>enlace</b>. Tócalo: se abre el WhatsApp del cliente con el mensaje listo, desde <b>tu</b> número. Después reenvíale la imagen.</p><p>El recibo sale en el <b>idioma del cliente</b> (portugués, español o chino), no en el tuyo. Para cambiarlo: “recibo de Rosa en español”.</p></div>
+  <div data-l="zh"><p>每次销售或收款后，你会收到<b>收据图片</b>和一个<b>链接</b>。点链接会打开客户的 WhatsApp，消息已经写好，从<b>你自己的</b>号码发出。然后把图片转发给他。</p><p>收据用的是<b>客户的语言</b>（葡萄牙语、西班牙语或中文），不是你的。要改：发“Rosa 用西班牙语”。</p></div>
+</section>
+
+<section id="relatorio">
+  <h2><span data-l="pt">7. Relatório</span><span data-l="es">7. Reporte</span><span data-l="zh">7. 报表</span></h2>
+  <div data-l="pt"><p>Mande “<b>manda o relatório da semana</b>” (ou de hoje, ou do mês). Depois do PIN, chega um <b>PDF</b> com: quanto vendeu, quanto recebeu, quanto tem pra receber, quem está atrasado, o que vence nos próximos 7 dias e a lista de vendas e recebimentos.</p></div>
+  <div data-l="es"><p>Manda “<b>mándame el reporte de la semana</b>” (o de hoy, o del mes). Después del PIN llega un <b>PDF</b> con: cuánto vendiste, cuánto cobraste, cuánto falta cobrar, quién está atrasado, qué vence en los próximos 7 días y la lista de ventas y cobros.</p></div>
+  <div data-l="zh"><p>发“<b>发本周报表</b>”（或今天、本月）。输入密码后会收到一个 <b>PDF</b>：销售额、收款、待收、逾期客户、未来7天到期，以及销售和收款明细。</p></div>
+</section>
+
+<section id="pin">
+  <h2><span data-l="pt">8. PIN e segurança</span><span data-l="es">8. PIN y seguridad</span><span data-l="zh">8. 密码和安全</span></h2>
+  <div data-l="pt"><ul><li>O PIN é pedido pro <b>relatório</b> e pra <b>abrir no computador</b>. Depois que você acerta, fica liberado por 15 minutos.</li><li>5 erros seguidos bloqueiam por 30 minutos.</li><li>Esqueceu? Mande “<b>esqueci o PIN</b>”. Por segurança, você cria um novo <b>24 horas depois</b>. Assim, se alguém pegar seu celular, não consegue trocar o PIN na hora.</li></ul><div class="dica alerta">Nunca passe seu PIN pra ninguém. A equipe do MadruGO nunca pede o seu PIN.</div></div>
+  <div data-l="es"><ul><li>El PIN se pide para el <b>reporte</b> y para <b>abrir en la computadora</b>. Cuando aciertas, queda liberado por 15 minutos.</li><li>5 errores seguidos bloquean por 30 minutos.</li><li>¿Lo olvidaste? Manda “<b>olvidé el PIN</b>”. Por seguridad, creas uno nuevo <b>24 horas después</b>. Así, si alguien agarra tu celular, no puede cambiar el PIN al momento.</li></ul><div class="dica alerta">Nunca le pases tu PIN a nadie. El equipo de MadruGO nunca te pide el PIN.</div></div>
+  <div data-l="zh"><ul><li>要<b>报表</b>或<b>在电脑上打开</b>时需要密码。输对一次后15分钟内不用再输。</li><li>连续错5次会锁定30分钟。</li><li>忘了？发“<b>忘记密码</b>”。为了安全，<b>24小时后</b>才能设置新密码。这样别人拿到你的手机也不能马上改密码。</li></ul><div class="dica alerta">不要把密码告诉任何人。MadruGO 团队绝不会问你的密码。</div></div>
+</section>
+
+<section id="computador">
+  <h2><span data-l="pt">9. No computador</span><span data-l="es">9. En la computadora</span><span data-l="zh">9. 在电脑上</span></h2>
+  <div data-l="pt"><p>Em <a href="https://app.madrugo.com.br">app.madrugo.com.br</a> você vê tudo com calma, em tela grande:</p><table><tr><th>Aba</th><th>Pra quê</th></tr><tr><td>Início</td><td>Resumo do dia, o que cobrar e o que precisa de atenção</td></tr><tr><td>Vendas</td><td>Pedidos, clientes, parcelas, recibos e cobranças</td></tr><tr><td>Estoque</td><td>O que tem pronto pra vender</td></tr><tr><td>Costura</td><td>Lotes na costureira, o que voltou e quanto pagar (para quem fabrica)</td></tr><tr><td>Mais</td><td>Caixa, produtos e preços, relatórios, fretes, dados da empresa e backup</td></tr></table><div class="dica">Em breve: entrar com o seu número de WhatsApp + PIN, e ver no computador tudo o que você anotou pelo robô.</div></div>
+  <div data-l="es"><p>En <a href="https://app.madrugo.com.br">app.madrugo.com.br</a> ves todo con calma, en pantalla grande: ventas, clientes, cuotas, recibos, stock y caja.</p><div class="dica">Pronto: entrar con tu número de WhatsApp + PIN y ver en la computadora todo lo que anotaste con el robot.</div></div>
+  <div data-l="zh"><p>在 <a href="https://app.madrugo.com.br">app.madrugo.com.br</a> 可以用大屏幕慢慢看：销售、客户、分期、收据、库存和现金。</p><div class="dica">即将推出：用 WhatsApp 号码加密码登录，在电脑上看到你通过机器人记录的所有内容。</div></div>
+</section>
+</main>
+
+<footer><div class="miolo">
+  <span data-l="pt">MadruGO · Anota, controla e resolve.</span><span data-l="es">MadruGO · Registra, controla y resuelve.</span><span data-l="zh">MadruGO · 记录、管理，轻松解决。</span>
+  · <a href="/"><span data-l="pt">Voltar ao site</span><span data-l="es">Volver al sitio</span><span data-l="zh">返回首页</span></a>
+</div></footer>
+
+<script>
+(() => {
+  const LANG = { pt: 'pt-BR', es: 'es', zh: 'zh-CN' };
+  const set = l => {
+    if (!LANG[l]) l = 'pt';
+    document.documentElement.lang = LANG[l];
+    document.querySelectorAll('[data-set]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.set === l)));
+    try { localStorage.setItem('madrugo-manual-lingua', l); } catch (e) {}
+  };
+  document.querySelectorAll('[data-set]').forEach(b => b.addEventListener('click', () => set(b.dataset.set)));
+  let inicial = new URLSearchParams(location.search).get('l');
+  if (!inicial) { try { inicial = localStorage.getItem('madrugo-manual-lingua'); } catch (e) {} }
+  if (!inicial) { const n = (navigator.language || '').toLowerCase(); inicial = n.startsWith('es') ? 'es' : n.startsWith('zh') ? 'zh' : 'pt'; }
+  set(inicial);
+})();
+</script>
+</body>
+</html>
