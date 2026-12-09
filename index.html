@@ -161,6 +161,16 @@ h1 em{font-style:inherit;color:var(--aurora)}
 .nos{display:grid;grid-template-columns:auto 1fr;gap:18px 28px;align-items:center;margin-top:34px;padding:22px 26px;border-radius:22px;background:#fff;border:1px solid var(--linha)}
 .nos .selo{font:800 1.05rem var(--titulo);background:var(--aurora);color:var(--noite);border-radius:14px;padding:12px 16px;text-align:center}
 @media (max-width:860px){.termo .caixa{grid-template-columns:1fr}.termo .res{position:static}.nos{grid-template-columns:1fr}}
+.termo .intro{font-size:1.05rem;color:var(--cinza);max-width:62ch;margin-bottom:16px}
+.termo .intro .conta{font:800 2.4rem/1 var(--titulo);color:var(--nascer);vertical-align:-5px;margin-right:2px}
+.termo .intro small{display:block;font-size:.82rem;color:#8C96BA;margin-top:6px}
+.como2{padding-bottom:30px}.como2 .lead{font-size:1.2rem;color:#3B4360;max-width:52ch;margin-top:14px}.como2 .lead b{color:var(--noite)}
+.etapa{font:700 1rem var(--titulo);color:var(--nascer);margin-bottom:8px}
+.confia .nos{margin-top:40px}
+.fecho .indica-mini{margin-top:36px;padding-top:26px;border-top:1px solid rgba(255,255,255,.16)}
+.fecho .indica-mini p{margin:0 auto 14px;color:#D9DEF0;font-weight:600}
+.fecho .indica-mini div{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.fecho .copiar{font:600 1rem var(--texto);background:transparent;border:1.5px dashed rgba(255,255,255,.45);border-radius:14px;padding:14px 18px;cursor:pointer;color:#fff}
 .faixa{padding:clamp(64px,9vw,120px) 0}
 .amanhecer{background:linear-gradient(180deg,#2A2466 0%,#5B3A78 16%,#C9624B 40%,#FFB45E 62%,var(--dia) 100%);color:#fff;padding-top:clamp(70px,9vw,120px)}
 .amanhecer h2{max-width:18ch}
@@ -253,6 +263,7 @@ footer p{max-width:none}
   .botao{transition:none}
 }
 </style>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
 </head>
 <body>
 
@@ -280,7 +291,7 @@ footer p{max-width:none}
       <h1 data-i="hero.h1">A gestão do seu negócio na palma da mão.</h1>
       <p class="sub" data-i="hero.sub">Manda um áudio no WhatsApp dizendo o que vendeu. O MadruGO anota a venda, controla o fiado e manda o recibo pro cliente na língua dele. À noite, você vê tudo num painel.</p>
       <div class="botoes">
-        <a class="botao zap" href="#comecar" data-cta data-i="cta.longo">Quero testar grátis</a>
+        <a class="botao" href="#termometro" data-i="hero.cta">Faça o teste de 1 minuto</a>
         <a class="link-claro" href="#como" data-i="hero.ver">Ver como funciona</a>
       </div>
       <p class="nota" data-i="hero.nota">Sem instalar nada. Funciona no WhatsApp que você já usa.</p>
@@ -304,31 +315,9 @@ footer p{max-width:none}
   </main>
 </div>
 
-<section class="faixa dor" id="dor">
-  <div class="miolo">
-    <h2 data-i="dor.h2">Muito negócio bom fecha. E quase nunca é por falta de venda.</h2>
-    <div class="grande">
-      <div class="numero">3<small data-i="dor.de10"> em 10</small></div>
-      <div>
-        <p data-i="dor.num">negócios do comércio fecham as portas em até 5 anos no Brasil. É o setor que mais fecha.</p>
-        <p class="fonte" data-i="dor.fonte">Fonte: Sebrae, Sobrevivência das Empresas, 2020.</p>
-      </div>
-    </div>
-    <ul class="dores">
-      <li><b data-i="dor.1t">Fiado no caderno</b><span data-i="dor.1">O caderno molha, some, e ninguém lembra quem pagou o quê.</span></li>
-      <li><b data-i="dor.2t">Cliente que some</b><span data-i="dor.2">Sem recibo, vira a sua palavra contra a dele.</span></li>
-      <li><b data-i="dor.3t">Dinheiro misturado</b><span data-i="dor.3">Vende muito e no fim do mês não sabe pra onde foi.</span></li>
-      <li><b data-i="dor.4t">Sem tempo pra planilha</b><span data-i="dor.4">De madrugada é carga, cliente e correria. Não dá pra sentar e anotar.</span></li>
-    </ul>
-    <div class="virada">
-      <p data-i="dor.virada">Segundo o próprio Sebrae, a falta de gestão está entre as maiores causas. <b>Quem acompanha os números, sobrevive mais.</b> O MadruGO faz isso por você, sem caderno e sem planilha.</p>
-      <a class="botao" href="#comecar" data-cta data-i="cta.longo">Quero testar grátis</a>
-    </div>
-  </div>
-</section>
-
 <section class="faixa termo" id="termometro">
   <div class="miolo">
+    <p class="intro" data-i="ter.intro"><b class="conta" data-alvo="3">3</b> em cada 10 negócios do comércio fecham em até 5 anos no Brasil. Quase nunca é por falta de venda. <small>Fonte: Sebrae, 2020.</small></p>
     <h2 data-i="ter.h2">Seu negócio aguenta? Faça o teste em 1 minuto.</h2>
     <p class="sub" data-i="ter.sub">Responda do jeito que é hoje. A conta é feita aqui no seu celular e nada é enviado.</p>
     <div class="caixa">
@@ -349,31 +338,37 @@ footer p{max-width:none}
       </div>
       <div class="res" id="ter-res" aria-live="polite"></div>
     </div>
-    <div class="nos">
-      <div class="selo" data-i="nos.selo">Feito na 25</div>
-      <p data-i="nos.p"><b>O MadruGO nasceu dentro de uma fábrica de estojos</b> que vende para a 25 de Março e o Brás. Ele faz o que a gente precisava todo dia: anotar na correria, cobrar sem constrangimento e saber, à noite, se o dia valeu a pena. Na 25, quem cresce anota tudo.</p>
-    </div>
   </div>
 </section>
 
-<section class="amanhecer" id="como">
+<section class="faixa como2" id="como">
   <div class="miolo">
-    <h2 data-i="como.h2">Do áudio ao painel, antes do café esfriar</h2>
-    <ol class="passos">
-      <li><h3 data-i="como.1t">Fala do seu jeito</h3><p data-i="como.1">Áudio ou texto, no meio da correria. Ele entende dúzia, pacote, caixa, fardo, fiado e parcela.</p><q data-i="como.1q">“Rosa pagou 225 no pix”</q></li>
-      <li><h3 data-i="como.2t">Confere antes de gravar</h3><p data-i="como.2">Mostra o resumo com total e datas. Só anota depois do seu SIM. Errou? Manda “desfaz”.</p><q data-i="como.2q">“não, é todo mês”</q></li>
-      <li><h3 data-i="como.3t">Recibo pro cliente</h3><p data-i="como.3">Chega o recibo pronto, na língua do cliente. Um toque e ele vai do seu próprio WhatsApp.</p><q data-i="como.3q">“Anotado ✅”</q></li>
-      <li><h3 data-i="como.4t">À noite, o painel</h3><p data-i="como.4">Quanto vendeu, quanto entrou, quem está devendo. Pede o relatório e ele chega em PDF.</p><q data-i="como.4q">“manda o relatório da semana”</q></li>
-    </ol>
+    <h2 data-i="como.h2">Como funciona</h2>
+    <p class="lead" data-i="como.lead">Manda um áudio ou texto do seu jeito, no meio da correria. Ele mostra o resumo e só anota depois do seu <b>SIM</b>. Errou? Manda “desfaz”.</p>
+  </div>
+</section>
+<section class="faixa passo" style="padding-top:0">
+  <div class="miolo linguas">
+    <div>
+      <p class="etapa" data-i="passo.1">1 · Na hora da venda</p>
+      <h2 data-i="ling.h2">O recibo sai na língua do seu cliente</h2>
+      <p data-i="ling.p">Você fala na sua língua. O cliente brasileiro recebe em português, o peruano e o boliviano em espanhol, o chinês em chinês. Com o valor por extenso e as parcelas certas. Toque pra ver:</p>
+      <div class="abas" role="group" data-i-aria="ling.aria" aria-label="Língua do recibo">
+        <button type="button" data-rec="pt" aria-pressed="true">Português</button>
+        <button type="button" data-rec="es" aria-pressed="false">Español</button>
+        <button type="button" data-rec="zh" aria-pressed="false">中文</button>
+      </div>
+    </div>
+    <div class="vitrine"><div data-recibo="vitrine"></div></div>
   </div>
 </section>
 
-<section class="faixa">
+<section class="faixa passo" style="padding-top:0">
   <div class="miolo painel-sec">
     <div>
+      <p class="etapa" data-i="passo.2">2 · À noite</p>
       <h2 data-i="painel.h2">Fim do dia: tudo num painel bonitão</h2>
       <p data-i="painel.p">Tudo que você anotou pelo WhatsApp aparece organizado no computador ou no celular: vendas, recebimentos, quem está atrasado e o que vence na semana.</p>
-      <div class="botoes" style="margin-top:26px"><a class="botao" href="#comecar" data-cta data-i="cta.longo">Quero testar grátis</a></div>
     </div>
     <div class="painel" role="img" data-i-aria="painel.aria" aria-label="Painel de exemplo com vendas da semana, recebimentos e clientes a cobrar">
       <div class="tp"><span aria-hidden="true" data-i="painel.tit">Esta semana</span><span aria-hidden="true">08/12 – 14/12</span></div>
@@ -393,34 +388,7 @@ footer p{max-width:none}
   </div>
 </section>
 
-<section class="faixa" style="padding-top:0">
-  <div class="miolo linguas">
-    <div>
-      <h2 data-i="ling.h2">O recibo sai na língua do seu cliente</h2>
-      <p data-i="ling.p">Você fala na sua língua. O cliente brasileiro recebe em português, o peruano e o boliviano em espanhol, o chinês em chinês. Com o valor por extenso e as parcelas certas. Toque pra ver:</p>
-      <div class="abas" role="group" data-i-aria="ling.aria" aria-label="Língua do recibo">
-        <button type="button" data-rec="pt" aria-pressed="true">Português</button>
-        <button type="button" data-rec="es" aria-pressed="false">Español</button>
-        <button type="button" data-rec="zh" aria-pressed="false">中文</button>
-      </div>
-    </div>
-    <div class="vitrine"><div data-recibo="vitrine"></div></div>
-  </div>
-</section>
-
-<section class="faixa perguntas">
-  <div class="miolo">
-    <h2 data-i="perg.h2">Pergunta, que ele responde</h2>
-    <div class="grade">
-      <div class="troca"><div class="p" data-i="perg.1p">quem tá atrasado?</div><div class="r" data-i="perg.1r"><b>Atrasados</b><br>Wang: R$ 800,00<br>Rosa: R$ 350,00</div></div>
-      <div class="troca"><div class="p" data-i="perg.2p">quanto a Rosa me deve?</div><div class="r" data-i="perg.2r"><b>Rosa</b> te deve R$ 575,00.<br>Vencido: R$ 350,00.<br>Próxima: 22/12, R$ 225,00.</div></div>
-      <div class="troca"><div class="p" data-i="perg.3p">quanto entrou hoje?</div><div class="r" data-i="perg.3r">Hoje entrou <b>R$ 1.140,00</b>.<br>Wang: R$ 640,00 (Pix)<br>Rosa: R$ 500,00 (dinheiro)</div></div>
-    </div>
-    <p class="obs" data-i="perg.obs">Nomes e valores de exemplo.</p>
-  </div>
-</section>
-
-<section class="faixa">
+<section class="faixa confia" style="padding-top:0">
   <div class="miolo">
     <h2 data-i="reg.h2">Feito pra rua, não pra escritório</h2>
     <div class="regras">
@@ -429,18 +397,9 @@ footer p{max-width:none}
       <div><h3 data-i="reg.3t">A conta é do sistema, não da IA</h3><p data-i="reg.3">A inteligência artificial só entende o que você falou. Total, parcela e saldo são calculados pelo programa, centavo por centavo.</p></div>
       <div><h3 data-i="reg.4t">Protegido por PIN</h3><p data-i="reg.4">Relatório e acesso pelo computador pedem o seu PIN. Se alguém pegar seu celular, não vê seus números.</p></div>
     </div>
-  </div>
-</section>
-
-<section class="faixa" style="padding-top:0" id="indicar">
-  <div class="miolo indica">
-    <div>
-      <h2 data-i="ind.h2">Conhece alguém que ainda anota no caderno?</h2>
-      <p data-i="ind.p">O vizinho de box, o fornecedor, o primo que vende no Brás. Manda o MadruGO pra ele, já na língua dele.</p>
-    </div>
-    <div class="acoes">
-      <a class="botao zap" id="indicar-zap" href="#" target="_blank" rel="noopener" data-i="ind.zap">Mandar pelo WhatsApp</a>
-      <button type="button" class="copiar" id="copiar" data-i="ind.copiar">Copiar o link</button>
+    <div class="nos">
+      <div class="selo" data-i="nos.selo">Feito na 25</div>
+      <p data-i="nos.p"><b>O MadruGO nasceu dentro de uma fábrica de estojos</b> que vende para a 25 de Março e o Brás. Ele faz o que a gente precisava todo dia: anotar na correria, cobrar sem constrangimento e saber, à noite, se o dia valeu a pena. Na 25, quem cresce anota tudo.</p>
     </div>
   </div>
 </section>
@@ -453,6 +412,10 @@ footer p{max-width:none}
       <div class="botoes">
         <a class="botao zap" href="#" id="cta-zap" target="_blank" rel="noopener" data-i="fim.zap">Chamar no WhatsApp</a>
         <a class="link-claro" href="https://app.madrugo.com.br" data-i="fim.app">ou abrir o app no computador</a>
+      </div>
+      <div class="indica-mini">
+        <p data-i="ind.h2">Conhece alguém que ainda anota no caderno?</p>
+        <div><a class="botao" id="indicar-zap" href="#" target="_blank" rel="noopener" data-i="ind.zap">Mandar pelo WhatsApp</a><button type="button" class="copiar" id="copiar" data-i="ind.copiar">Copiar o link</button></div>
       </div>
     </div>
   </div>
@@ -490,7 +453,7 @@ footer p{max-width:none}
       'dor.3t': 'Dinheiro misturado', 'dor.3': 'Vende muito e no fim do mês não sabe pra onde foi.',
       'dor.4t': 'Sem tempo pra planilha', 'dor.4': 'De madrugada é carga, cliente e correria. Não dá pra sentar e anotar.',
       'dor.virada': 'Segundo o próprio Sebrae, a falta de gestão está entre as maiores causas. <b>Quem acompanha os números, sobrevive mais.</b> O MadruGO faz isso por você, sem caderno e sem planilha.',
-      'como.h2': 'Do áudio ao painel, antes do café esfriar',
+      'como.h2': 'Como funciona',
       'como.1t': 'Fala do seu jeito', 'como.1': 'Áudio ou texto, no meio da correria. Ele entende dúzia, pacote, caixa, fardo, fiado e parcela.', 'como.1q': '“Rosa pagou 225 no pix”',
       'como.2t': 'Confere antes de gravar', 'como.2': 'Mostra o resumo com total e datas. Só anota depois do seu SIM. Errou? Manda “desfaz”.', 'como.2q': '“não, é todo mês”',
       'como.3t': 'Recibo pro cliente', 'como.3': 'Chega o recibo pronto, na língua do cliente. Um toque e ele vai do seu próprio WhatsApp.', 'como.3q': '“Anotado ✅”',
@@ -539,6 +502,9 @@ footer p{max-width:none}
       'ter.msg': 'Oi! Fiz o teste do MadruGO e deu "{nivel}": cerca de {m} por mês atrasando. Quero resolver isso.',
       'ter.msgAmigo': 'Fiz o teste "Seu negócio aguenta?" do MadruGO, leva 1 minuto. Faz o seu: ',
       'nos.selo': 'Feito na 25', 'nos.p': '<b>O MadruGO nasceu dentro de uma fábrica de estojos</b> que vende para a 25 de Março e o Brás. Ele faz o que a gente precisava todo dia: anotar na correria, cobrar sem constrangimento e saber, à noite, se o dia valeu a pena. Na 25, quem cresce anota tudo.',
+      'hero.cta': 'Faça o teste de 1 minuto', 'passo.1': '1 · Na hora da venda', 'passo.2': '2 · À noite',
+      'ter.intro': '<b class="conta" data-alvo="3">3</b> em cada 10 negócios do comércio fecham em até 5 anos no Brasil. Quase nunca é por falta de venda. <small>Fonte: Sebrae, 2020.</small>',
+      'como.lead': 'Manda um áudio ou texto do seu jeito, no meio da correria. Ele mostra o resumo e só anota depois do seu <b>SIM</b>. Errou? Manda “desfaz”.',
       title: 'MadruGO — a gestão do seu negócio no WhatsApp',
     },
     es: {
@@ -559,7 +525,7 @@ footer p{max-width:none}
       'dor.3t': 'Plata mezclada', 'dor.3': 'Vendes mucho y a fin de mes no sabes a dónde se fue.',
       'dor.4t': 'Sin tiempo para planillas', 'dor.4': 'De madrugada es carga, clientes y apuro. No hay tiempo para sentarse a anotar.',
       'dor.virada': 'Según el propio Sebrae, la falta de gestión está entre las mayores causas. <b>Quien sigue sus números, sobrevive más.</b> MadruGO lo hace por ti, sin cuaderno y sin planillas.',
-      'como.h2': 'Del audio al panel, antes de que se enfríe el café',
+      'como.h2': 'Cómo funciona',
       'como.1t': 'Habla a tu manera', 'como.1': 'Audio o texto, en pleno apuro. Entiende docena, paquete, caja, fardo, fiado y cuotas.', 'como.1q': '“Rosa pagó 225 por pix”',
       'como.2t': 'Revisa antes de guardar', 'como.2': 'Muestra el resumen con total y fechas. Solo anota después de tu SÍ. ¿Te equivocaste? Manda “deshacer”.', 'como.2q': '“no, es cada mes”',
       'como.3t': 'Recibo para el cliente', 'como.3': 'Llega el recibo listo, en el idioma del cliente. Un toque y sale desde tu propio WhatsApp.', 'como.3q': '“Anotado ✅”',
@@ -608,6 +574,9 @@ footer p{max-width:none}
       'ter.msg': '¡Hola! Hice la prueba de MadruGO y salió "{nivel}": cerca de {m} al mes atrasándose. Quiero resolverlo.',
       'ter.msgAmigo': 'Hice la prueba "¿Tu negocio aguanta?" de MadruGO, toma 1 minuto. Haz la tuya: ',
       'nos.selo': 'Hecho en la 25', 'nos.p': '<b>MadruGO nació dentro de una fábrica de cartucheras</b> que vende para la 25 de Março y el Brás. Hace lo que necesitábamos cada día: anotar en el apuro, cobrar sin incomodidad y saber, en la noche, si el día valió la pena. En la 25, quien crece anota todo.',
+      'hero.cta': 'Haz la prueba en 1 minuto', 'passo.1': '1 · En el momento de la venta', 'passo.2': '2 · En la noche',
+      'ter.intro': '<b class="conta" data-alvo="3">3</b> de cada 10 negocios del comercio cierran en hasta 5 años en Brasil. Casi nunca es por falta de ventas. <small>Fuente: Sebrae, 2020.</small>',
+      'como.lead': 'Manda un audio o texto a tu manera, en medio del apuro. Te muestra el resumen y solo anota después de tu <b>SÍ</b>. ¿Te equivocaste? Manda “deshacer”.',
       title: 'MadruGO — la gestión de tu negocio en WhatsApp',
     },
     zh: {
@@ -628,7 +597,7 @@ footer p{max-width:none}
       'dor.3t': '钱混在一起', 'dor.3': '卖了很多，月底却不知道钱去哪了。',
       'dor.4t': '没时间做表格', 'dor.4': '凌晨要装货、接客、赶时间，根本坐不下来记账。',
       'dor.virada': '据 Sebrae 研究，缺乏管理是企业倒闭的主要原因之一。<b>看清数字的老板，生意活得更久。</b>MadruGO 帮你做到，不用本子，不用表格。',
-      'como.h2': '从一段语音到一个面板，咖啡还没凉',
+      'como.h2': '怎么用',
       'como.1t': '想怎么说就怎么说', 'como.1': '语音或文字，再忙也能发。能听懂打、包、箱、大包、赊账和分期。', 'como.1q': '“Rosa 用 pix 付了 225”',
       'como.2t': '先确认再记录', 'como.2': '显示合计和日期的摘要，你回复“是”才记录。说错了？发“撤销”。', 'como.2q': '“不对，是每月”',
       'como.3t': '给客户的收据', 'como.3': '收据直接做好，用客户的语言。点一下，从你自己的 WhatsApp 发出。', 'como.3q': '“已记录 ✅”',
@@ -677,6 +646,9 @@ footer p{max-width:none}
       'ter.msg': '你好！我做了 MadruGO 的测试，结果是"{nivel}"：每月大约{m}被拖欠。我想解决这个问题。',
       'ter.msgAmigo': '我做了 MadruGO 的"你的生意撑得住吗？"测试，只要1分钟。你也来测测：',
       'nos.selo': '诞生于25街', 'nos.p': '<b>MadruGO 诞生于一家笔袋工厂</b>，这家工厂给 25 de Março 和 Brás 供货。它做的正是我们每天需要的：忙的时候也能记账，收款不尴尬，晚上一看就知道今天值不值。在25街，生意做大的人都记账。',
+      'hero.cta': '1分钟做个测试', 'passo.1': '1 · 卖货的时候', 'passo.2': '2 · 晚上',
+      'ter.intro': '在巴西，每10家商贸企业就有<b class="conta" data-alvo="3">3</b>家撑不过5年，而且几乎都不是因为卖不出去。<small>来源：Sebrae，2020。</small>',
+      'como.lead': '忙的时候发条语音或文字就行。它先给你看汇总，等你回复<b>是</b>才记账。记错了？发“撤销”。',
       title: 'MadruGO — 用 WhatsApp 管好你的生意',
     },
   };
@@ -755,10 +727,12 @@ footer p{max-width:none}
     const cta = ZAP ? `https://wa.me/${ZAP}?text=${encodeURIComponent(msg)}` : 'https://app.madrugo.com.br';
     const amigo = 'https://wa.me/?text=' + encodeURIComponent(t['ter.msgAmigo'] + link(atual) + '#termometro');
     el.innerHTML = `<div class="luz" style="--c:${cor}"><i>${pts}</i><b>${t['ter.' + nivel]}</b></div>
-      <p class="parado">${t['ter.parado'].replace('{m}', `<b>${brl(mes)}</b>`)}<strong>${t['ter.ano'].replace('{a}', brl(ano))}</strong></p>
+      <p class="parado">${t['ter.parado'].replace('{m}', `<b>${brl(mes)}</b>`)}<strong>${t['ter.ano'].replace('{a}', `<span class="ano-v">${brl(ano)}</span>`)}</strong></p>
       <p>${t['ter.faz']}</p><ul class="falta">${itens}</ul>
       <div class="botoes"><a class="botao zap" href="${cta}"${ZAP ? ' target="_blank" rel="noopener"' : ''}>${t['ter.cta']}</a><a class="amigo" href="${amigo}" target="_blank" rel="noopener">${t['ter.amigo']}</a></div>
       <p class="nota">${t['ter.nota']}</p>`;
+    const av = el.querySelector('.ano-v');
+    if (av && ano !== termometro.ultimo) { termometro.ultimo = ano; contar(av, ano, brl); }
     return { nivel, pts, mes, ano };
   }
   document.querySelectorAll('#termometro [data-q]').forEach(g => g.addEventListener('click', e => {
@@ -769,6 +743,28 @@ footer p{max-width:none}
   }));
   document.querySelectorAll('#termometro [data-h]').forEach(h => h.addEventListener('change', termometro));
   window.__termometro = termometro;
+  window.__T = T;
+
+  // ---------- Animações (GSAP): só 3 momentos; sem GSAP ou com "reduzir movimento", mostra direto ----------
+  const mexe = () => window.gsap && !matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function contar(el, alvo, fmt) {
+    if (!mexe()) { el.textContent = fmt(alvo); return; }
+    const o = { v: 0 }; gsap.to(o, { v: alvo, duration: 1.1, ease: 'power2.out', onUpdate: () => { el.textContent = fmt(o.v); } });
+  }
+  const quandoAparecer = (el, fn) => {
+    if (!el) return;
+    if (!('IntersectionObserver' in window)) return fn();
+    const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { io.disconnect(); fn(); } }, { threshold: .4 });
+    io.observe(el);
+  };
+  window.addEventListener('load', () => {
+    quandoAparecer(document.querySelector('#termometro .intro'), () => {
+      const c = document.querySelector('#termometro .conta'); if (c) contar(c, +c.dataset.alvo, v => String(Math.round(v)));
+    });
+    quandoAparecer(document.querySelector('.painel .barras'), () => {
+      if (mexe()) gsap.from('.painel .barras div', { scaleY: 0, transformOrigin: '50% 100%', duration: .7, ease: 'power3.out', stagger: .07 });
+    });
+  });
 
   let inicial = new URLSearchParams(location.search).get('l');
   if (!inicial) { try { inicial = localStorage.getItem('madrugo-lingua'); } catch (e) {} }

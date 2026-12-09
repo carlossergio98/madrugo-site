@@ -13,6 +13,14 @@ const assert = require('assert');
     const vazio = await page.evaluate(() => [...document.querySelectorAll('#termometro [data-i]')].filter(e => !e.textContent.trim()).map(e => e.dataset.i));
     assert.deepEqual(vazio, [], l + ' vazio: ' + vazio);
   }
+  // site enxuto: ordem das seções, nenhuma chave faltando nas 3 línguas, e bem mais curto
+  const ordem = await page.evaluate(() => [...document.querySelectorAll('main#inicio, section[id]')].map(e => e.id));
+  assert.deepEqual(ordem, ['inicio', 'termometro', 'como', 'comecar']);
+  const faltam = await page.evaluate(() => { const ks = [...new Set([...document.querySelectorAll('[data-i]')].map(e => e.dataset.i))]; return ['pt', 'es', 'zh'].flatMap(l => ks.filter(k => !(k in window.__T[l])).map(k => l + ':' + k)); });
+  assert.deepEqual(faltam, []);
+  const telas = await page.evaluate(() => document.body.scrollHeight / 844);
+  assert.ok(telas < 9.5, 'site ainda longo demais: ' + telas.toFixed(1) + ' telas');
+  assert.equal(await page.getAttribute('#inicio .botoes a.botao', 'href'), '#termometro');
   await page.click('[data-lang="pt"]');
   assert.equal((await page.textContent('#termometro h2')).trim(), 'Seu negócio aguenta? Faça o teste em 1 minuto.');
   assert.match(await page.textContent('#ter-res'), /Responda as 3 perguntas/);
