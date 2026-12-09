@@ -1,0 +1,59 @@
+# QA semanal do MadruGO (igual ao do Kitnô). Só lê e observa: não grava nada no robô, no app ou no site.
+# O repositório é público: o ZAP não abre "issue" pública com o relatório.
+name: QA semanal
+on:
+  schedule:
+    - cron: "41 6 * * 1" # segunda 03:41 em Brasília
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  seguranca:
+    name: Segurança por fora (sem login)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash qa/seguranca.sh
+  segredos:
+    name: Gitleaks (chave ou senha no histórico)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - run: |
+          curl -sL https://github.com/gitleaks/gitleaks/releases/download/v8.21.2/gitleaks_8.21.2_linux_x64.tar.gz | tar xz gitleaks
+          ./gitleaks git . --no-banner --redact
+  zap-app:
+    name: OWASP ZAP no app (varredura passiva)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: zaproxy/action-baseline@v0.14.0
+        with: { target: "https://app.madrugo.com.br", fail_action: false, allow_issue_writing: false, artifact_name: zap-app }
+  zap-site:
+    name: OWASP ZAP no site (varredura passiva)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: zaproxy/action-baseline@v0.14.0
+        with: { target: "https://madrugo.com.br", fail_action: false, allow_issue_writing: false, artifact_name: zap-site }
+  lighthouse:
+    name: Lighthouse (velocidade e acessibilidade)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: treosh/lighthouse-ci-action@v12
+        with:
+          urls: |
+            https://madrugo.com.br/
+            https://madrugo.com.br/privacidade/
+            https://app.madrugo.com.br/
+          uploadArtifacts: true
+          temporaryPublicStorage: false
+  testes-site:
+    name: Testes do site (termômetro e QA de telas)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm i --no-save playwright@1.63.0 axe-core@4.14.1 gsap@3.13.0 && npx playwright install --with-deps chromium
+      - run: node tests/termometro.test.js && node tests/qa.test.js
+        env: { NODE_PATH: "${{ github.workspace }}/node_modules" }
