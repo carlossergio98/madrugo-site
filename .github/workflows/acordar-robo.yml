@@ -1,0 +1,12 @@
+# Mantém o robô do MadruGO acordado no plano grátis do Render (que dorme após 15 min sem uso).
+name: Acordar o robô
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - run: curl -fsS --retry 3 --max-time 60 https://madrugo-robo.onrender.com/saude
