@@ -136,6 +136,31 @@ h1 em{font-style:inherit;color:var(--aurora)}
 .virada p b{color:var(--aurora)}
 
 /* como funciona */
+.termo{background:var(--dia)}
+.termo .caixa{background:#fff;border:1px solid var(--linha);border-radius:28px;padding:clamp(22px,4vw,40px);margin-top:28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 40px}
+.termo .sub{color:var(--cinza);max-width:60ch;margin-top:10px}
+.termo label.q{display:block;font:700 1.05rem var(--titulo);margin:0 0 8px}
+.termo .op{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.termo .op button{font:600 .98rem var(--texto);padding:11px 15px;border-radius:12px;border:1.5px solid var(--linha);background:var(--dia);color:var(--tinta);cursor:pointer;min-height:44px}
+.termo .op button[aria-pressed=true]{background:var(--noite);border-color:var(--noite);color:#fff}
+.termo .hab{display:grid;gap:8px;margin-bottom:8px}
+.termo .hab label{display:flex;gap:12px;align-items:center;font-size:1rem;padding:10px 12px;border-radius:12px;border:1.5px solid var(--linha);cursor:pointer;min-height:48px}
+.termo .hab input{width:22px;height:22px;accent-color:var(--anotado);flex:none}
+.termo .res{border-radius:22px;padding:24px;background:var(--noite);color:#fff;align-self:start;position:sticky;top:90px}
+.termo .luz{display:flex;gap:14px;align-items:center}
+.termo .luz i{width:64px;height:64px;border-radius:50%;flex:none;display:grid;place-items:center;font:800 1.4rem var(--titulo);color:#fff;background:var(--c);box-shadow:0 0 0 8px color-mix(in srgb,var(--c) 30%,transparent)}
+.termo .luz b{font:800 1.35rem/1.2 var(--titulo)}
+.termo .parado{margin:22px 0 6px;color:#D9DEF0}
+.termo .parado strong{display:block;font:800 clamp(2rem,5vw,2.8rem)/1.1 var(--titulo);color:var(--aurora)}
+.termo .falta{margin:16px 0;padding:0;list-style:none;display:grid;gap:8px;font-size:.98rem;color:#D9DEF0}
+.termo .falta li{padding-left:28px;position:relative}.termo .falta li::before{content:"→";position:absolute;left:0;color:var(--aurora);font-weight:800}
+.termo .falta b{color:#fff}
+.termo .botoes{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:18px}
+.termo .nota{font-size:.82rem;color:#8C96BA;margin-top:14px}
+.termo .amigo{font-weight:600;color:#fff;text-underline-offset:5px}
+.nos{display:grid;grid-template-columns:auto 1fr;gap:18px 28px;align-items:center;margin-top:34px;padding:22px 26px;border-radius:22px;background:#fff;border:1px solid var(--linha)}
+.nos .selo{font:800 1.05rem var(--titulo);background:var(--aurora);color:var(--noite);border-radius:14px;padding:12px 16px;text-align:center}
+@media (max-width:860px){.termo .caixa{grid-template-columns:1fr}.termo .res{position:static}.nos{grid-template-columns:1fr}}
 .faixa{padding:clamp(64px,9vw,120px) 0}
 .amanhecer{background:linear-gradient(180deg,#2A2466 0%,#5B3A78 16%,#C9624B 40%,#FFB45E 62%,var(--dia) 100%);color:#fff;padding-top:clamp(70px,9vw,120px)}
 .amanhecer h2{max-width:18ch}
@@ -298,6 +323,35 @@ footer p{max-width:none}
     <div class="virada">
       <p data-i="dor.virada">Segundo o próprio Sebrae, a falta de gestão está entre as maiores causas. <b>Quem acompanha os números, sobrevive mais.</b> O MadruGO faz isso por você, sem caderno e sem planilha.</p>
       <a class="botao" href="#comecar" data-cta data-i="cta.longo">Quero testar grátis</a>
+    </div>
+  </div>
+</section>
+
+<section class="faixa termo" id="termometro">
+  <div class="miolo">
+    <h2 data-i="ter.h2">Seu negócio aguenta? Faça o teste em 1 minuto.</h2>
+    <p class="sub" data-i="ter.sub">Responda do jeito que é hoje. A conta é feita aqui no seu celular e nada é enviado.</p>
+    <div class="caixa">
+      <div>
+        <label class="q" data-i="ter.q1">Quanto você vende por mês?</label>
+        <div class="op" data-q="venda"><button type="button" data-v="8000" data-i="ter.v1">até R$ 10 mil</button><button type="button" data-v="20000" data-i="ter.v2">R$ 10 a 30 mil</button><button type="button" data-v="55000" data-i="ter.v3">R$ 30 a 80 mil</button><button type="button" data-v="120000" data-i="ter.v4">mais de R$ 80 mil</button></div>
+        <label class="q" data-i="ter.q2">Quanto disso é fiado ou a prazo?</label>
+        <div class="op" data-q="fiado"><button type="button" data-v="0.15" data-i="ter.f1">pouco</button><button type="button" data-v="0.4" data-i="ter.f2">mais ou menos a metade</button><button type="button" data-v="0.65" data-i="ter.f3">a maior parte</button><button type="button" data-v="0.9" data-i="ter.f4">quase tudo</button></div>
+        <label class="q" data-i="ter.q3">De cada 10 clientes do fiado, quantos atrasam?</label>
+        <div class="op" data-q="atraso"><button type="button" data-v="0.1" data-i="ter.a1">1 ou nenhum</button><button type="button" data-v="0.25" data-i="ter.a2">2 ou 3</button><button type="button" data-v="0.45" data-i="ter.a3">4 ou 5</button><button type="button" data-v="0.65" data-i="ter.a4">6 ou mais</button></div>
+        <label class="q" data-i="ter.q4">Marque o que você já faz:</label>
+        <div class="hab">
+          <label><input type="checkbox" data-h="anota"><span data-i="ter.k1">Anoto toda venda e todo pagamento no mesmo dia</span></label>
+          <label><input type="checkbox" data-h="lucro"><span data-i="ter.k2">Sei quanto sobrou no mês passado</span></label>
+          <label><input type="checkbox" data-h="recibo"><span data-i="ter.k3">Mando recibo em toda venda</span></label>
+          <label><input type="checkbox" data-h="separa"><span data-i="ter.k4">Separo o dinheiro de casa do dinheiro do negócio</span></label>
+        </div>
+      </div>
+      <div class="res" id="ter-res" aria-live="polite"></div>
+    </div>
+    <div class="nos">
+      <div class="selo" data-i="nos.selo">Feito na 25</div>
+      <p data-i="nos.p"><b>O MadruGO nasceu dentro de uma fábrica de estojos</b> que vende para a 25 de Março e o Brás. Ele faz o que a gente precisava todo dia: anotar na correria, cobrar sem constrangimento e saber, à noite, se o dia valeu a pena. Na 25, quem cresce anota tudo.</p>
     </div>
   </div>
 </section>
@@ -468,6 +522,23 @@ footer p{max-width:none}
       'fim.p': 'Estamos abrindo para os primeiros fabricantes e vendedores. O teste é grátis: chama a gente no WhatsApp e começa hoje.',
       'fim.zap': 'Chamar no WhatsApp', 'fim.app': 'ou abrir o app no computador', 'fim.msg': 'Oi! Quero testar o MadruGO.',
       'rodape': 'Para quem fabrica e vende na 25 de Março, no Brás e no Pari.',
+      'ter.h2': 'Seu negócio aguenta? Faça o teste em 1 minuto.', 'ter.sub': 'Responda do jeito que é hoje. A conta é feita aqui no seu celular e nada é enviado.',
+      'ter.q1': 'Quanto você vende por mês?', 'ter.v1': 'até R$ 10 mil', 'ter.v2': 'R$ 10 a 30 mil', 'ter.v3': 'R$ 30 a 80 mil', 'ter.v4': 'mais de R$ 80 mil',
+      'ter.q2': 'Quanto disso é fiado ou a prazo?', 'ter.f1': 'pouco', 'ter.f2': 'mais ou menos a metade', 'ter.f3': 'a maior parte', 'ter.f4': 'quase tudo',
+      'ter.q3': 'De cada 10 clientes do fiado, quantos atrasam?', 'ter.a1': '1 ou nenhum', 'ter.a2': '2 ou 3', 'ter.a3': '4 ou 5', 'ter.a4': '6 ou mais',
+      'ter.q4': 'Marque o que você já faz:', 'ter.k1': 'Anoto toda venda e todo pagamento no mesmo dia', 'ter.k2': 'Sei quanto sobrou no mês passado', 'ter.k3': 'Mando recibo em toda venda', 'ter.k4': 'Separo o dinheiro de casa do dinheiro do negócio',
+      'ter.vazio': '<b>Responda as 3 perguntas</b> e veja quanto do seu dinheiro está parado na mão dos clientes.',
+      'ter.ok': 'Negócio protegido', 'ter.amb': 'Negócio em risco', 'ter.out': 'Negócio em perigo',
+      'ter.parado': 'Todo mês, cerca de {m} das suas vendas atrasam. Em 1 ano, são', 'ter.ano': '{a} que deveriam estar no seu bolso.',
+      'ter.faz': 'O que o MadruGO faz por você:',
+      'ter.x.anota': '<b>Anota em 10 segundos</b>, por áudio no WhatsApp, na hora da venda.', 'ter.x.lucro': '<b>Mostra à noite</b> quanto entrou, quanto saiu e o que sobrou.',
+      'ter.x.recibo': '<b>Recibo assinado</b> na língua do cliente. Ninguém diz que não recebeu.', 'ter.x.separa': '<b>Separa o caixa</b> do negócio e o que vai para casa.',
+      'ter.x.cobra': '<b>Avisa todo dia de manhã</b> quem cobrar, com a mensagem pronta.', 'ter.x.tudo': '<b>Você já faz o certo.</b> O MadruGO faz isso em segundos e sem caderno.',
+      'ter.cta': 'Quero resolver isso grátis', 'ter.amigo': 'Mandar o teste para um amigo',
+      'ter.nota': 'Estimativa feita com as suas respostas, não com dados reais da sua loja.',
+      'ter.msg': 'Oi! Fiz o teste do MadruGO e deu "{nivel}": cerca de {m} por mês atrasando. Quero resolver isso.',
+      'ter.msgAmigo': 'Fiz o teste "Seu negócio aguenta?" do MadruGO, leva 1 minuto. Faz o seu: ',
+      'nos.selo': 'Feito na 25', 'nos.p': '<b>O MadruGO nasceu dentro de uma fábrica de estojos</b> que vende para a 25 de Março e o Brás. Ele faz o que a gente precisava todo dia: anotar na correria, cobrar sem constrangimento e saber, à noite, se o dia valeu a pena. Na 25, quem cresce anota tudo.',
       title: 'MadruGO — a gestão do seu negócio no WhatsApp',
     },
     es: {
@@ -520,6 +591,23 @@ footer p{max-width:none}
       'fim.p': 'Estamos abriendo para los primeros fabricantes y vendedores. La prueba es gratis: escríbenos por WhatsApp y empieza hoy.',
       'fim.zap': 'Escribir por WhatsApp', 'fim.app': 'o abrir la app en la computadora', 'fim.msg': '¡Hola! Quiero probar MadruGO.',
       'rodape': 'Para quien fabrica y vende en la 25 de Março, el Brás y el Pari.',
+      'ter.h2': '¿Tu negocio aguanta? Haz la prueba en 1 minuto.', 'ter.sub': 'Responde como es hoy. La cuenta se hace aquí en tu celular y no se envía nada.',
+      'ter.q1': '¿Cuánto vendes al mes?', 'ter.v1': 'hasta R$ 10 mil', 'ter.v2': 'R$ 10 a 30 mil', 'ter.v3': 'R$ 30 a 80 mil', 'ter.v4': 'más de R$ 80 mil',
+      'ter.q2': '¿Cuánto de eso es fiado o a plazo?', 'ter.f1': 'poco', 'ter.f2': 'más o menos la mitad', 'ter.f3': 'la mayor parte', 'ter.f4': 'casi todo',
+      'ter.q3': 'De cada 10 clientes de fiado, ¿cuántos se atrasan?', 'ter.a1': '1 o ninguno', 'ter.a2': '2 o 3', 'ter.a3': '4 o 5', 'ter.a4': '6 o más',
+      'ter.q4': 'Marca lo que ya haces:', 'ter.k1': 'Anoto cada venta y cada pago el mismo día', 'ter.k2': 'Sé cuánto me quedó el mes pasado', 'ter.k3': 'Mando recibo en cada venta', 'ter.k4': 'Separo el dinero de la casa del dinero del negocio',
+      'ter.vazio': '<b>Responde las 3 preguntas</b> y mira cuánto de tu dinero está parado en manos de los clientes.',
+      'ter.ok': 'Negocio protegido', 'ter.amb': 'Negocio en riesgo', 'ter.out': 'Negocio en peligro',
+      'ter.parado': 'Cada mes, cerca de {m} de tus ventas se atrasan. En 1 año, son', 'ter.ano': '{a} que deberían estar en tu bolsillo.',
+      'ter.faz': 'Lo que MadruGO hace por ti:',
+      'ter.x.anota': '<b>Anota en 10 segundos</b>, por audio en WhatsApp, en el momento de la venta.', 'ter.x.lucro': '<b>Te muestra en la noche</b> cuánto entró, cuánto salió y qué quedó.',
+      'ter.x.recibo': '<b>Recibo firmado</b> en el idioma del cliente. Nadie dice que no recibió.', 'ter.x.separa': '<b>Separa la caja</b> del negocio y lo que va para la casa.',
+      'ter.x.cobra': '<b>Te avisa cada mañana</b> a quién cobrar, con el mensaje listo.', 'ter.x.tudo': '<b>Ya haces lo correcto.</b> MadruGO lo hace en segundos y sin cuaderno.',
+      'ter.cta': 'Quiero resolverlo gratis', 'ter.amigo': 'Enviar la prueba a un amigo',
+      'ter.nota': 'Estimación hecha con tus respuestas, no con datos reales de tu tienda.',
+      'ter.msg': '¡Hola! Hice la prueba de MadruGO y salió "{nivel}": cerca de {m} al mes atrasándose. Quiero resolverlo.',
+      'ter.msgAmigo': 'Hice la prueba "¿Tu negocio aguanta?" de MadruGO, toma 1 minuto. Haz la tuya: ',
+      'nos.selo': 'Hecho en la 25', 'nos.p': '<b>MadruGO nació dentro de una fábrica de cartucheras</b> que vende para la 25 de Março y el Brás. Hace lo que necesitábamos cada día: anotar en el apuro, cobrar sin incomodidad y saber, en la noche, si el día valió la pena. En la 25, quien crece anota todo.',
       title: 'MadruGO — la gestión de tu negocio en WhatsApp',
     },
     zh: {
@@ -572,6 +660,23 @@ footer p{max-width:none}
       'fim.p': '我们正在向第一批厂家和批发商开放，试用免费：在 WhatsApp 上找我们，今天就开始。',
       'fim.zap': '在 WhatsApp 上联系', 'fim.app': '或在电脑上打开应用', 'fim.msg': '你好！我想试用 MadruGO。',
       'rodape': '专为在 25 de Março、Brás 和 Pari 做生产和批发的老板。',
+      'ter.h2': '你的生意撑得住吗？1分钟测一测。', 'ter.sub': '按现在的真实情况回答。计算只在你的手机上进行，不会发送任何数据。',
+      'ter.q1': '你每个月卖多少？', 'ter.v1': '1万雷亚尔以内', 'ter.v2': '1万到3万', 'ter.v3': '3万到8万', 'ter.v4': '8万以上',
+      'ter.q2': '其中赊账或分期占多少？', 'ter.f1': '很少', 'ter.f2': '大约一半', 'ter.f3': '大部分', 'ter.f4': '几乎全部',
+      'ter.q3': '每10个赊账客户里，有几个拖欠？', 'ter.a1': '1个或没有', 'ter.a2': '2到3个', 'ter.a3': '4到5个', 'ter.a4': '6个以上',
+      'ter.q4': '勾选你已经在做的：', 'ter.k1': '每笔销售和收款当天就记下来', 'ter.k2': '知道上个月赚了多少', 'ter.k3': '每笔销售都给收据', 'ter.k4': '家里的钱和生意的钱分开',
+      'ter.vazio': '<b>回答上面3个问题</b>，看看你有多少钱压在客户手里。',
+      'ter.ok': '生意很安全', 'ter.amb': '生意有风险', 'ter.out': '生意很危险',
+      'ter.parado': '每个月，你大约有{m}的货款被拖欠。一年下来，就是', 'ter.ano': '{a}，本该在你口袋里。',
+      'ter.faz': 'MadruGO 帮你做到：',
+      'ter.x.anota': '<b>10秒记账</b>，卖货时在 WhatsApp 发条语音就行。', 'ter.x.lucro': '<b>每晚告诉你</b>进了多少、出了多少、剩了多少。',
+      'ter.x.recibo': '<b>签名收据</b>，用客户的语言。谁也不能说没收到货。', 'ter.x.separa': '<b>分开</b>生意的钱和家里的钱。',
+      'ter.x.cobra': '<b>每天早上提醒</b>该向谁收款，消息已经写好。', 'ter.x.tudo': '<b>你已经做得很好。</b>MadruGO 几秒钟就能做到，不用本子。',
+      'ter.cta': '我要免费解决', 'ter.amigo': '把测试发给朋友',
+      'ter.nota': '根据你的回答估算，不是你店里的真实数据。',
+      'ter.msg': '你好！我做了 MadruGO 的测试，结果是"{nivel}"：每月大约{m}被拖欠。我想解决这个问题。',
+      'ter.msgAmigo': '我做了 MadruGO 的"你的生意撑得住吗？"测试，只要1分钟。你也来测测：',
+      'nos.selo': '诞生于25街', 'nos.p': '<b>MadruGO 诞生于一家笔袋工厂</b>，这家工厂给 25 de Março 和 Brás 供货。它做的正是我们每天需要的：忙的时候也能记账，收款不尴尬，晚上一看就知道今天值不值。在25街，生意做大的人都记账。',
       title: 'MadruGO — 用 WhatsApp 管好你的生意',
     },
   };
@@ -618,6 +723,7 @@ footer p{max-width:none}
     document.querySelectorAll('[data-cta]').forEach(a => a.href = '#comecar');
     document.getElementById('indicar-zap').href = 'https://wa.me/?text=' + encodeURIComponent(t['ind.msg'] + link(l));
     try { localStorage.setItem('madrugo-lingua', l); } catch (e) {}
+    if (typeof termometro === 'function' && document.getElementById('ter-res')) termometro();
   }
   function mostrarRecibo(l) {
     document.querySelector('[data-recibo="vitrine"]').innerHTML = recibo(l);
@@ -629,6 +735,40 @@ footer p{max-width:none}
     const b = e.currentTarget;
     try { await navigator.clipboard.writeText(link(atual)); b.textContent = T[atual]['ind.copiado']; setTimeout(() => b.textContent = T[atual]['ind.copiar'], 2200); } catch (err) { prompt('', link(atual)); }
   });
+
+  // ---------- Termômetro do negócio ----------
+  const TER = { venda: null, fiado: null, atraso: null };
+  const brl = v => 'R$ ' + Math.round(v).toLocaleString('pt-BR');
+  function termometro() {
+    const t = T[atual], el = document.getElementById('ter-res');
+    if (TER.venda == null || TER.fiado == null || TER.atraso == null) { el.innerHTML = `<p>${t['ter.vazio']}</p>`; return null; }
+    const hab = [...document.querySelectorAll('#termometro [data-h]')];
+    const sim = hab.filter(h => h.checked).length;
+    const mes = Math.round(TER.venda * TER.fiado * TER.atraso / 100) * 100, ano = mes * 12; // "cerca de": arredonda na centena
+    const pts = sim * 20 + ({ 0.1: 20, 0.25: 14, 0.45: 7, 0.65: 0 })[TER.atraso];
+    const nivel = pts >= 70 ? 'ok' : pts >= 40 ? 'amb' : 'out';
+    const cor = { ok: '#1FAF6B', amb: '#F59E0B', out: '#E5484D' }[nivel];
+    const faltas = hab.filter(h => !h.checked).map(h => 'ter.x.' + h.dataset.h);
+    if (TER.atraso >= 0.25) faltas.push('ter.x.cobra');
+    const itens = (faltas.length ? faltas : ['ter.x.tudo']).map(k => `<li>${t[k]}</li>`).join('');
+    const msg = t['ter.msg'].replace('{nivel}', t['ter.' + nivel]).replace('{m}', brl(mes));
+    const cta = ZAP ? `https://wa.me/${ZAP}?text=${encodeURIComponent(msg)}` : 'https://app.madrugo.com.br';
+    const amigo = 'https://wa.me/?text=' + encodeURIComponent(t['ter.msgAmigo'] + link(atual) + '#termometro');
+    el.innerHTML = `<div class="luz" style="--c:${cor}"><i>${pts}</i><b>${t['ter.' + nivel]}</b></div>
+      <p class="parado">${t['ter.parado'].replace('{m}', `<b>${brl(mes)}</b>`)}<strong>${t['ter.ano'].replace('{a}', brl(ano))}</strong></p>
+      <p>${t['ter.faz']}</p><ul class="falta">${itens}</ul>
+      <div class="botoes"><a class="botao zap" href="${cta}"${ZAP ? ' target="_blank" rel="noopener"' : ''}>${t['ter.cta']}</a><a class="amigo" href="${amigo}" target="_blank" rel="noopener">${t['ter.amigo']}</a></div>
+      <p class="nota">${t['ter.nota']}</p>`;
+    return { nivel, pts, mes, ano };
+  }
+  document.querySelectorAll('#termometro [data-q]').forEach(g => g.addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    TER[g.dataset.q] = +b.dataset.v;
+    g.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+    termometro();
+  }));
+  document.querySelectorAll('#termometro [data-h]').forEach(h => h.addEventListener('change', termometro));
+  window.__termometro = termometro;
 
   let inicial = new URLSearchParams(location.search).get('l');
   if (!inicial) { try { inicial = localStorage.getItem('madrugo-lingua'); } catch (e) {} }
