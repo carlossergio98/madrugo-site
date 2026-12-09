@@ -2,8 +2,8 @@
 const { chromium } = require('playwright');
 const AXE = require('fs').readFileSync(require.resolve('axe-core/axe.min.js', { paths: [...(process.env.NODE_PATH || '').split(':'), '/tmp/gs/node_modules'].filter(Boolean) }), 'utf8');
 (async () => { const b = await chromium.launch(); const out = [];
-  for (const pg of ['index.html', 'manual/index.html']) for (const tema of ['light', 'dark']) for (const w of [360, 390]) {
-    const p = await b.newPage({ viewport: { width: w, height: 800 }, colorScheme: tema }); const errs = [];
+  for (const pg of ['index.html', 'manual/index.html', 'privacidade/index.html', 'termos/index.html']) for (const tema of ['light', 'dark']) for (const w of [360, 390]) {
+    const p = await b.newPage({ viewport: { width: w, height: 800 }, colorScheme: tema, bypassCSP: true }); const errs = [];
     p.on('pageerror', e => errs.push(e.message)); p.on('console', m => { if (m.type() === 'error' && !/ERR_FAILED/.test(m.text())) errs.push(m.text()); });
     await p.route(/fonts\.(googleapis|gstatic)/, r => r.abort());
     await p.route(/cdn\.jsdelivr\.net\/npm\/gsap/, r => r.fulfill({ path: require.resolve('gsap/dist/gsap.min.js', { paths: [...(process.env.NODE_PATH || '').split(':'), '/tmp/gs/node_modules'].filter(Boolean) }), contentType: 'text/javascript' }));
