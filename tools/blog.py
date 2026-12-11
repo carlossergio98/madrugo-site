@@ -7,6 +7,33 @@ RAIZ = os.path.join(os.path.dirname(__file__), '..')
 
 POSTS = [
  {
+  'slug': 'natal-fraco-bras-25-de-marco-2026',
+  'data': '2026-12-11',
+  'tag': 'Notícias do Brás',
+  'titulo': 'Natal mais fraco no Brás e na 25: o que fazer com a mercadoria parada',
+  'resumo': 'Lojista reclama de rua vazia e de estoque encalhado em dezembro. Mas tem quem esteja vendendo, e o atacado está segurando melhor que o varejo.',
+  'ligeiro': ['Muito cliente agora pesquisa e compra pelo celular, antes de pisar na rua.',
+              'No Brás, tem fabricante com mais da metade das peças paradas em pleno dezembro.',
+              'Quem vende no atacado, para revendedor, está sentindo menos que o varejo.'],
+  'corpo': """
+<p>Quem passou pela 25 de Março nesta semana viu: em dezembro a rua costuma lotar, e este ano está mais vazia. Uma reportagem de 9 de dezembro contou que o movimento, que nessa época chega perto de 1 milhão de pessoas por dia, caiu para algo em torno de 180 mil. O motivo mais citado é o celular. O cliente pesquisa preço no telefone, às vezes dentro da própria loja, e muita gente prefere pedir online para fugir da muvuca.</p>
+<p>No Brás o relato é parecido. Um atacadista de roupas contou à Folha que no começo de dezembro do ano passado já tinha vendido quase tudo. Este ano, mais da metade das peças continua na prateleira. Ele também não conseguiu subir o preço para cobrir tecido e aluguel mais caros, e resumiu assim: antes sobrava um pouco de lucro, agora é só para se manter.</p>
+<h2>Por que está assim</h2>
+<p>A associação dos lojistas do Brás (Alobrás) aponta as bets: muita família se enrolou em dívida e está usando o 13º para pagar conta, não para comprar presente. A FecomercioSP calcula que o varejo da cidade de São Paulo deve fechar 2026 com queda de 10,3%.</p>
+<p>Tem também a briga com as plataformas de fora. Para a Alobrás, o fim da "taxa das blusinhas" deixou os sites estrangeiros pagando proporcionalmente menos imposto que quem produz aqui.</p>
+<h2>Nem tudo está parado</h2>
+<p>A Univinco, que reúne os lojistas da 25, ainda espera fechar o fim de ano até 8% acima de 2025, com as vendas reagindo depois do Halloween. Um gerente de loja de brinquedos do Brás disse que o atacado está indo melhor que o varejo, e uma confeccionista contou que o caixa melhorou com a procura por peça vermelha. Quem tem o que o cliente quer agora, e chega até ele, está vendendo.</p>
+<h2>O que dá pra fazer nesta reta final</h2>
+<ol><li><b>Vá atrás do revendedor, não espere ele vir.</b> Mande foto e preço no WhatsApp para quem já comprou de você. O cliente que pesquisa no celular é o mesmo que responde mensagem.</li>
+<li><b>Desconto para quem leva volume.</b> Peça parada custa aluguel. Melhor girar com margem menor do que chegar em fevereiro com o estoque cheio.</li>
+<li><b>Cuidado com o fiado.</b> Com o cliente endividado, vender a prazo é arriscado. Venda, mas anote tudo e cobre na data.</li>
+<li><b>Olhe quanto está sobrando de verdade.</b> Tecido e aluguel subiram. Se o preço não acompanhou, é bom saber o tamanho do aperto antes de comprar mais matéria-prima para janeiro.</li></ol>
+<div class="caixa-madrugo"><b>No MadruGO</b><p>Fechou com um revendedor pelo WhatsApp? Mande pro robô <code>vendi 2 fardos pro Wilson, metade agora e o resto em 15 dias</code>. Ele faz o recibo com a sua marca e te lembra de quem está atrasado. No fim do mês, pergunte <code>quanto sobrou esse mês?</code> para ver o que entrou, o que saiu com tecido e aluguel, e o que ficou no bolso.</p></div>
+""",
+  'fontes': [('Encontra 25 de Março: compras online mudam movimento na 25 (10/12/2026)', 'https://www.encontra25demarco.com.br/compras-online-mudam-movimento-na-25-de-marco/'),
+             ('Folha de S.Paulo (C-level): varejo chega ao Natal pressionado por endividamento (10/12/2026)', 'https://khanlist.com/story/varejo-chega-ao-natal-pressionado-por-endividamento-b049b229')],
+ },
+ {
   'slug': 'teto-do-mei-110-mil-2027',
   'data': '2026-12-11',
   'tag': 'MEI',
