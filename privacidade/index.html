@@ -2,15 +2,14 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <link rel="canonical" href="https://madrugo.com.br/privacidade/">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Política de privacidade · MadruGO</title>
 <meta name="description" content="O que o MadruGO guarda, para quê, com quem divide e como você pede ou apaga os seus dados. Em linguagem simples, de acordo com a LGPD (Lei 13.709/2018).">
 <meta name="theme-color" content="#0E1A3A">
 <link rel="icon" href="../assets/icone-180.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:ital,wght@0,800;1,800&display=swap" rel="stylesheet">
+<link href="../assets/fontes/fontes.css" rel="stylesheet">
 <style>
 :root{--noite:#0E1A3A;--aurora:#FFB800;--dia:#FFF8EC;--tinta:#131A2E;--cinza:#4F5875;--linha:#F0E3CC}
 *{box-sizing:border-box}body{margin:0;font:400 17px/1.65 Inter,system-ui,sans-serif;color:var(--tinta);background:var(--dia)}
@@ -36,6 +35,7 @@ footer{background:var(--noite);color:#D9DEF0;padding:26px 0;font-size:.95rem}
 <div class="quadro"><ul>
 <li>Guardamos só o que precisa para anotar suas vendas, cobranças e produção.</li>
 <li>Não vendemos e não mostramos seus dados para ninguém. Cada conta só enxerga o que é dela.</li>
+<li>Sem cookies de propaganda, sem pixel, sem Google Analytics.</li>
 <li>A conversa com o robô some em 24 horas. Áudio vira texto e não é guardado.</li>
 <li>No WhatsApp do MadruGO: mande <code>meus dados</code> para receber tudo o que guardamos, ou <code>apagar minha conta</code> para apagar tudo. Os dois pedem o seu PIN.</li>
 </ul></div></section>
@@ -97,9 +97,18 @@ footer{background:var(--noite);color:#D9DEF0;padding:26px 0;font-size:.95rem}
 </ul>
 <p>Os mesmos comandos funcionam em espanhol (<code>mis datos</code>, <code>borrar mi cuenta</code>) e em chinês (<code>我的数据</code>, <code>删除账号</code>).</p></section>
 
+<section id="cookies"><h2>Cookies, pixel e rastreamento</h2>
+<ul>
+<li>O site e o app <b>não usam</b> cookies de propaganda, pixel do Facebook/Meta, Google Analytics ou qualquer outro rastreador. Por isso não aparece aviso de cookies: não há nada para aceitar.</li>
+<li>O site guarda no seu navegador só a língua que você escolheu (português, espanhol ou chinês), para abrir certo da próxima vez. Isso fica no seu aparelho e não é enviado para nós.</li>
+<li>O app Gestão guarda os seus dados no próprio aparelho, para funcionar sem internet. Se você ligar a nuvem, eles vão também para o nosso servidor, protegidos pelo seu e-mail e PIN.</li>
+<li>Fontes e animações do site são servidas pelo próprio madrugo.com.br, sem passar por Google ou outras empresas.</li>
+</ul>
+<p>Se um dia usarmos alguma ferramenta de medição ou anúncio, esta página vai dizer qual é, e o site vai pedir a sua permissão antes.</p></section>
+
 <section><h2>Segurança</h2>
-<p>A conexão é sempre criptografada (HTTPS). Cada conta só acessa os próprios dados. O PIN protege o relatório, o link do computador e os seus dados. O servidor bloqueia quem erra senha ou link muitas vezes seguidas. Se acontecer um incidente que possa trazer risco a você, avisamos pelo WhatsApp e comunicamos a ANPD.</p></section>
+<p>A conexão é sempre criptografada (HTTPS). Cada conta só acessa os próprios dados: todo pedido ao banco de dados é filtrado pela sua conta no servidor, e o banco não fica aberto para o navegador. O PIN protege o relatório, o link do computador e os seus dados. O servidor bloqueia quem erra senha ou link muitas vezes seguidas. Se acontecer um incidente que possa trazer risco a você, avisamos pelo WhatsApp e comunicamos a ANPD.</p></section>
 </main>
-<footer><div class="miolo"><p>Atualizado em 11 de dezembro de 2026 · <a href="/privacidade/">Privacidade</a> · <a href="/termos/">Termos de uso</a> · <a href="/manual/">Manual</a></p></div></footer>
+<footer><div class="miolo"><p>Atualizado em 11 de dezembro de 2026 · <a href="/privacidade/">Privacidade</a> · <a href="/termos/">Termos de uso</a> · <a href="/termos/#cancelar">Cancelar</a> · <a href="/termos/#reembolso">Reembolso</a> · <a href="/manual/">Manual</a></p></div></footer>
 </body>
 </html>

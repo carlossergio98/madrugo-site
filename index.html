@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self' https://wa.me">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self' https://wa.me">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="canonical" href="https://madrugo.com.br/">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -16,9 +16,7 @@
 <meta property="og:type" content="website">
 <link rel="icon" href="assets/icone-180.png">
 <link rel="apple-touch-icon" href="assets/icone-180.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:ital,wght@0,700;0,800;1,800&display=swap" rel="stylesheet">
+<link href="assets/fontes/fontes.css" rel="stylesheet">
 <style>
 :root{
   --noite:#0E1A3A; --noite-funda:#070D22; --aurora:#FFB800; --nascer:#FF6B2C;
@@ -266,7 +264,7 @@ footer p{max-width:none}
   .botao{transition:none}
 }
 </style>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" integrity="sha384-HOvlOYPIs/zjoIkWUGXkVmXsjr8GuZLV+Q+rcPwmJOVZVpvTSXQChiN4t9Euv9Vc" crossorigin="anonymous" defer></script>
+<script src="assets/gsap.min.js"></script>
 </head>
 <body>
 
@@ -427,7 +425,7 @@ footer p{max-width:none}
 <footer>
   <div class="miolo">
     <img src="assets/madrugo-logo.svg" alt="MadruGO" width="185" height="40">
-    <p><span data-i="rodape">Para quem fabrica e vende na 25 de Março, no Brás e no Pari.</span> · <a href="/manual/" data-manual data-i="nav.manual">Manual</a> · <a href="/blog/">Blog</a> · <a href="/privacidade/">Privacidade</a> · <a href="/termos/">Termos</a></p>
+    <p><span data-i="rodape">Para quem fabrica e vende na 25 de Março, no Brás e no Pari.</span> · <a href="/manual/" data-manual data-i="nav.manual">Manual</a> · <a href="/blog/">Blog</a> · <a href="/privacidade/">Privacidade</a> · <a href="/termos/">Termos</a> · <a href="/termos/#cancelar">Cancelar</a> · <a href="/termos/#reembolso">Reembolso</a></p>
   </div>
 </footer>
 

@@ -172,7 +172,7 @@ CSS += '''
 article h2{margin-top:26px}
 ol,ul{max-width:68ch}
 '''
-CSP = "default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'self'"
+CSP = "default-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'self'"
 MES = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro']
 def data_br(d): a, m, dd = d.split('-'); return f'{int(dd)} de {MES[int(m)-1]} de {a}'
 def limpo(s): return re.sub('<[^>]+>', '', s)
@@ -191,8 +191,7 @@ def pagina(titulo, descricao, canonico, miolo, nivel):
 <meta property="og:title" content="{html.escape(titulo)}"><meta property="og:description" content="{html.escape(descricao)}"><meta property="og:image" content="{SITE}/assets/compartilhar.jpg">
 <meta name="theme-color" content="#0E1A3A">
 <link rel="icon" href="{pre}assets/icone-180.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:ital,wght@0,800;1,800&display=swap" rel="stylesheet">
+<link href="{pre}assets/fontes/fontes.css" rel="stylesheet">
 <style>{CSS}</style>
 </head>
 <body>
@@ -201,7 +200,7 @@ def pagina(titulo, descricao, canonico, miolo, nivel):
   {miolo[0]}
 </header>
 <main class="miolo">{miolo[1]}</main>
-<footer><div class="miolo">MadruGO · Anota, controla e resolve. · <a href="/">Site</a> · <a href="/manual/">Manual</a> · <a href="/blog/">Blog</a></div></footer>
+<footer><div class="miolo">MadruGO · Anota, controla e resolve. · <a href="/">Site</a> · <a href="/manual/">Manual</a> · <a href="/blog/">Blog</a> · <a href="/privacidade/">Privacidade</a> · <a href="/termos/">Termos</a> · <a href="/termos/#cancelar">Cancelar</a></div></footer>
 </body>
 </html>
 '''
