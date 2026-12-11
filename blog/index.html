@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'self'">
+<link rel="canonical" href="https://madrugo.com.br/blog/">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blog do MadruGO: imposto, nota fiscal e MEI sem enrolação</title>
+<meta name="description" content="Notícias e guias de imposto, nota fiscal, MEI e produção para fabricantes do Brás, 25 de Março e Pari.">
+<meta property="og:title" content="Blog do MadruGO: imposto, nota fiscal e MEI sem enrolação"><meta property="og:description" content="Notícias e guias de imposto, nota fiscal, MEI e produção para fabricantes do Brás, 25 de Março e Pari."><meta property="og:image" content="https://madrugo.com.br/assets/compartilhar.jpg">
+<meta name="theme-color" content="#0E1A3A">
+<link rel="icon" href="../assets/icone-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:ital,wght@0,800;1,800&display=swap" rel="stylesheet">
+<style>
+:root{--noite:#0E1A3A;--aurora:#FFB800;--nascer:#FF6B2C;--dia:#FFF8EC;--tinta:#131A2E;--cinza:#5B6480;--verde:#1FAF6B;--linha:#F0E3CC}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:400 17px/1.65 Inter,system-ui,"PingFang SC","Noto Sans SC",sans-serif;color:var(--tinta);background:var(--dia)}
+a{color:inherit}:focus-visible{outline:3px solid var(--aurora);outline-offset:3px;border-radius:6px}
+header{background:var(--noite);color:#fff}
+.miolo{width:min(860px,100% - 36px);margin-inline:auto}
+.topo{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:20px 0 10px}
+.topo img{height:40px;width:auto}
+.linguas{display:flex;gap:6px}
+.linguas button{font:700 .9rem Inter,sans-serif;color:#fff;background:transparent;border:1.5px solid rgba(255,255,255,.35);border-radius:999px;padding:7px 14px;cursor:pointer}
+.linguas button[aria-pressed=true]{background:var(--aurora);color:var(--noite);border-color:var(--aurora)}
+.capa{padding:26px 0 34px}
+h1,h2,h3{font-family:Montserrat,"PingFang SC","Noto Sans SC",system-ui,sans-serif;font-weight:800;line-height:1.15;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(2rem,6vw,3rem);font-style:italic}
+.capa p{color:#D9DEF0;margin:12px 0 0;max-width:58ch}
+nav.indice{background:#fff;border-bottom:1px solid var(--linha);position:sticky;top:0;z-index:2}
+nav.indice ol{list-style:none;margin:0;padding:10px 0;display:flex;gap:8px;overflow-x:auto}
+nav.indice a{display:block;white-space:nowrap;text-decoration:none;font-weight:600;font-size:.92rem;padding:6px 12px;border-radius:999px;background:var(--dia)}
+main{padding:10px 0 60px}
+section{padding:34px 0 6px;border-bottom:1px solid var(--linha)}
+section:last-of-type{border:0}
+h2{font-size:1.6rem;margin-bottom:12px}
+h3{font-size:1.1rem;margin:22px 0 6px}
+p{margin:8px 0;max-width:68ch}
+ol.passos{padding-left:1.3em}ol.passos li{margin:6px 0}
+.wa{display:flex;flex-direction:column;gap:8px;background:#E9E4DA;border-radius:18px;padding:14px;margin:14px 0;max-width:460px}
+.wa div{max-width:85%;padding:8px 12px;border-radius:12px;font-size:.95rem;line-height:1.45;white-space:pre-line}
+.wa .eu{align-self:flex-end;background:#D7F5C9}
+.wa .robo{align-self:flex-start;background:#fff}
+.wa .robo b{color:var(--noite)}
+.dica{background:#fff;border:1px solid var(--linha);border-left:5px solid var(--aurora);border-radius:12px;padding:12px 16px;margin:14px 0}
+.alerta{border-left-color:var(--nascer)}
+code{font:600 .95em Inter,sans-serif;background:#fff;border:1px solid var(--linha);border-radius:6px;padding:1px 6px}
+table{border-collapse:collapse;width:100%;margin:10px 0;background:#fff;border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--linha);font-size:.95rem;vertical-align:top}
+th{background:var(--noite);color:#fff;font-weight:600}
+footer{background:var(--noite);color:#AEB7D6;padding:26px 0;font-size:.9rem}
+[data-l]{display:none}
+html[lang=pt-BR] [data-l=pt],html[lang=es] [data-l=es],html[lang=zh-CN] [data-l=zh]{display:revert}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.cartoes{display:grid;gap:14px;margin:20px 0}
+.cartao{display:block;background:#fff;border:1px solid var(--linha);border-radius:16px;padding:18px 20px;text-decoration:none}
+.cartao:hover{border-color:var(--aurora)}
+.cartao h2{font-size:1.25rem;margin:6px 0}
+.etiqueta{display:inline-block;font:700 .8rem Inter,sans-serif;color:var(--noite);background:#FFE7A8;border-radius:999px;padding:2px 10px}
+.data{color:var(--cinza);font-size:.9rem}
+.ligeiro{background:var(--noite);color:#fff;border-radius:16px;padding:16px 20px;margin:18px 0}
+.ligeiro strong{color:var(--aurora);font-family:Montserrat,sans-serif}
+.ligeiro ul{margin:8px 0 0;padding-left:1.2em}.ligeiro li{margin:6px 0}
+.caixa-madrugo{background:#fff;border:1px solid var(--linha);border-left:5px solid var(--verde);border-radius:12px;padding:12px 16px;margin:18px 0}
+.aviso{color:var(--cinza);font-size:.92rem;border-top:1px solid var(--linha);margin-top:28px;padding-top:12px}
+article h2{margin-top:26px}
+ol,ul{max-width:68ch}
+</style>
+</head>
+<body>
+<header>
+  <div class="miolo topo"><a href="/" aria-label="MadruGO"><img src="../assets/madrugo-logo-claro.svg" alt="MadruGO" width="185" height="40"></a><a href="/blog/" style="color:#fff;font-weight:700;text-decoration:none">Blog</a></div>
+  <div class="miolo capa"><h1>Fica ligeiro</h1><p>Imposto, nota fiscal, MEI e produção: o que mudou e o que fazer, em português claro, para quem fabrica e vende no Brás, na 25 de Março e no Pari.</p></div>
+</header>
+<main class="miolo"><div class="cartoes"><a class="cartao" href="/blog/teto-do-mei-110-mil-2027/"><span class="etiqueta">MEI</span> <span class="data">11 de dezembro de 2026</span><h2>Teto do MEI sobe para R$ 110 mil em 2027 (e dívidas podem ser perdoadas)</h2><p>A lei já foi sancionada: quem fatura entre R$ 81 mil e R$ 110 mil por ano pode continuar MEI em 2027. Veja o que muda e o que fazer para não perder o perdão das dívidas.</p></a><a class="cartao" href="/blog/nota-fiscal-mei-2027/"><span class="etiqueta">Nota fiscal</span> <span class="data">11 de dezembro de 2026</span><h2>Nota fiscal do MEI em 2027: o que muda de verdade</h2><p>A partir de janeiro, o MEI precisa de documento fiscal em toda venda. Para cliente pessoa física existe uma saída; para lojista com CNPJ, a nota continua obrigatória.</p></a><a class="cartao" href="/blog/das-mei-2026-valor-vencimento/"><span class="etiqueta">MEI</span> <span class="data">11 de dezembro de 2026</span><h2>DAS do MEI: quanto pagar e quando vence</h2><p>Em 2026 o DAS de quem fabrica ou vende produto é R$ 82,05 e vence todo dia 20. Em janeiro o valor muda junto com o salário mínimo.</p></a><a class="cartao" href="/blog/reforma-tributaria-cbs-ibs-pequeno-fabricante/"><span class="etiqueta">Reforma tributária</span> <span class="data">11 de dezembro de 2026</span><h2>Reforma tributária: CBS e IBS em palavras simples, para o pequeno fabricante</h2><p>Cinco impostos viram dois, aos poucos, até 2033. O MEI e o Simples continuam, mas quem vende para empresa grande precisa ficar de olho no tal do crédito.</p></a></div><p class="aviso">Os textos explicam regras gerais e citam as fontes. Não substituem o seu contador: cada empresa tem a sua situação.</p></main>
+<footer><div class="miolo">MadruGO · Anota, controla e resolve. · <a href="/">Site</a> · <a href="/manual/">Manual</a> · <a href="/blog/">Blog</a></div></footer>
+</body>
+</html>
