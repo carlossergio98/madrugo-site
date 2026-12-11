@@ -28,6 +28,12 @@ Muitos são peruanos, bolivianos, equatorianos e chineses: português simples aj
 - Chinês: 口语, como comerciante falando no WeChat. Evite 客服腔, "赋能""至关重要""深入探讨""无缝""闭环",
   abertura "随着……的发展", quatro caracteres em série, "进行+动词", muito "被". Pode usar Pix, boleto, Brás direto.
 
+## Vale para o site inteiro (pt, es e zh), não só para o blog
+- Espanhol do site: "carteras" (não "bolsos"), "puesto" (não "box"), "Excel" (não "planillas": no Peru planilla é folha de pagamento),
+  "útiles" para papelaria, "harto", "al toque", "listo". Sugestões de clientes peruanos e bolivianos entram aqui.
+- Chinês do site: fale de "账" e "档口", não de "面板/数据"; frases como comerciante fala (照现在的情况回答就行).
+- Quando um cliente sugerir uma palavra melhor, anote aqui na lista acima e troque no site.
+
 ## Antes de publicar
 Leia em voz alta. Se alguma frase parecer anúncio ou redação de escola, reescreva como você falaria pro vizinho de box.
 
