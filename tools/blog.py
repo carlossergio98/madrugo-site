@@ -10,28 +10,31 @@ POSTS = [
   'slug': 'incendio-predio-25-de-marco-dezembro-2026',
   'data': '2026-12-14',
   'tag': 'Notícias do Brás',
-  'titulo': 'Incêndio em prédio perto da 25 de Março: o que se sabe e o que fazer hoje',
-  'resumo': 'O fogo começou na noite de domingo num prédio comercial da Rua Comendador Afonso Kherlakian. Tem risco de desabamento e a área está isolada. Veja como se organizar se a sua loja ou o seu fornecedor fica ali.',
-  'ligeiro': ['O fogo atingiu um prédio comercial de <b>sete andares</b> na Rua Comendador Afonso Kherlakian, 80.',
-              'Os bombeiros alertam para <b>risco de desabamento</b>. Não entre na área isolada.',
-              'Um segurança teve queimaduras nas mãos. A causa ainda não foi divulgada.'],
+  'titulo': 'Incêndio em 4 prédios perto da 25 de Março: o que se sabe e o que fazer',
+  'resumo': 'O fogo começou perto da meia-noite de domingo na Rua Comendador Afonso Kherlakian e foi controlado de manhã. Um prédio de sete andares ainda corre risco de desabar e as ruas em volta seguem fechadas.',
+  'ligeiro': ['O fogo atingiu <b>quatro prédios</b> e foi controlado na manhã de segunda. Os bombeiros seguem no rescaldo.',
+              'O prédio de sete andares ainda tem <b>risco de desabamento</b>. Não há previsão de quando a área será liberada.',
+              'Ruas em volta estão fechadas. Ligue para a galeria antes de sair de casa.'],
   'corpo': """
-<p>Um incêndio atingiu na noite de domingo, 13 de dezembro, um prédio comercial na região da 25 de Março. O endereço é a Rua Comendador Afonso Kherlakian, 80. O prédio tem sete andares e o fogo tomou pelo menos três deles.</p>
-<p>Este texto foi escrito na manhã de segunda, 14, com o que os jornais tinham publicado até ali. A situação ainda está mudando.</p>
+<p>Um incêndio começou por volta das 23h56 de domingo, 13 de dezembro, num comércio da Rua Comendador Afonso Kherlakian, 80, na região da 25 de Março. O fogo se espalhou e atingiu quatro prédios. Segundo o governo do estado, foi controlado no começo da manhã de segunda.</p>
+<p>Este texto foi atualizado às 15h de segunda, 14, com o que o governo de SP e os jornais tinham publicado até ali. Ainda pode mudar.</p>
 <h2>O que se sabe até agora</h2>
-<ul><li>Na primeira atualização do Corpo de Bombeiros eram 52 bombeiros e 17 viaturas. De manhã, jornais já falavam em cerca de 60 bombeiros e mais de 20 viaturas.</li>
-<li>Parte da estrutura cedeu durante a madrugada. Os relatos divergem: uns falam em parte da fachada, outros em uma parede. Os bombeiros alertam para risco de colapso.</li>
-<li>Segundo a TV Globo, ao menos 30 lojas foram atingidas. Esse número ainda não é oficial.</li>
-<li>Um segurança teve queimaduras nas mãos e foi levado para atendimento. Não há relato de outras vítimas.</li>
-<li>A Enel cortou a energia nas imediações. A causa ainda não foi divulgada.</li></ul>
-<p>Até a manhã de segunda não havia confirmação de que as galerias e lojas do entorno iam abrir normalmente.</p>
+<ul><li>Trabalharam cerca de 65 bombeiros e mais de 20 viaturas, segundo o governo do estado.</li>
+<li>Os bombeiros fazem o rescaldo em três prédios. No prédio de sete andares o fogo ainda era combatido pelo lado de fora ao meio-dia.</li>
+<li>Algumas paredes caíram e parte de uma fachada desabou. O prédio de sete andares tem colunas e vigas deformadas e pode cair.</li>
+<li>O número de lojas atingidas ainda não bate: vários jornais falam em mais de 30, o Estadão fala em sete.</li>
+<li>Um segurança teve queimaduras nas mãos e foi levado à UPA Vergueiro. Não há relato de outras vítimas.</li>
+<li>A causa vai ser periciada. As autoridades também vão olhar se os prédios tinham o AVCB, o certificado dos bombeiros.</li></ul>
+<h2>Ruas e lojas do entorno</h2>
+<p>A CET fechou a Rua Comendador Afonso Kherlakian e cruzamentos da Carlos de Souza Nazaré com a 25 de Março e com a Prestes Maia, além da Senador Queirós com a Augusto Severo. Os ônibus da manhã rodaram normal.</p>
+<p>Jornais falam em 20 imóveis interditados por precaução. A Defesa Civil ainda vai vistoriar a área depois que tudo esfriar, e só então define o que fica fechado. Não há previsão de liberação. A Univinco, associação dos lojistas da 25, disse que ainda não tinha informação oficial.</p>
 <h2>Se a sua loja ou o seu fornecedor fica ali</h2>
 <ol><li><b>Não vá às cegas.</b> Antes de sair, ligue para um vizinho de box ou para a administração da galeria. Área isolada não é lugar de buscar mercadoria.</li>
-<li><b>Avise quem ia buscar pedido.</b> Mande mensagem para os revendedores que tinham retirada marcada hoje. Diga onde e quando vai dar pra entregar. Em dezembro, cliente sem resposta compra de outro.</li>
+<li><b>Avise quem ia buscar pedido.</b> Mande mensagem para os revendedores que tinham retirada marcada. Diga onde e quando vai dar pra entregar. Em dezembro, cliente sem resposta compra de outro.</li>
 <li><b>Se teve prejuízo, registre tudo.</b> Tire foto do que perdeu e junte as notas de compra da mercadoria. Seguro, aluguel e qualquer ajuda que aparecer vão pedir prova.</li>
 <li><b>Se você compra de alguém dali,</b> confirme se o seu pedido ficou bem antes de prometer prazo para o seu cliente.</li></ol>
 <h2>E para quem não foi atingido</h2>
-<p>Muito box do centro guarda tudo no papel: o caderno do fiado, as notas, o controle do mês. Num incêndio, isso vai junto com a mercadoria. Em novembro os bombeiros já tinham feito fiscalização no comércio do Brás antes das compras de fim de ano. Vale olhar hoje mesmo o extintor, a fiação e as saídas do seu espaço.</p>
+<p>Muito box do centro guarda tudo no papel: o caderno do fiado, as notas, o controle do mês. Num incêndio, isso vai junto com a mercadoria. Em novembro os bombeiros já tinham feito fiscalização no comércio do Brás antes das compras de fim de ano. Vale olhar hoje mesmo o extintor, a fiação, as saídas e se o seu prédio tem AVCB em dia.</p>
 <div class="caixa-madrugo"><b>No MadruGO</b><p>O que você anota no robô fica guardado fora da loja. Mande foto da nota de compra do tecido ou da mercadoria e ele guarda o comprovante. Anote o fiado assim: <code>vendi 10 fardos pra Maria, ela paga dia 30</code>. Se o caderno sumir, a lista de quem te deve continua no celular e no app Gestão, em app.madrugo.com.br.</p></div>
 <h2>O que fazer agora</h2>
 <ol><li>Se a sua loja fica perto, confirme com a galeria se dá pra abrir antes de sair de casa.</li>
@@ -39,10 +42,11 @@ POSTS = [
 <li>Se perdeu mercadoria, fotografe e junte as notas.</li>
 <li>Tire do papel o que não pode sumir: fiado, notas e contas do mês.</li></ol>
 """,
-  'fontes': [('Revista Fórum: incêndio atinge prédios na região da 25 de Março (14/12/2026)', 'https://revistaforum.com.br/brasil/incendio-25-de-marco-sp'),
-             ('Brasil 247: incêndio atinge prédios comerciais na região da 25 de Março (14/12/2026)', 'https://www.brasil247.com/brasil/incendio-atinge-predios-comerciais-na-regiao-da-rua-25-de-marco-em-sp'),
-             ('NC News: bombeiros alertam para risco de desabamento (14/12/2026)', 'https://ncnews.com.br/2026/12/14/incendio-atinge-predios-na-regiao-da-25-de-marco-e-bombeiros-alertam-para-risco-de-desabamento/'),
-             ('Corpo de Bombeiros PMESP no X: atualização da ocorrência', 'https://x.com/BombeirosPMESP/status/2132339278374137949'),
+  'fontes': [('Agência SP (governo do estado): bombeiros combatem incêndio na região da 25 de Março (14/12/2026)', 'https://www.agenciasp.sp.gov.br/seguranca-publica/corpo-de-bombeiros-de-sp-combate-incendio-na-regiao-da-25-de-marco/'),
+             ('Terra/Estadão: incêndio na 25 de Março é controlado, mas há risco de desabamento (14/12/2026, 13h16)', 'https://www.terra.com.br/noticias/brasil/cidades/video-incendio-na-25-de-marco-e-controlado-mas-ha-risco-de-desabamento,d1747025012f94f150d321ff9ac0bc44i4qvq8rv.html'),
+             ('Brasil 247: bombeiros iniciam rescaldo em 3 prédios na 25 de Março (14/12/2026)', 'https://www.brasil247.com/brasil/bombeiros-iniciam-fase-de-rescaldo-em-3-predios-na-25-de-marco-existe-risco-de-desabamento'),
+             ('TVT News: incêndio na 25 de Março atinge 4 prédios (14/12/2026)', 'https://tvtnews.com.br/incendio-na-25-de-marco-atinge-predios-em-sp/'),
+             ('Revista Oeste: incêndio atinge mais de 30 lojas (14/12/2026)', 'https://revistaoeste.com/brasil/incendio-na-25-de-marco-atinge-mais-de-30-lojas-e-deixa-predio-sob-risco-de-desabar/'),
              ('Polícia Militar de SP: bombeiros intensificam fiscalização no Brás para o fim de ano', 'https://portaldenoticias.policiamilitar.sp.gov.br/corpo-de-bombeiros-intensifica-fiscalizacao-no-bras-para-garantir-seguranca-nas-compras-de-fim-de-ano/')],
  },
  {
