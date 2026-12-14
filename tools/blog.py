@@ -7,6 +7,45 @@ RAIZ = os.path.join(os.path.dirname(__file__), '..')
 
 POSTS = [
  {
+  'slug': 'incendio-predio-25-de-marco-dezembro-2026',
+  'data': '2026-12-14',
+  'tag': 'Notícias do Brás',
+  'titulo': 'Incêndio em prédio perto da 25 de Março: o que se sabe e o que fazer hoje',
+  'resumo': 'O fogo começou na noite de domingo num prédio comercial da Rua Comendador Afonso Kherlakian. Tem risco de desabamento e a área está isolada. Veja como se organizar se a sua loja ou o seu fornecedor fica ali.',
+  'ligeiro': ['O fogo atingiu um prédio comercial de <b>sete andares</b> na Rua Comendador Afonso Kherlakian, 80.',
+              'Os bombeiros alertam para <b>risco de desabamento</b>. Não entre na área isolada.',
+              'Um segurança teve queimaduras nas mãos. A causa ainda não foi divulgada.'],
+  'corpo': """
+<p>Um incêndio atingiu na noite de domingo, 13 de dezembro, um prédio comercial na região da 25 de Março. O endereço é a Rua Comendador Afonso Kherlakian, 80. O prédio tem sete andares e o fogo tomou pelo menos três deles.</p>
+<p>Este texto foi escrito na manhã de segunda, 14, com o que os jornais tinham publicado até ali. A situação ainda está mudando.</p>
+<h2>O que se sabe até agora</h2>
+<ul><li>Na primeira atualização do Corpo de Bombeiros eram 52 bombeiros e 17 viaturas. De manhã, jornais já falavam em cerca de 60 bombeiros e mais de 20 viaturas.</li>
+<li>Parte da estrutura cedeu durante a madrugada. Os relatos divergem: uns falam em parte da fachada, outros em uma parede. Os bombeiros alertam para risco de colapso.</li>
+<li>Segundo a TV Globo, ao menos 30 lojas foram atingidas. Esse número ainda não é oficial.</li>
+<li>Um segurança teve queimaduras nas mãos e foi levado para atendimento. Não há relato de outras vítimas.</li>
+<li>A Enel cortou a energia nas imediações. A causa ainda não foi divulgada.</li></ul>
+<p>Até a manhã de segunda não havia confirmação de que as galerias e lojas do entorno iam abrir normalmente.</p>
+<h2>Se a sua loja ou o seu fornecedor fica ali</h2>
+<ol><li><b>Não vá às cegas.</b> Antes de sair, ligue para um vizinho de box ou para a administração da galeria. Área isolada não é lugar de buscar mercadoria.</li>
+<li><b>Avise quem ia buscar pedido.</b> Mande mensagem para os revendedores que tinham retirada marcada hoje. Diga onde e quando vai dar pra entregar. Em dezembro, cliente sem resposta compra de outro.</li>
+<li><b>Se teve prejuízo, registre tudo.</b> Tire foto do que perdeu e junte as notas de compra da mercadoria. Seguro, aluguel e qualquer ajuda que aparecer vão pedir prova.</li>
+<li><b>Se você compra de alguém dali,</b> confirme se o seu pedido ficou bem antes de prometer prazo para o seu cliente.</li></ol>
+<h2>E para quem não foi atingido</h2>
+<p>Muito box do centro guarda tudo no papel: o caderno do fiado, as notas, o controle do mês. Num incêndio, isso vai junto com a mercadoria. Em novembro os bombeiros já tinham feito fiscalização no comércio do Brás antes das compras de fim de ano. Vale olhar hoje mesmo o extintor, a fiação e as saídas do seu espaço.</p>
+<div class="caixa-madrugo"><b>No MadruGO</b><p>O que você anota no robô fica guardado fora da loja. Mande foto da nota de compra do tecido ou da mercadoria e ele guarda o comprovante. Anote o fiado assim: <code>vendi 10 fardos pra Maria, ela paga dia 30</code>. Se o caderno sumir, a lista de quem te deve continua no celular e no app Gestão, em app.madrugo.com.br.</p></div>
+<h2>O que fazer agora</h2>
+<ol><li>Se a sua loja fica perto, confirme com a galeria se dá pra abrir antes de sair de casa.</li>
+<li>Avise os clientes que tinham retirada marcada.</li>
+<li>Se perdeu mercadoria, fotografe e junte as notas.</li>
+<li>Tire do papel o que não pode sumir: fiado, notas e contas do mês.</li></ol>
+""",
+  'fontes': [('Revista Fórum: incêndio atinge prédios na região da 25 de Março (14/12/2026)', 'https://revistaforum.com.br/brasil/incendio-25-de-marco-sp'),
+             ('Brasil 247: incêndio atinge prédios comerciais na região da 25 de Março (14/12/2026)', 'https://www.brasil247.com/brasil/incendio-atinge-predios-comerciais-na-regiao-da-rua-25-de-marco-em-sp'),
+             ('NC News: bombeiros alertam para risco de desabamento (14/12/2026)', 'https://ncnews.com.br/2026/12/14/incendio-atinge-predios-na-regiao-da-25-de-marco-e-bombeiros-alertam-para-risco-de-desabamento/'),
+             ('Corpo de Bombeiros PMESP no X: atualização da ocorrência', 'https://x.com/BombeirosPMESP/status/2132339278374137949'),
+             ('Polícia Militar de SP: bombeiros intensificam fiscalização no Brás para o fim de ano', 'https://portaldenoticias.policiamilitar.sp.gov.br/corpo-de-bombeiros-intensifica-fiscalizacao-no-bras-para-garantir-seguranca-nas-compras-de-fim-de-ano/')],
+ },
+ {
   'slug': 'passou-limite-mei-2026-o-que-fazer-janeiro',
   'data': '2026-12-14',
   'tag': 'MEI',
