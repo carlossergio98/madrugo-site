@@ -7,6 +7,43 @@ RAIZ = os.path.join(os.path.dirname(__file__), '..')
 
 POSTS = [
  {
+  'slug': 'passou-limite-mei-2026-o-que-fazer-janeiro',
+  'data': '2026-12-14',
+  'tag': 'MEI',
+  'titulo': 'Vendeu mais de R$ 81 mil em 2026? Veja se você continua MEI em 2027',
+  'resumo': 'Uma resolução nova diz o que acontece com quem estourou o limite deste ano. Tem quem fica MEI sozinho, tem quem precisa pedir de novo até 29 de janeiro e tem quem sai de vez.',
+  'ligeiro': ['Vendeu até <b>R$ 97.200</b> em 2026? Continua MEI em 2027 sem pedir nada.',
+              'Ficou entre <b>R$ 97.200 e R$ 110 mil</b>? Vira microempresa, mas pode pedir pra voltar ao MEI até <b>29 de janeiro</b>.',
+              'Passou de <b>R$ 110 mil</b>? Não dá pra voltar ao MEI em 2027.'],
+  'corpo': """
+<p>O limite do MEI em 2026 ainda é R$ 81 mil. Muita confecção do Brás passou disso neste ano, ainda mais quem vende fardo para revendedor. A dúvida no balcão é uma só: e agora, perco o MEI?</p>
+<p>A resposta saiu em 25 de novembro, no Diário Oficial. A <b>Resolução CGSN nº 198/2026</b> ajustou as regras do MEI ao teto novo de R$ 110 mil, que vale a partir de 1º de janeiro de 2027. E criou uma regra de passagem para quem estourou o limite em 2026.</p>
+<h2>Faça a conta pelo que você vendeu em 2026</h2>
+<table><tr><th>Quanto você vendeu em 2026</th><th>O que acontece</th></tr>
+<tr><td>Até R$ 81.000</td><td>Nada muda. Segue MEI.</td></tr>
+<tr><td>De R$ 81.000 até R$ 97.200 (até 20% acima)</td><td>Continua MEI em 2027 automaticamente.</td></tr>
+<tr><td>De R$ 97.200 até R$ 110.000</td><td>Sai do MEI desde janeiro de 2026 e vira microempresa. Pode pedir pra voltar ao MEI em janeiro de 2027.</td></tr>
+<tr><td>Acima de R$ 110.000</td><td>Sai do MEI e não pode voltar em 2027. Segue como microempresa no Simples.</td></tr></table>
+<h2>Um exemplo do Brás</h2>
+<p>A Rosa tem uma confecção pequena no Pari e vendeu R$ 100 mil em 2026. Ela passou dos R$ 97.200, então não fica MEI sozinha. Mas está abaixo de R$ 110 mil, então pode pedir a volta. O pedido é feito no Portal do Simples Nacional e o prazo vai até o último dia útil de janeiro, que em 2027 cai na sexta, <b>29 de janeiro</b>.</p>
+<p>Tem um porém. Como ela sai do MEI com data de janeiro de 2026, precisa acertar o imposto do Simples de cada mês deste ano, com juros e multa. Contadores avisam também que o pedido não é automático e pode ser negado se houver dívida ou cadastro com problema.</p>
+<p>Se ela tivesse vendido R$ 90 mil, ficaria MEI sem pedir nada. Mesmo assim, contadores dizem que pode haver uma guia a mais sobre o valor que passou dos R$ 81 mil. Ainda não há consenso sobre isso, então confirme com o seu contador.</p>
+<h2>Por que janeiro é o mês que importa</h2>
+<p>Quem perder o dia 29 de janeiro fica como microempresa o ano todo de 2027. Microempresa tem mais obrigação e, em geral, paga mais que os R$ 82,05 fixos do DAS. E dezembro ainda está contando: cada venda deste mês entra no total de 2026.</p>
+<div class="caixa-madrugo"><b>No MadruGO</b><p>Pra saber em qual faixa você está, o total do ano precisa estar certo. Anote toda venda, até a pequena: <code>vendi 10 fardos pra Maria</code>. No fim do mês, pergunte <code>quanto sobrou esse mês?</code> e peça o relatório em PDF pra levar ao contador. Com o caixa anotado, ele faz a conta da faixa em minutos.</p></div>
+<h2>O que fazer agora</h2>
+<ol><li>Some tudo o que você vendeu de janeiro até hoje e estime dezembro.</li>
+<li>Veja em qual linha da tabela você cai.</li>
+<li>Se ficou entre R$ 97.200 e R$ 110 mil, fale com o contador ainda em dezembro, acerte as dívidas e faça o pedido até <b>29 de janeiro de 2027</b>.</li>
+<li>Se ficou acima de R$ 110 mil, peça ao contador pra organizar a microempresa desde já.</li></ol>
+""",
+  'fontes': [('Portal CPA: texto da Resolução CGSN nº 198/2026 (DOU de 25/11/2026)', 'https://netcpa.com.br/colunas/resolucao-cgsn-no-1982026-altera-a-resolucao-cgsn-no-140-de-22-de-maio-de-2018-que-dispoe-sobre-o-simples-nacional/28718'),
+             ('Senior: Resolução CGSN nº 198/2026 altera regras do MEI (26/11/2026)', 'https://documentacao.senior.com.br/exigenciaslegais/noticias/federal/2026/2026-11-26-simples-nacional-resolucao-cgsn-no-198-2026-comite-gestor-altera-regras-aplicaveis-ao-mei'),
+             ('Receita Federal: opção pelo Simei permanece em janeiro (25/09/2026)', 'https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/opcao-pelo-simei-permanece-em-janeiro'),
+             ('ACIES Contabilidade: faturou mais de R$ 81 mil em 2026? (27/11/2026)', 'https://www.blog.aciescontabilidade.com.br/post/mei-faturou-acima-81-mil-2026-resolucao-cgsn-198-continua-mei-2027-limite-110-mil'),
+             ('Calculadora Contábil: teto do MEI em 2027 e o excesso de 2026 (11/12/2026)', 'https://www.calculadoracontabil.com.br/blog/limite-mei-2027-110-mil-excesso-2026')],
+ },
+ {
   'slug': 'natal-fraco-bras-25-de-marco-2026',
   'data': '2026-12-11',
   'tag': 'Notícias do Brás',
