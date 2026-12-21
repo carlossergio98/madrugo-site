@@ -7,6 +7,48 @@ RAIZ = os.path.join(os.path.dirname(__file__), '..')
 
 POSTS = [
  {
+  'slug': 'fiado-simples-nacional-imposto-dezembro-2026',
+  'data': '2026-12-21',
+  'tag': 'Impostos',
+  'titulo': 'Fiado no Simples: o que ficar pra receber em 31/12 pode entrar no imposto de dezembro',
+  'resumo': 'Quem é do Simples Nacional e paga imposto só quando o cliente paga vai ter que incluir o fiado em aberto na conta de dezembro. A guia vence em 20 de janeiro.',
+  'ligeiro': ['Vale para microempresa e empresa de pequeno porte do Simples que usou o <b>regime de caixa</b> em 2026. O MEI, que paga guia fixa, fica fora.',
+              'O que o cliente ainda dever em <b>31 de dezembro</b> entra na conta do imposto de dezembro, até parcela que só vence em 2027.',
+              'Em 2027, venda a prazo paga imposto pela data da <b>nota</b>, mesmo se o cliente pagar depois.'],
+  'corpo': """
+<p>Você vendeu 10 fardos em dezembro e o cliente só paga em fevereiro. Até agora, quem é do Simples Nacional podia escolher pagar o imposto dessa venda só quando o dinheiro entrasse. O nome disso é regime de caixa, e ele acaba em 31 de dezembro.</p>
+<p>A regra de passagem está na <b>Resolução CGSN nº 196/2026</b>, publicada em 24 de novembro. A Receita Federal explicou assim: o que não foi recebido até 31 de dezembro de 2026 entra na apuração de dezembro. Quando o cliente pagar, em 2027, esse valor não é cobrado de novo.</p>
+<h2>Isso vale pra você?</h2>
+<table><tr><th>Sua situação em 2026</th><th>O que acontece</th></tr>
+<tr><td>MEI, guia fixa todo mês</td><td>Não muda nada por causa dessa regra.</td></tr>
+<tr><td>Simples, imposto pela data da venda (competência)</td><td>O fiado já entrou na conta quando você vendeu. Não tem nada a somar.</td></tr>
+<tr><td>Simples, imposto quando recebe (caixa)</td><td>O fiado em aberto em 31/12 entra na guia de dezembro.</td></tr></table>
+<p>Não sabe qual é o seu? Pergunte ao contador: "em 2026 eu estou no caixa ou na competência?". É ele quem faz essa escolha no sistema da Receita.</p>
+<h2>Quanto isso pesa</h2>
+<p>O Juan tem uma fábrica de mochila no Pari e está no regime de caixa. Ele fecha o ano com R$ 30 mil na rua, em parcelas que vencem até março. Se o Simples dele fosse de 6%, seriam <b>R$ 1.800 a mais</b> na guia de dezembro, que vence em <b>20 de janeiro</b>. O percentual é só um exemplo, o seu pode ser outro.</p>
+<p>O imposto sai em janeiro e parte do dinheiro só chega em março. E janeiro já costuma ser fraco de venda. Por isso é bom saber o valor antes da virada.</p>
+<h2>E o cliente que não paga?</h2>
+<p>O texto da Receita fala em valores não recebidos e não separa quem está em dia de quem deu calote. Também não achamos regra que devolva o imposto de uma venda que nunca foi paga. Se você tem dívida velha no caderno, leve o caso pro contador antes de fechar dezembro.</p>
+<p>Mercadoria devolvida é outra história. Segundo o conselho de contabilidade de Mato Grosso, se uma venda de 2026 for cancelada ou devolvida em 2027, a correção é feita no mês em que ela pagou imposto.</p>
+<h2>De janeiro em diante</h2>
+<p>Pra todo mundo que apura pelo Simples, a venda conta quando a nota é emitida. Vendeu em janeiro pra receber em abril? O imposto é de janeiro. Então o prazo que você dá pro cliente também precisa caber no seu bolso. Pedir uma entrada que cubra pelo menos o imposto já ajuda.</p>
+<h2>A reforma não ia ser adiada?</h2>
+<p>O governo propôs ao STF passar o começo da cobrança cheia dos impostos novos, CBS e IBS, de 1º de janeiro para 1º de março de 2027. Até 21 de dezembro o Supremo não tinha aprovado. O comunicado oficial não fala do Simples nem do fiado. Enquanto não sair nada diferente, faça a conta com a regra que está valendo.</p>
+<div class="caixa-madrugo"><b>No MadruGO</b><p>O contador vai pedir a lista do que você tem pra receber. Se está anotado no robô, mande <code>manda o relatório do mês</code>. Vem um PDF com quanto falta receber e quem está atrasado. Pra ver um cliente só, pergunte <code>quanto a Maria me deve?</code>. E o fiado que ainda está no caderno, anote agora: <code>vendi 10 fardos pra Maria, ela paga dia 30</code>.</p></div>
+<h2>O que fazer agora</h2>
+<ol><li>Pergunte ao contador se você está no caixa ou na competência.</li>
+<li>Se for caixa, liste quem te deve, quanto e quando vence. Inclua cartão e boleto que ainda não caíram.</li>
+<li>Cobre o que já venceu. O imposto dessa venda vem de qualquer jeito, então é melhor o dinheiro já estar na mão.</li>
+<li>Peça ao contador uma prévia da guia e separe o valor até <b>20 de janeiro de 2027</b>.</li></ol>
+""",
+  'fontes': [('Receita Federal: Comitê Gestor publica novas regras para o Simples Nacional (novembro de 2026)', 'https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria'),
+             ('Ministério da Fazenda: mesma notícia, com a regra do regime de caixa (24/11/2026)', 'https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria'),
+             ('Receita Federal: regime de caixa deixa de ser usado no Simples (agosto de 2026)', 'https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/agosto/regime-de-caixa-deixa-de-ser-utilizado-na-apuracao-do-simples-nacional'),
+             ('CRC de Mato Grosso: novas regras do Simples e o encerramento de 2026 (24/11/2026)', 'https://www.crcmt.org.br/noticias/novas-regras-do-simples-nacional-impactam-o-encerramento-de-2026-e-o-planejamento-tributario-para-2027.html'),
+             ('Trivium Contábil: fim do regime de caixa, MEI e vencimento da guia (30/11/2026)', 'https://triviumcontabil.com.br/regime-de-caixa-simples-nacional/'),
+             ('Comitê Gestor do IBS: proposta de adiamento da reforma (19/12/2026)', 'https://cgibs.gov.br/mni')],
+ },
+ {
   'slug': 'incendio-predio-25-de-marco-dezembro-2026',
   'data': '2026-12-14',
   'tag': 'Notícias do Brás',
