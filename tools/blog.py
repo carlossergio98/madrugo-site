@@ -7,6 +7,45 @@ RAIZ = os.path.join(os.path.dirname(__file__), '..')
 
 POSTS = [
  {
+  'slug': 'reforma-tributaria-adiada-marco-2027',
+  'data': '2026-12-28',
+  'tag': 'Reforma tributária',
+  'titulo': 'Reforma adiada: CBS e IBS só começam a ser cobrados em 1º de março de 2027',
+  'resumo': 'O STF aprovou o acordo que passa a cobrança dos impostos novos de janeiro para março. Em janeiro e fevereiro vale tudo como em 2026. Veja o que muda pra quem é MEI ou do Simples.',
+  'ligeiro': ['CBS, IBS e Imposto Seletivo começam a ser cobrados em <b>1º de março de 2027</b>, e não mais em janeiro.',
+              'Até <b>28 de fevereiro</b> continuam PIS, Cofins, IPI, ICMS e ISS, do jeito que estão hoje.',
+              'Quem é do Simples e paga tudo na guia única não precisa mudar nada na nota em janeiro e fevereiro.'],
+  'corpo': """
+<p>A reforma tributária ganhou dois meses. No dia 21 de dezembro, o ministro Dias Toffoli, do STF, aprovou o acordo entre o governo, o Comitê Gestor do IBS e as confederações do comércio, da indústria e dos serviços. Com isso, a cobrança da CBS, do IBS e do Imposto Seletivo passa de 1º de janeiro para <b>1º de março de 2027</b>.</p>
+<p>A decisão já vale. O plenário do Supremo ainda vai confirmar, mas o efeito é imediato. Em nota de 23 de dezembro, a Receita Federal e o Comitê Gestor chamaram a nova data de definitiva e disseram que ela não será adiada de novo.</p>
+<h2>O que vale em janeiro e fevereiro</h2>
+<p>Até 28 de fevereiro, os impostos são os de sempre: PIS, Cofins, IPI, ICMS e ISS, com as mesmas regras de 2026. A CBS e o IBS só passam a ser pagos de verdade em março.</p>
+<table><tr><th>Sua situação</th><th>Janeiro e fevereiro de 2027</th></tr>
+<tr><td>MEI, guia fixa todo mês</td><td>A nota oficial não fala do MEI. Não achamos nenhuma mudança na guia por causa do adiamento.</td></tr>
+<tr><td>Simples, tudo na guia única</td><td>Segundo a Fazenda, não precisa mudar nada na nota. Emita como hoje.</td></tr>
+<tr><td>Simples que escolheu pagar CBS e IBS por fora, ou lucro presumido</td><td>A nota continua com os campos de CBS e IBS, mas é só teste. Não paga nada desses dois até 28/02.</td></tr></table>
+<p>Não sabe em qual linha você está? Pergunte ao contador. Quase todo pequeno do Brás está na primeira ou na segunda.</p>
+<h2>E o preço do fornecedor?</h2>
+<p>O Wang tem um box de bolsas no Brás e compra zíper e couro sintético de dois fornecedores. Se em janeiro algum deles disser que vai subir o preço "por causa da reforma", vale perguntar qual imposto mudou. Pelo acordo, até o fim de fevereiro são os mesmos impostos de 2026. Aumento pode até vir, mas por outro motivo.</p>
+<p>O mesmo vale do outro lado do balcão. O lojista que compra de você pode perguntar se a tabela muda em janeiro. A resposta curta: por imposto novo, não antes de março.</p>
+<h2>O que o adiamento não muda</h2>
+<p>A guia de dezembro do Simples continua vencendo em <b>20 de janeiro</b>. O comunicado não fala do fim do regime de caixa do Simples, que explicamos no post da semana passada. Enquanto não sair nada diferente, conte com aquela regra.</p>
+<p>E os dois meses a mais não mudam o destino. Em março a CBS entra no lugar do PIS e da Cofins do mesmo jeito. Quem usar janeiro e fevereiro pra arrumar as contas chega em março sabendo quanto lucra em cada peça.</p>
+<div class="caixa-madrugo"><b>No MadruGO</b><p>Aproveite esses dois meses pra saber quanto sobra de verdade. Anote o que gasta: <code>gastei 300 de tecido</code>. No fim do mês, pergunte <code>quanto sobrou esse mês?</code>. E coloque a guia na lista de contas, pra ela aparecer no aviso da manhã: <code>DAS 82 vence dia 20 todo mês</code>. Se quiser levar os números pro contador, peça <code>manda o relatório do mês</code> e o robô manda o PDF.</p></div>
+<h2>O que fazer agora</h2>
+<ol><li>Pergunte ao contador em qual linha da tabela você está.</li>
+<li>Se é MEI ou Simples com guia única, emita nota em janeiro do mesmo jeito que emite hoje.</li>
+<li>Separe o dinheiro da guia de dezembro, que vence em <b>20 de janeiro de 2027</b>.</li>
+<li>Em fevereiro, sente com o contador e veja se o seu preço precisa mudar a partir de março.</li>
+<li>Ouviu falar de aumento "por causa da reforma" em janeiro? Pergunte qual imposto mudou antes de aceitar.</li></ol>
+""",
+  'fontes': [('Ministério da Fazenda: Receita e Comitê Gestor do IBS sobre o adiamento da reforma (23/12/2026)', 'https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/comite-gestor-do-IBS-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria'),
+             ('Receita Federal: comunicado conjunto RFB e CGIBS (dezembro de 2026)', 'https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs'),
+             ('JOTA: Dias Toffoli homologa acordo para que CBS seja cobrada a partir de 1º de março (21/12/2026)', 'https://www.jota.info/coberturas-especiais/pulso-da-reforma/dias-toffoli-homologa-acordo-para-que-cbs-seja-cobrada-a-partir-de-1o-de-marco'),
+             ('Lefosse Advogados: STF adia para 1º de março de 2027 a cobrança da CBS, do IBS e do Imposto Seletivo', 'https://lefosse.com/noticias/alerta/stf-homologa-acordo-e-adia-para-1-de-marco-de-2027-o-inicio-da-cobranca-da-cbs-do-ibs-e-do-imposto-seletivo/'),
+             ('Kaihou: o que vale em janeiro e fevereiro e o que falta definir', 'https://www.kaihou.com.br/analises/cbs-ibs-seletivo-adiados-1-de-marco/')],
+ },
+ {
   'slug': 'fiado-simples-nacional-imposto-dezembro-2026',
   'data': '2026-12-21',
   'tag': 'Impostos',
