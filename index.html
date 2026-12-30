@@ -6,11 +6,11 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="canonical" href="https://madrugo.com.br/">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>MadruGO: seu negócio anotado no WhatsApp</title>
-<meta name="description" content="Mande um áudio no WhatsApp e o MadruGO anota a venda, controla o fiado e prepara o recibo pra você enviar no idioma do cliente. À noite, veja tudo num painel. Para quem fabrica e vende na 25 de Março, no Brás e no Pari.">
+<title>Controle de vendas e fiado pelo WhatsApp | MadruGO</title>
+<meta name="description" content="Registre vendas por áudio, acompanhe parcelas e prepare comprovantes em português, espanhol ou chinês. Para lojistas e fabricantes do Brás, Pari e 25 de Março.">
 <meta name="theme-color" content="#0E1A3A">
-<meta property="og:title" content="MadruGO: seu negócio anotado no WhatsApp">
-<meta property="og:description" content="Venda, fiado e recibo pelo WhatsApp, em português, espanhol e chinês. Para quem fabrica e vende na 25 de Março, no Brás e no Pari.">
+<meta property="og:title" content="Controle de vendas e fiado pelo WhatsApp | MadruGO">
+<meta property="og:description" content="Registre vendas por áudio, acompanhe parcelas e prepare comprovantes em português, espanhol ou chinês. Para lojistas e fabricantes do Brás, Pari e 25 de Março.">
 <meta property="og:image" content="https://madrugo.com.br/assets/compartilhar.jpg">
 <meta property="og:url" content="https://madrugo.com.br/">
 <meta property="og:type" content="website">
@@ -77,7 +77,7 @@ h1 em{font-style:italic;color:var(--aurora)}
 .cab b{display:block;font:800 1rem var(--titulo);font-style:italic}
 .cab span{color:#9AA5CC;font-size:.78rem}
 .cab time{margin-left:auto;font:700 .85rem var(--titulo);color:#9AA5CC}
-.papo{display:flex;flex-direction:column;gap:9px;padding:16px 12px 26px;min-height:500px;font-size:.9rem;line-height:1.4}
+.papo{display:flex;flex-direction:column;gap:9px;padding:16px 12px 26px;min-height:400px;font-size:.9rem;line-height:1.4}
 .fala{max-width:88%;padding:9px 12px;border-radius:14px;opacity:0;transform:translateY(10px);animation:chega .45s ease forwards}
 .fala small{display:block;text-align:right;font-size:.68rem;opacity:.85;margin-top:3px}
 .eu{align-self:flex-end;background:#1F6F4E;border-bottom-right-radius:4px}
@@ -90,7 +90,7 @@ h1 em{font-style:italic;color:var(--aurora)}
 .dito{font-style:italic;opacity:.88;margin-top:6px;border-top:1px solid rgba(255,255,255,.18);padding-top:6px}
 .fala.foto{padding:6px}
 .fala.foto p{padding:7px 6px 2px;font-size:.84rem}
-.f1{animation-delay:.4s}.f2{animation-delay:1.8s}.f3{animation-delay:3.4s}.f4{animation-delay:4.4s}
+
 @keyframes chega{to{opacity:1;transform:none}}
 
 /* recibo em HTML (troca de língua na hora) */
@@ -139,7 +139,7 @@ h1 em{font-style:italic;color:var(--aurora)}
 .termo{background:var(--dia)}
 .termo .caixa{background:#fff;border:1px solid var(--linha);border-radius:28px;padding:clamp(22px,4vw,40px);margin-top:28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 40px}
 .termo .sub{color:var(--cinza);max-width:60ch;margin-top:10px}
-.termo label.q{display:block;font:700 1.05rem var(--titulo);margin:0 0 8px}
+.termo .q{display:block;font:700 1.05rem var(--titulo);margin:0 0 8px}
 .termo .op{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
 .termo .op button{font:600 .98rem var(--texto);padding:11px 15px;border-radius:12px;border:1.5px solid var(--linha);background:var(--dia);color:var(--tinta);cursor:pointer;min-height:44px}
 .termo .op button[aria-pressed=true]{background:var(--noite);border-color:var(--noite);color:#fff}
@@ -147,9 +147,6 @@ h1 em{font-style:italic;color:var(--aurora)}
 .termo .hab label{display:flex;gap:12px;align-items:center;font-size:1rem;padding:10px 12px;border-radius:12px;border:1.5px solid var(--linha);cursor:pointer;min-height:48px}
 .termo .hab input{width:22px;height:22px;accent-color:var(--anotado);flex:none}
 .termo .res{border-radius:22px;padding:24px;background:var(--noite);color:#fff;align-self:start;position:sticky;top:90px}
-.termo .luz{display:flex;gap:14px;align-items:center}
-.termo .luz i{width:64px;height:64px;border-radius:50%;flex:none;display:grid;place-items:center;font:800 1.4rem var(--titulo);color:#fff;background:var(--c);box-shadow:0 0 0 8px color-mix(in srgb,var(--c) 30%,transparent)}
-.termo .luz b{font:800 1.35rem/1.2 var(--titulo)}
 .termo .parado{margin:22px 0 6px;color:#D9DEF0}
 .termo .parado strong{display:block;font:800 clamp(2rem,5vw,2.8rem)/1.1 var(--titulo);color:var(--aurora)}
 .termo .falta{margin:16px 0;padding:0;list-style:none;display:grid;gap:8px;font-size:.98rem;color:#D9DEF0}
@@ -262,7 +259,7 @@ footer p{max-width:none}
   .passos,.dores{grid-template-columns:1fr}
   .barra-topo img{height:30px}
   .cta-topo{display:none}
-  .rolou .cta-topo{display:block;position:fixed;bottom:calc(12px + env(safe-area-inset-bottom));left:16px;right:16px;padding:14px;text-align:center;border-radius:14px;box-shadow:0 4px 16px #070d2233}
+  .rolou:not(.sem-atalho) .cta-topo{display:block;position:fixed;bottom:calc(12px + env(safe-area-inset-bottom));left:16px;right:16px;padding:14px;text-align:center;border-radius:14px;box-shadow:0 4px 16px #070d2233}
   .barra-topo{backdrop-filter:none;-webkit-backdrop-filter:none;background:#070D22}
   footer{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
   html{scroll-padding-bottom:86px}
@@ -273,7 +270,7 @@ footer p{max-width:none}
   .selo{font-size:.83rem}
   .selo::before{flex-shrink:0}
   .barra-topo .miolo{gap:6px}
-  .barra-topo img{height:clamp(23px,7vw,30px)}
+  .barra-topo img{height:clamp(28px,7vw,30px)}
   .lingua button{min-height:40px}
   .nos{padding:18px}
   .termo .res{padding:16px}
@@ -284,8 +281,70 @@ footer p{max-width:none}
   .fala{animation:none;opacity:1;transform:none}
   .botao{transition:none}
 }
+
+#demo .papo{font-size:.97rem}
+#demo .fala{max-width:100%;animation-duration:.18s}
+#demo .audio{min-width:0}
+#demo .audio svg{min-width:0}
+#demo .audio i{display:none}
+#demo .dito{opacity:1}
+#demo .aviso{color:#ced6ed;text-align:center;padding:14px 4px}
+#demo .saldo{border-radius:16px;padding:16px;background:var(--dia);color:var(--noite);display:grid;gap:4px}
+.saldo strong{font:800 1.7rem var(--titulo)}
+.saldo a,.acoes-recibo a{display:flex;align-items:center;justify-content:center;min-height:48px;font-weight:700}
+#simular,.acoes-recibo .botao{min-height:48px;padding:14px 10px;justify-content:center;text-align:center;font-size:1rem}
+#simular{margin-top:auto}
+#demo.enviou svg rect{transform-origin:center;animation:pulso .36s ease-in-out 2 alternate}
+#demo.enviou svg rect:nth-child(even){animation-delay:.09s}
+@keyframes pulso{to{transform:scaleY(.28)}}
+.barras.visivel div{transform-origin:bottom;animation:crescer .55s ease-out}
+@keyframes crescer{from{transform:scaleY(0)}}
+.acoes-recibo{display:grid;gap:8px;margin-top:24px;text-align:center}
+.duvidas{max-width:800px;padding-bottom:68px}
+.duvidas h2,.duvidas details{margin-bottom:14px}
+.duvidas details{border-bottom:1px solid var(--linha);padding:6px 0 12px}
+.duvidas summary{cursor:pointer;min-height:48px;padding:12px 0;font:700 1.1rem var(--titulo)}
+.duvidas p{padding-bottom:14px}
+.duvidas a{display:inline-block;padding:12px 0}
+.termo .nota{color:#CED6ED;font-size:.94rem}
+.termo .op button,.abas button{min-height:48px}
+:focus-visible{outline:3px solid #4087ff;outline-offset:3px}
+@media(max-width:560px){
+ .termo .op{display:grid;grid-template-columns:1fr 1fr}
+ .termo .op button{padding:10px 5px;font-size:.9rem}
+ .termo .op button:last-child:nth-child(odd){grid-column:1/-1}
+ .termo .caixa{padding:14px}
+ .termo .botao{font-size:.95rem;padding-inline:8px}
+ .barra-topo .miolo{width:calc(100% - 24px)}
+ .abas{gap:5px}
+ .abas button{padding-inline:10px}
+ .abre{gap:20px}
+ .rolou .cta-topo{font-size:.96rem}
+}
+@media(prefers-reduced-motion:reduce){
+ #demo.enviou svg rect,.barras.visivel div,#demo .fala{animation:none}
+}
+
+.linguas>*{min-width:0}
+.vitrine{container-type:inline-size}
+.recibo .rc b{overflow-wrap:anywhere}
+.recibo .lin span:last-child{white-space:nowrap}
+@container (max-width:370px){
+ .recibo .rc{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;padding:12px}
+ .recibo .rc .num{grid-column:2;text-align:left;margin:0}
+ .rc .num br{display:none}
+ .rc .num br+span{margin-left:8px}
+ .recibo .rc b{font-size:17px}
+ .recibo .faixa-v{margin:0 10px;padding:12px}
+ .recibo .faixa-v strong{font-size:clamp(21px,8.2cqw,30px)}
+ .recibo .carimbo{width:68px;height:68px;right:8px;font-size:9px}
+ .recibo .corpo{padding:12px;font-size:14px}
+ .recibo .lin{gap:3px;font-size:13px}
+}
+@media(max-width:860px){#recibo{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.acoes-recibo .botao{padding-inline:8px;font-size:.95rem}}
 </style>
-<script src="assets/gsap.min.js"></script>
+
 </head>
 <body>
 
@@ -300,7 +359,7 @@ footer p{max-width:none}
         <button type="button" data-lang="es" aria-pressed="false">ES</button>
         <button type="button" data-lang="zh" aria-pressed="false">中文</button>
       </div>
-      <a class="cta-topo" href="https://wa.me/5511929025872" data-cta data-i="cta.curto">WhatsApp</a>
+      <a class="cta-topo" href="https://wa.me/5511929025872" data-cta data-i="hero.cta">Testar grátis no WhatsApp</a>
     </nav>
   </div>
 </header>
@@ -311,30 +370,38 @@ footer p{max-width:none}
     <div>
       <div class="selo" data-i="hero.selo">Para quem fabrica e vende na 25 de Março, no Brás e no Pari</div>
       <h1 data-i="hero.h1">Você vende.<br><em>O MadruGO anota.</em></h1>
-      <p class="sub" data-i="hero.sub">Manda um áudio no WhatsApp. O MadruGO calcula as parcelas, controla o fiado e prepara o recibo pra você enviar em português, espanhol ou chinês.</p>
+      <p class="sub" data-i="hero.sub">Manda um áudio no WhatsApp. O MadruGO calcula as parcelas, acompanha o fiado e prepara o comprovante no idioma do cliente.</p>
       <div class="botoes">
         <a class="botao" href="https://wa.me/5511929025872" data-cta data-i="hero.cta">Testar grátis no WhatsApp</a>
-        <a class="link-claro" href="#recibo" data-i="hero.ver">Ver recibo em 3 idiomas</a>
+        <a class="link-claro" href="#demo" data-i="hero.ver">Simular a venda da Rosa</a>
       </div>
-      <p class="nota" data-i="hero.nota">Você confere e responde SIM antes de registrar a venda.</p>
+      <p class="nota" data-i="hero.nota">Grátis na fase de testes. Sem cartão ou cobrança automática.</p>
       <div class="acessos">
         <a class="link-claro" href="https://app.madrugo.com.br" data-i="nav.app">Abrir o app</a>
         <a class="link-claro" href="/manual/" data-manual data-i="nav.manual">Manual</a>
       </div>
     </div>
 
-    <div class="celular" role="img" data-i-aria="hero.aria" aria-label="Conversa no WhatsApp: o vendedor manda um áudio dizendo que vendeu 10 bolsas pra Rosa em 2 vezes; o MadruGO mostra o resumo, espera o sim e devolve o recibo.">
-      <div class="tela" aria-hidden="true">
-        <div class="cab"><img src="assets/perfil-96.png" alt="" width="36" height="36"><div><b>MadruGO</b><span>online</span></div><time>03:12</time></div>
+    <div class="celular" id="demo" role="group" aria-labelledby="demo-label">
+      <div class="tela">
+        <div class="cab"><img src="assets/perfil-96.png" alt="" width="36" height="36"><div><b>MadruGO</b><span id="demo-label" data-i="demo.label">Simulação · sem gravação</span></div><time>03:12</time></div>
         <div class="papo">
           <div class="fala eu f1">
-            <div class="audio"><i></i><svg viewBox="0 0 120 24" preserveAspectRatio="none"><g fill="#fff" opacity=".85"><rect x="2" y="9" width="3" height="6" rx="1.5"/><rect x="9" y="5" width="3" height="14" rx="1.5"/><rect x="16" y="2" width="3" height="20" rx="1.5"/><rect x="23" y="7" width="3" height="10" rx="1.5"/><rect x="30" y="4" width="3" height="16" rx="1.5"/><rect x="37" y="9" width="3" height="6" rx="1.5"/><rect x="44" y="3" width="3" height="18" rx="1.5"/><rect x="51" y="6" width="3" height="12" rx="1.5"/><rect x="58" y="1" width="3" height="22" rx="1.5"/><rect x="65" y="7" width="3" height="10" rx="1.5"/><rect x="72" y="4" width="3" height="16" rx="1.5"/><rect x="79" y="9" width="3" height="6" rx="1.5"/><rect x="86" y="5" width="3" height="14" rx="1.5"/><rect x="93" y="8" width="3" height="8" rx="1.5"/><rect x="100" y="3" width="3" height="18" rx="1.5"/><rect x="107" y="9" width="3" height="6" rx="1.5"/><rect x="114" y="10" width="3" height="4" rx="1.5"/></g></svg><span>0:08</span></div>
+            <div class="audio" aria-hidden="true"><i></i><svg viewBox="0 0 120 24" preserveAspectRatio="none"><g fill="#fff" opacity=".85"><rect x="2" y="9" width="3" height="6" rx="1.5"/><rect x="9" y="5" width="3" height="14" rx="1.5"/><rect x="16" y="2" width="3" height="20" rx="1.5"/><rect x="23" y="7" width="3" height="10" rx="1.5"/><rect x="30" y="4" width="3" height="16" rx="1.5"/><rect x="37" y="9" width="3" height="6" rx="1.5"/><rect x="44" y="3" width="3" height="18" rx="1.5"/><rect x="51" y="6" width="3" height="12" rx="1.5"/><rect x="58" y="1" width="3" height="22" rx="1.5"/><rect x="65" y="7" width="3" height="10" rx="1.5"/><rect x="72" y="4" width="3" height="16" rx="1.5"/><rect x="79" y="9" width="3" height="6" rx="1.5"/><rect x="86" y="5" width="3" height="14" rx="1.5"/><rect x="93" y="8" width="3" height="8" rx="1.5"/><rect x="100" y="3" width="3" height="18" rx="1.5"/><rect x="107" y="9" width="3" height="6" rx="1.5"/><rect x="114" y="10" width="3" height="4" rx="1.5"/></g></svg><span>0:08</span></div>
             <div class="dito" data-i="chat.audio">“Vendi 10 bolsas pretas pra Rosa, 45 cada. Metade dia 15 de dezembro e o resto dia 22.”</div>
             <small>03:12</small>
           </div>
-          <div class="fala ele f2" data-i="chat.resumo"><b>Venda pra Rosa</b><br>10 bolsas pretas × R$ 45,00<br>Total R$ 450,00<br>2x de R$ 225,00: 15/12 e 22/12<br><br>Responde <b>SIM</b> pra anotar.</div>
-          <div class="fala eu f3" data-i="chat.sim">sim</div>
-          <div class="fala ele foto f4"><div data-recibo="site"></div><p data-i="chat.anotado">Anotado! Recibo pronto pra enviar pra Rosa.</p></div>
+          <div class="demo-result" aria-live="polite" aria-atomic="true">
+            <div class="aviso" data-i="demo.wait">Confira o exemplo. Nada será enviado.</div>
+            <div hidden class="fala ele f2" data-i="chat.resumo"></div>
+            <div hidden class="saldo">
+              <b data-i="demo.done">Venda simulada · Rosa</b>
+              <span data-i="demo.balance">A receber</span><strong>R$ 450,00</strong>
+              <span>2 × R$ 225,00</span>
+              <a href="#recibo" data-i="demo.view">Ver comprovante</a>
+            </div>
+          </div>
+          <button type="button" class="botao" id="simular" data-i="demo.go">Simular envio do áudio</button>
         </div>
       </div>
     </div>
@@ -359,15 +426,20 @@ footer p{max-width:none}
   <div class="miolo linguas" id="recibo">
     <div>
       <p class="etapa" data-i="passo.1">1 · Na hora da venda</p>
-      <h2 data-i="ling.h2">O recibo sai na língua do seu cliente</h2>
-      <p data-i="ling.p">A venda da Rosa deu R$ 450 em duas parcelas. Escolha o idioma e veja o recibo que você pode enviar.</p>
+      <h2 data-i="ling.h2">Um comprovante no idioma do cliente</h2>
+      <p data-i="ling.p">A Rosa levou as bolsas e vai pagar em duas vezes. Escolha o idioma pra ver o exemplo. Na venda real, você abre o link e encaminha a imagem pelo seu WhatsApp.</p>
       <div class="abas" role="group" data-i-aria="ling.aria" aria-label="Língua do recibo">
         <button type="button" data-rec="pt" aria-pressed="true">Português</button>
         <button type="button" data-rec="es" aria-pressed="false">Español</button>
         <button type="button" data-rec="zh" aria-pressed="false">中文</button>
       </div>
     </div>
-    <div class="vitrine" aria-live="polite"><div data-recibo="vitrine"></div></div>
+    <div class="vitrine"><div data-recibo="vitrine" aria-live="polite"></div>
+      <div class="acoes-recibo">
+        <a class="botao" data-cta href="https://wa.me/5511929025872" data-i="hero.cta">Testar grátis no WhatsApp</a>
+        <a id="mostrar-exemplo" data-i="demo.share" href="#demo">Mostrar o exemplo a um colega</a>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -376,10 +448,10 @@ footer p{max-width:none}
     <div>
       <p class="etapa" data-i="passo.2">2 · À noite</p>
       <h2 data-i="painel.h2">Veja quem pagou e quem ainda deve</h2>
-      <p data-i="painel.p">Tudo que você anotou pelo WhatsApp aparece organizado no computador ou no celular: vendas, recebimentos, quem está atrasado e o que vence na semana.</p>
+      <p data-i="painel.p">Mande “manda o relatório da semana” no WhatsApp. Depois do PIN, você recebe um PDF com as vendas, os recebimentos e as próximas parcelas.</p>
     </div>
     <div class="painel" role="img" data-i-aria="painel.aria" aria-label="Painel de exemplo com vendas da semana, recebimentos e clientes a cobrar">
-      <div class="tp"><span aria-hidden="true" data-i="painel.tit">Esta semana</span><span aria-hidden="true">08/12 – 14/12</span></div>
+      <div class="tp"><span aria-hidden="true" data-i="painel.tit">Esta semana</span><span aria-hidden="true">07/12 – 13/12</span></div>
       <div class="kpis" aria-hidden="true">
         <div class="kpi"><small data-i="painel.k1">Vendido</small><b>R$ 8.940</b></div>
         <div class="kpi bom"><small data-i="painel.k2">Recebido</small><b>R$ 5.310</b></div>
@@ -390,7 +462,7 @@ footer p{max-width:none}
       <div class="dias" aria-hidden="true" data-i="painel.dias"><span>seg</span><span>ter</span><span>qua</span><span>qui</span><span>sex</span><span>sáb</span><span>dom</span></div>
       <div class="cobrar" aria-hidden="true">
         <div><span data-i="painel.c1">Wang · venceu dia 05</span><span>R$ 800,00</span></div>
-        <div><span data-i="painel.c2">Rosa · venceu dia 07</span><span>R$ 350,00</span></div>
+        <div><span data-i="painel.c2">Paula · venceu dia 07</span><span>R$ 350,00</span></div>
       </div>
     </div>
   </div>
@@ -403,7 +475,7 @@ footer p{max-width:none}
       <div><h3 data-i="reg.1t">Serve pra qualquer mercadoria</h3><p data-i="reg.1">Bolsa, roupa, papelaria, brinquedo, chaveiro, estojo. Produto novo é cadastrado na primeira venda.</p></div>
       <div><h3 data-i="reg.2t">Nada é anotado sem o seu SIM</h3><p data-i="reg.2">Toda venda e todo pagamento passam por você antes de entrar. Em até 10 minutos dá pra desfazer.</p></div>
       <div><h3 data-i="reg.3t">A conta é do sistema, não da IA</h3><p data-i="reg.3">A inteligência artificial só entende o que você falou. Total, parcela e saldo são calculados pelo programa, centavo por centavo.</p></div>
-      <div><h3 data-i="reg.4t">Protegido por PIN</h3><p data-i="reg.4">Relatório e acesso pelo computador pedem o seu PIN. Se alguém pegar seu celular, não vê seus números.</p></div>
+      <div><h3 data-i="reg.4t">Protegido por PIN</h3><p data-i="reg.4">O PIN protege os relatórios da conta no WhatsApp. Mantenha o celular bloqueado e guarde o PIN só pra você.</p></div>
     </div>
 
   </div>
@@ -416,14 +488,14 @@ footer p{max-width:none}
     <p class="sub" data-i="ter.sub">Simule em 1 minuto. A estimativa é calculada neste aparelho com as faixas que você escolher.</p>
     <div class="caixa">
       <div>
-        <label class="q" data-i="ter.q1">Quanto você vende por mês?</label>
-        <div class="op" data-q="venda"><button type="button" data-v="8000" data-i="ter.v1">até R$ 10 mil</button><button type="button" data-v="20000" data-i="ter.v2">R$ 10 a 30 mil</button><button type="button" data-v="55000" data-i="ter.v3">R$ 30 a 80 mil</button><button type="button" data-v="120000" data-i="ter.v4">mais de R$ 80 mil</button></div>
-        <label class="q" data-i="ter.q2">Quanto disso é fiado ou a prazo?</label>
-        <div class="op" data-q="fiado"><button type="button" data-v="0.15" data-i="ter.f1">pouco</button><button type="button" data-v="0.4" data-i="ter.f2">mais ou menos a metade</button><button type="button" data-v="0.65" data-i="ter.f3">a maior parte</button><button type="button" data-v="0.9" data-i="ter.f4">quase tudo</button></div>
-        <label class="q" data-i="ter.q3">De cada 10 clientes do fiado, quantos atrasam?</label>
-        <div class="op" data-q="atraso"><button type="button" data-v="0.1" data-i="ter.a1">1 ou nenhum</button><button type="button" data-v="0.25" data-i="ter.a2">2 ou 3</button><button type="button" data-v="0.45" data-i="ter.a3">4 ou 5</button><button type="button" data-v="0.65" data-i="ter.a4">6 ou mais</button></div>
-        <label class="q" data-i="ter.q4">Marque o que você já faz:</label>
-        <div class="hab">
+        <div class="q" id="q1" data-i="ter.q1">1. Quanto você vende por mês?</div>
+        <div class="op" data-q="venda" role="group" aria-labelledby="q1"><button type="button" aria-pressed="false" data-v="8000" data-i="ter.v1">até R$ 10 mil</button><button type="button" aria-pressed="false" data-v="20000" data-i="ter.v2">R$ 10 a 30 mil</button><button type="button" aria-pressed="false" data-v="55000" data-i="ter.v3">R$ 30 a 80 mil</button><button type="button" aria-pressed="false" data-v="120000" data-i="ter.v4">mais de R$ 80 mil</button></div>
+        <div class="q" id="q2" data-i="ter.q2">2. Quanto disso é fiado ou a prazo?</div>
+        <div class="op" data-q="fiado" role="group" aria-labelledby="q2"><button type="button" aria-pressed="false" data-v="0" data-i="ter.f0">Não vendo fiado</button><button type="button" aria-pressed="false" data-v="0.15" data-i="ter.f1">15%</button><button type="button" aria-pressed="false" data-v="0.4" data-i="ter.f2">40%</button><button type="button" aria-pressed="false" data-v="0.65" data-i="ter.f3">65%</button><button type="button" aria-pressed="false" data-v="0.9" data-i="ter.f4">90%</button></div>
+        <div class="q" id="q3" data-i="ter.q3">3. De cada 10 clientes do fiado, quantos atrasam?</div>
+        <div class="op" data-q="atraso" role="group" aria-labelledby="q3"><button type="button" aria-pressed="false" data-v="0" data-i="ter.a0">Nenhum</button><button type="button" aria-pressed="false" data-v="0.1" data-i="ter.a1">1 cliente</button><button type="button" aria-pressed="false" data-v="0.25" data-i="ter.a2">2 ou 3</button><button type="button" aria-pressed="false" data-v="0.45" data-i="ter.a3">4 ou 5</button><button type="button" aria-pressed="false" data-v="0.65" data-i="ter.a4">6 ou 7</button><button type="button" aria-pressed="false" data-v="0.85" data-i="ter.a5">8 ou 9</button><button type="button" aria-pressed="false" data-v="1" data-i="ter.a6">10</button></div>
+        <div class="q" id="q4" data-i="ter.q4">Hábitos de controle (opcional)</div>
+        <div class="hab" role="group" aria-labelledby="q4">
           <label><input type="checkbox" data-h="anota"><span data-i="ter.k1">Anoto toda venda e todo pagamento no mesmo dia</span></label>
           <label><input type="checkbox" data-h="lucro"><span data-i="ter.k2">Sei quanto sobrou no mês passado</span></label>
           <label><input type="checkbox" data-h="recibo"><span data-i="ter.k3">Mando recibo em toda venda</span></label>
@@ -435,6 +507,14 @@ footer p{max-width:none}
   </div>
 </section>
 
+<section class="miolo duvidas">
+    <h2 data-i="faq">Antes de começar</h2>
+    <details><summary data-i="faq.q1">Como começo pelo WhatsApp?</summary><p data-i="faq.a1">Mande um oi, escolha o idioma e diga o que vende. Informe o nome da loja e crie seu PIN de quatro números. Pra anotar uma venda, fale o cliente, o produto, a quantidade, o preço e os vencimentos.</p></details>
+    <details><summary data-i="faq.q2">Posso corrigir uma venda?</summary><p data-i="faq.a2">Antes do SIM, diga o que precisa mudar. Depois de confirmar, mande “desfaz” em até 10 minutos para apagar a última anotação.</p></details>
+    <details><summary data-i="faq.q3">Quanto custa?</summary><p data-i="faq.a3">O MadruGO está em testes e é grátis, sem cartão e sem renovação automática. Se houver um plano pago, você verá o preço e as condições antes de decidir se quer assinar.</p></details>
+    <details><summary data-i="faq.q4">O app e o WhatsApp mostram os mesmos dados?</summary><p data-i="faq.a4">O que você registra direto no app fica no aparelho. Para ver as vendas anotadas pelo robô, peça um relatório no WhatsApp. Consulte o manual antes de transferir os dados do aparelho.</p></details>
+    <div><a href="/manual/" data-manual data-i="faq.manual">Ver o manual</a> · <a href="/termos/" data-i="faq.terms">Termos</a> · <a href="/privacidade/" data-i="faq.data">Privacidade</a></div>
+</section>
 <section class="faixa" style="padding-top:0" id="comecar">
   <div class="miolo">
     <div class="fecho">
@@ -455,7 +535,7 @@ footer p{max-width:none}
 <footer>
   <div class="miolo">
     <img src="assets/madrugo-logo.svg" alt="MadruGO" width="185" height="40">
-    <p><span data-i="rodape">Para quem fabrica e vende na 25 de Março, no Brás e no Pari.</span> · <a href="/manual/" data-manual data-i="nav.manual">Manual</a> · <a href="/blog/">Blog</a> · <a href="/privacidade/">Privacidade</a> · <a href="/termos/">Termos</a> · <a href="/termos/#cancelar">Cancelar</a> · <a href="/termos/#reembolso">Reembolso</a></p>
+    <p><span data-i="rodape">MadruGO. O parceiro de quem madruga.</span> · <a href="/manual/" data-manual data-i="nav.manual">Manual</a> · <a href="/blog/">Blog</a> · <a href="/privacidade/">Privacidade</a> · <a href="/termos/">Termos</a> · <a href="/termos/#cancelar">Cancelar</a> · <a href="/termos/#reembolso">Reembolso</a></p>
   </div>
 </footer>
 
@@ -468,36 +548,56 @@ footer p{max-width:none}
 
   const T = {
     pt: {
+      'desc': 'Registre vendas por áudio, acompanhe parcelas e prepare comprovantes em português, espanhol ou chinês. Para lojistas e fabricantes do Brás, Pari e 25 de Março.',
+      'faq.data': 'Privacidade',
+      'faq.terms': 'Termos',
+      'faq.manual': 'Ver o manual',
+      'faq.a4': 'O que você registra direto no app fica no aparelho. Para ver as vendas anotadas pelo robô, peça um relatório no WhatsApp. Consulte o manual antes de transferir os dados do aparelho.',
+      'faq.q4': 'O app e o WhatsApp mostram os mesmos dados?',
+      'faq.a3': 'O MadruGO está em testes e é grátis, sem cartão e sem renovação automática. Se houver um plano pago, você verá o preço e as condições antes de decidir se quer assinar.',
+      'faq.q3': 'Quanto custa?',
+      'faq.a2': 'Antes do SIM, diga o que precisa mudar. Depois de confirmar, mande “desfaz” em até 10 minutos para apagar a última anotação.',
+      'faq.q2': 'Posso corrigir uma venda?',
+      'faq.a1': 'Mande um oi, escolha o idioma e diga o que vende. Informe o nome da loja e crie seu PIN de quatro números. Pra anotar uma venda, fale o cliente, o produto, a quantidade, o preço e os vencimentos.',
+      'faq.q1': 'Como começo pelo WhatsApp?',
+      'faq': 'Antes de começar',
+      'ter.tips': 'Sugestões para o dia a dia',
+      'ter.zero': 'Sem atrasos no cenário escolhido.',
+      'ter.base': 'Valores usados na estimativa',
+      'ter.a0': 'Nenhum',
+      'ter.f0': 'Não vendo fiado',
+      'demo.msg': 'Veja como funciona uma venda de exemplo no MadruGO. ',
+      'demo.share': 'Mostrar o exemplo a um colega',
+      'demo.view': 'Ver comprovante',
+      'demo.again': 'Refazer simulação',
+      'demo.balance': 'A receber',
+      'demo.done': 'Venda simulada · Rosa',
+      'demo.ok': 'Confirmar com SIM',
+      'demo.wait': 'Confira o exemplo. Nada será enviado.',
+      'demo.go': 'Simular envio do áudio',
+      'demo.label': 'Simulação · sem gravação',
       'nav.manual': 'Manual', 'nav.app': 'Abrir o app', 'cta.curto': 'WhatsApp', 'cta.longo': 'Quero testar grátis',
       'hero.selo': 'Para quem fabrica e vende na 25 de Março, no Brás e no Pari',
       'hero.h1': 'Você vende.<br><em>O MadruGO anota.</em>',
-      'hero.sub': 'Manda um áudio no WhatsApp. O MadruGO calcula as parcelas, controla o fiado e prepara o recibo pra você enviar em português, espanhol ou chinês.',
-      'hero.ver': 'Ver recibo em 3 idiomas', 'hero.nota': 'Você confere e responde SIM antes de registrar a venda.',
+      'hero.sub': 'Manda um áudio no WhatsApp. O MadruGO calcula as parcelas, acompanha o fiado e prepara o comprovante no idioma do cliente.',
+      'hero.ver': 'Simular a venda da Rosa', 'hero.nota': 'Grátis na fase de testes. Sem cartão ou cobrança automática.',
       'hero.aria': 'Conversa no WhatsApp: o vendedor manda um áudio dizendo que vendeu 10 bolsas pra Rosa em 2 vezes; o MadruGO mostra o resumo, espera o sim e devolve o recibo.',
       'chat.audio': '“Vendi 10 bolsas pretas pra Rosa, 45 cada. Metade dia 15 de dezembro e o resto dia 22.”',
       'chat.resumo': '<b>Venda pra Rosa</b><br>10 bolsas pretas × R$ 45,00<br>Total R$ 450,00<br>2x de R$ 225,00: 15/12 e 22/12<br><br>Responde <b>SIM</b> pra anotar.',
       'chat.sim': 'sim', 'chat.anotado': 'Anotado! Recibo pronto pra enviar pra Rosa.',
-      'dor.h2': 'Muito negócio bom fecha. E quase nunca é por falta de venda.', 'dor.de10': ' em 10',
-      'dor.num': 'negócios do comércio fecham as portas em até 5 anos no Brasil. É o setor que mais fecha.',
-      'dor.fonte': 'Fonte: Sebrae, Sobrevivência das Empresas, 2020.',
-      'dor.1t': 'Fiado no caderno', 'dor.1': 'O caderno molha, some, e ninguém lembra quem pagou o quê.',
-      'dor.2t': 'Cliente que some', 'dor.2': 'Sem recibo, vira a sua palavra contra a dele.',
-      'dor.3t': 'Dinheiro misturado', 'dor.3': 'Vende muito e no fim do mês não sabe pra onde foi.',
-      'dor.4t': 'Sem tempo pra planilha', 'dor.4': 'De madrugada é carga, cliente e correria. Não dá pra sentar e anotar.',
-      'dor.virada': 'Segundo o próprio Sebrae, a falta de gestão está entre as maiores causas. <b>Quem acompanha os números, sobrevive mais.</b> O MadruGO faz isso por você, sem caderno e sem planilha.',
       'como.h2': 'Como funciona',
       'como.1t': 'Fala do seu jeito', 'como.1': 'Áudio ou texto, no meio da correria. Ele entende dúzia, pacote, caixa, fardo, fiado e parcela.', 'como.1q': '“Rosa pagou 225 no pix”',
       'como.2t': 'Confere antes de gravar', 'como.2': 'Mostra o resumo com total e datas. Só anota depois do seu SIM. Errou? Manda “desfaz”.', 'como.2q': '“não, é todo mês”',
       'como.3t': 'Recibo pro cliente', 'como.3': 'Chega o recibo pronto, na língua do cliente. Um toque e ele vai do seu próprio WhatsApp.', 'como.3q': '“Anotado ✅”',
       'como.4t': 'À noite, o painel', 'como.4': 'Quanto vendeu, quanto entrou, quem está devendo. Pede o relatório e ele chega em PDF.', 'como.4q': '“manda o relatório da semana”',
       'painel.h2': 'Veja quem pagou e quem ainda deve',
-      'painel.p': 'Tudo que você anotou pelo WhatsApp aparece organizado no computador ou no celular: vendas, recebimentos, quem está atrasado e o que vence na semana.',
+      'painel.p': 'Mande “manda o relatório da semana” no WhatsApp. Depois do PIN, você recebe um PDF com as vendas, os recebimentos e as próximas parcelas.',
       'painel.aria': 'Painel de exemplo com vendas da semana, recebimentos e clientes a cobrar',
       'painel.tit': 'Esta semana', 'painel.k1': 'Vendido', 'painel.k2': 'Recebido', 'painel.k3': 'A receber', 'painel.k4': 'Atrasado',
       'painel.dias': '<span>seg</span><span>ter</span><span>qua</span><span>qui</span><span>sex</span><span>sáb</span><span>dom</span>',
-      'painel.c1': 'Wang · venceu dia 05', 'painel.c2': 'Rosa · venceu dia 07',
-      'ling.h2': 'O recibo sai na língua do seu cliente',
-      'ling.p': 'A venda da Rosa deu R$ 450 em duas parcelas. Escolha o idioma e veja o recibo que você pode enviar.',
+      'painel.c1': 'Wang · venceu dia 05', 'painel.c2': 'Paula · venceu dia 07',
+      'ling.h2': 'Um comprovante no idioma do cliente',
+      'ling.p': 'A Rosa levou as bolsas e vai pagar em duas vezes. Escolha o idioma pra ver o exemplo. Na venda real, você abre o link e encaminha a imagem pelo seu WhatsApp.',
       'ling.aria': 'Língua do recibo',
       'perg.h2': 'Pergunta, que ele responde',
       'perg.1p': 'quem tá atrasado?', 'perg.1r': '<b>Atrasados</b><br>Wang: R$ 800,00<br>Rosa: R$ 350,00',
@@ -508,7 +608,7 @@ footer p{max-width:none}
       'reg.1t': 'Serve pra qualquer mercadoria', 'reg.1': 'Bolsa, roupa, papelaria, brinquedo, chaveiro, estojo. Produto novo é cadastrado na primeira venda.',
       'reg.2t': 'Nada é anotado sem o seu SIM', 'reg.2': 'Toda venda e todo pagamento passam por você antes de entrar. Em até 10 minutos dá pra desfazer.',
       'reg.3t': 'A conta é do sistema, não da IA', 'reg.3': 'A inteligência artificial só entende o que você falou. Total, parcela e saldo são calculados pelo programa, centavo por centavo.',
-      'reg.4t': 'Protegido por PIN', 'reg.4': 'Relatório e acesso pelo computador pedem o seu PIN. Se alguém pegar seu celular, não vê seus números.',
+      'reg.4t': 'Protegido por PIN', 'reg.4': 'O PIN protege os relatórios da conta no WhatsApp. Mantenha o celular bloqueado e guarde o PIN só pra você.',
       'ind.h2': 'Conhece alguém que ainda anota no caderno?',
       'ind.p': 'O vizinho de box, o fornecedor, o primo que vende no Brás. Manda o MadruGO pra ele, já na língua dele.',
       'ind.zap': 'Mandar pelo WhatsApp', 'ind.copiar': 'Copiar o link', 'ind.copiado': 'Link copiado ✅',
@@ -516,71 +616,91 @@ footer p{max-width:none}
       'fim.h2': 'Amanheceu, e tá tudo anotado.',
       'fim.p': 'Quer registrar a primeira venda? Chame a gente no WhatsApp e teste grátis.',
       'fim.zap': 'Chamar no WhatsApp', 'fim.app': 'ou abrir o app no computador', 'fim.msg': 'Oi! Quero testar o MadruGO.',
-      'rodape': 'Para quem fabrica e vende na 25 de Março, no Brás e no Pari.',
+      'rodape': 'MadruGO. O parceiro de quem madruga.',
       'ter.h2': 'Quanto do seu fiado pode atrasar?', 'ter.sub': 'Simule em 1 minuto. A estimativa é calculada neste aparelho com as faixas que você escolher.',
-      'ter.q1': 'Quanto você vende por mês?', 'ter.v1': 'até R$ 10 mil', 'ter.v2': 'R$ 10 a 30 mil', 'ter.v3': 'R$ 30 a 80 mil', 'ter.v4': 'mais de R$ 80 mil',
-      'ter.q2': 'Quanto disso é fiado ou a prazo?', 'ter.f1': 'pouco', 'ter.f2': 'mais ou menos a metade', 'ter.f3': 'a maior parte', 'ter.f4': 'quase tudo',
-      'ter.q3': 'De cada 10 clientes do fiado, quantos atrasam?', 'ter.a1': '1 ou nenhum', 'ter.a2': '2 ou 3', 'ter.a3': '4 ou 5', 'ter.a4': '6 ou mais',
-      'ter.q4': 'Marque o que você já faz:', 'ter.k1': 'Anoto toda venda e todo pagamento no mesmo dia', 'ter.k2': 'Sei quanto sobrou no mês passado', 'ter.k3': 'Mando recibo em toda venda', 'ter.k4': 'Separo o dinheiro de casa do dinheiro do negócio',
-      'ter.vazio': 'Responda às três perguntas para ver a estimativa.',
-      'ter.ok': 'Negócio protegido', 'ter.amb': 'Negócio em risco', 'ter.out': 'Negócio em perigo',
+      'ter.q1': '1. Quanto você vende por mês?', 'ter.v1': 'até R$ 10 mil', 'ter.v2': 'R$ 10 a 30 mil', 'ter.v3': 'R$ 30 a 80 mil', 'ter.v4': 'mais de R$ 80 mil',
+      'ter.q2': '2. Quanto disso é fiado ou a prazo?', 'ter.f1': '15%', 'ter.f2': '40%', 'ter.f3': '65%', 'ter.f4': '90%',
+      'ter.a5': '8 ou 9', 'ter.a6': '10',
+      'ter.q3': '3. De cada 10 clientes do fiado, quantos atrasam?', 'ter.a1': '1 cliente', 'ter.a2': '2 ou 3', 'ter.a3': '4 ou 5', 'ter.a4': '6 ou 7',
+      'ter.q4': 'Hábitos de controle (opcional)', 'ter.k1': 'Anoto toda venda e todo pagamento no mesmo dia', 'ter.k2': 'Sei quanto sobrou no mês passado', 'ter.k3': 'Mando recibo em toda venda', 'ter.k4': 'Separo o dinheiro de casa do dinheiro do negócio',
+      'ter.vazio': 'Escolha as faixas para ver uma simulação.',
       'ter.parado': 'Cerca de {m} por mês podem atrasar. Se o padrão se repetir, isso soma', 'ter.ano': '{a} em atrasos no ano.',
       'ter.faz': 'O que o MadruGO faz por você:',
-      'ter.x.anota': '<b>Anota em 10 segundos</b>, por áudio no WhatsApp, na hora da venda.', 'ter.x.lucro': '<b>Mostra à noite</b> quanto entrou, quanto saiu e o que sobrou.',
-      'ter.x.recibo': '<b>Recibo assinado</b> na língua do cliente. Ninguém diz que não recebeu.', 'ter.x.separa': '<b>Separa o caixa</b> do negócio e o que vai para casa.',
-      'ter.x.cobra': '<b>Avisa todo dia de manhã</b> quem cobrar, com a mensagem pronta.', 'ter.x.tudo': '<b>Você já faz o certo.</b> O MadruGO faz isso em segundos e sem caderno.',
+      'ter.x.anota': 'Anote cada venda e cada pagamento no mesmo dia.', 'ter.x.lucro': 'No fim do mês, compare entradas e gastos.',
+      'ter.x.recibo': 'Envie o comprovante com as datas combinadas.', 'ter.x.separa': 'Separe o dinheiro da casa e o da loja.',
+      'ter.x.cobra': 'Confira os vencimentos antes de cobrar.', 'ter.x.tudo': 'Continue conferindo o caixa no fim do dia.',
       'ter.cta': 'Quero resolver isso grátis', 'ter.amigo': 'Mandar o teste para um amigo',
-      'ter.nota': 'A simulação supõe valores parecidos por cliente. Atraso não significa perda definitiva.',
+      'ter.nota': 'Usamos valores de referência para cada faixa e supomos vendas de valor parecido por cliente. Um atraso pode ser pago depois.',
       'ter.msg': 'Oi! Usei a calculadora e quero testar o MadruGO.',
       'ter.msgAmigo': 'Simule em 1 minuto quanto do fiado pode atrasar pelo MadruGO. ',
       'nos.selo': 'A gente também madruga', 'nos.p': '<b>O MadruGO nasceu numa fábrica de estojos que vende pra 25 de Março e pro Brás.</b> Entre um fardo e outro, a gente precisava anotar as vendas e saber, no fim do dia, quem ainda devia.',
       'hero.cta': 'Testar grátis no WhatsApp', 'passo.1': '1 · Na hora da venda', 'passo.2': '2 · À noite',
       'ter.intro': 'Calculadora de fiado',
       'como.lead': 'Manda um áudio ou texto do seu jeito, no meio da correria. Ele mostra o resumo e só anota depois do seu <b>SIM</b>. Errou? Manda “desfaz”.',
-      title: 'MadruGO: seu negócio anotado no WhatsApp',
+      title: 'Controle de vendas e fiado pelo WhatsApp | MadruGO',
     },
     es: {
+      'desc': 'Registra ventas por audio, controla las cuotas y prepara comprobantes en portugués, español o chino para tus clientes.',
+      'faq.data': 'Privacidad',
+      'faq.terms': 'Términos',
+      'faq.manual': 'Ver el manual',
+      'faq.a4': 'Lo que registras en la app se guarda en ese dispositivo. Para ver las ventas del bot, pide un reporte en WhatsApp. Consulta el manual antes de transferir los datos.',
+      'faq.q4': '¿La app y WhatsApp muestran los mismos datos?',
+      'faq.a3': 'Durante las pruebas es gratis, sin tarjeta ni renovación automática. Si hay un plan de pago, verás el precio y las condiciones antes de decidir si quieres suscribirte.',
+      'faq.q3': '¿Cuánto cuesta?',
+      'faq.a2': 'Antes del SÍ, indica qué quieres cambiar. Después de confirmar, envía “deshacer” en los siguientes 10 minutos para borrar el último registro.',
+      'faq.q2': '¿Puedo corregir una venta?',
+      'faq.a1': 'Envía un hola, elige el idioma, indica qué vendes y el nombre de tu tienda. Crea un PIN de cuatro dígitos. Para registrar una venta, indica cliente, producto, cantidad, precio y vencimientos.',
+      'faq.q1': '¿Cómo empiezo por WhatsApp?',
+      'faq': 'Antes de empezar',
+      'ter.tips': 'Ideas para el día a día',
+      'ter.zero': 'Sin atrasos en este ejemplo.',
+      'ter.base': 'Valores usados en la estimación',
+      'ter.a0': 'Ninguno',
+      'ter.f0': 'No vendo a crédito',
+      'demo.msg': 'Mira una venta de ejemplo en MadruGO. ',
+      'demo.share': 'Compartir este ejemplo',
+      'demo.view': 'Ver comprobante',
+      'demo.again': 'Repetir simulación',
+      'demo.balance': 'Por cobrar',
+      'demo.done': 'Venta simulada · Rosa',
+      'demo.ok': 'Confirmar con SÍ',
+      'demo.wait': 'Revisa el ejemplo. No se enviará nada.',
+      'demo.go': 'Simular envío del audio',
+      'demo.label': 'Simulación · sin grabar',
       'nav.manual': 'Manual', 'nav.app': 'Abrir la app', 'cta.curto': 'WhatsApp', 'cta.longo': 'Quiero probar gratis',
       'hero.selo': 'Para quien fabrica y vende en la 25 de Março, el Brás y el Pari',
       'hero.h1': 'Tú vendes.<br><em>MadruGO lo anota.</em>',
-      'hero.sub': 'Manda un audio por WhatsApp. MadruGO calcula las cuotas, registra las ventas a crédito y prepara el recibo para que lo envíes en portugués, español o chino.',
-      'hero.ver': 'Ver recibo en 3 idiomas', 'hero.nota': 'Revisa y responde SÍ antes de guardar la venta.',
+      'hero.sub': 'Envía un audio por WhatsApp. MadruGO calcula las cuotas, lleva las cuentas por cobrar y prepara el comprobante en el idioma del cliente.',
+      'hero.ver': 'Simular la venta a Rosa', 'hero.nota': 'Gratis durante la prueba. Sin tarjeta ni cobros automáticos.',
       'hero.aria': 'Conversación de WhatsApp: el vendedor manda un audio diciendo que vendió 10 carteras a Rosa en 2 cuotas; MadruGO muestra el resumen, espera el sí y devuelve el recibo.',
-      'chat.audio': '“Vendí 10 carteras negras a Rosa a 45 cada una. La mitad el 15 de diciembre y el resto el 22.”',
+      'chat.audio': '“Vendí 10 carteras negras a Rosa a 45 reales cada una. La mitad el 15 de diciembre y el resto el 22.”',
       'chat.resumo': '<b>Venta para Rosa</b><br>10 carteras negras × R$ 45,00<br>Total R$ 450,00<br>2 cuotas de R$ 225,00: 15/12 y 22/12<br><br>Responde <b>SÍ</b> para anotar.',
       'chat.sim': 'sí', 'chat.anotado': '¡Anotado! Recibo listo para enviar a Rosa.',
-      'dor.h2': 'Muchos buenos negocios cierran. Y casi nunca es por falta de ventas.', 'dor.de10': ' de 10',
-      'dor.num': 'negocios del comercio cierran en hasta 5 años en Brasil. Es el sector que más cierra.',
-      'dor.fonte': 'Fuente: Sebrae, Supervivencia de las Empresas, 2020.',
-      'dor.1t': 'Fiado en el cuaderno', 'dor.1': 'El cuaderno se moja, se pierde, y nadie recuerda quién pagó qué.',
-      'dor.2t': 'El cliente que desaparece', 'dor.2': 'Sin recibo, es tu palabra contra la suya.',
-      'dor.3t': 'Plata mezclada', 'dor.3': 'Vendes harto y a fin de mes no sabes a dónde se fue la plata.',
-      'dor.4t': 'Sin tiempo para el Excel', 'dor.4': 'De madrugada es carga, clientes y apuro. No hay tiempo para sentarse a anotar.',
-      'dor.virada': 'Según el propio Sebrae, la falta de gestión está entre las mayores causas. <b>Quien sigue sus números, sobrevive más.</b> MadruGO lo hace por ti, sin cuaderno y sin Excel.',
       'como.h2': 'Cómo funciona',
       'como.1t': 'Habla a tu manera', 'como.1': 'Audio o texto, en pleno apuro. Entiende docena, paquete, caja, fardo, fiado y cuotas.', 'como.1q': '“Rosa pagó 225 por pix”',
       'como.2t': 'Revisa antes de guardar', 'como.2': 'Muestra el resumen con total y fechas. Solo anota después de tu SÍ. ¿Te equivocaste? Manda “deshacer”.', 'como.2q': '“no, es cada mes”',
       'como.3t': 'Recibo para el cliente', 'como.3': 'Llega el recibo listo, en el idioma del cliente. Un toque y sale desde tu propio WhatsApp.', 'como.3q': '“Anotado ✅”',
       'como.4t': 'En la noche, el panel', 'como.4': 'Cuánto vendiste, cuánto entró, quién te debe. Pide el reporte y llega en PDF.', 'como.4q': '“mándame el reporte de la semana”',
       'painel.h2': 'Mira quién pagó y quién aún te debe',
-      'painel.p': 'Todo lo que anotaste por WhatsApp aparece ordenado en la computadora o en el celular: ventas, cobros, quién está atrasado y qué vence en la semana.',
+      'painel.p': 'Escribe “mándame el reporte de la semana” por WhatsApp. Tras ingresar tu PIN recibirás un PDF con ventas, cobros y próximos vencimientos.',
       'painel.aria': 'Panel de ejemplo con ventas de la semana, cobros y clientes por cobrar',
       'painel.tit': 'Esta semana', 'painel.k1': 'Vendido', 'painel.k2': 'Cobrado', 'painel.k3': 'Por cobrar', 'painel.k4': 'Atrasado',
       'painel.dias': '<span>lun</span><span>mar</span><span>mié</span><span>jue</span><span>vie</span><span>sáb</span><span>dom</span>',
-      'painel.c1': 'Wang · venció el 05', 'painel.c2': 'Rosa · venció el 07',
-      'ling.h2': 'El recibo sale en el idioma de tu cliente',
-      'ling.p': 'La venta a Rosa fue de R$ 450 en dos cuotas. Elige el idioma para ver el recibo que puedes enviar.',
+      'painel.c1': 'Wang · venció el 05', 'painel.c2': 'Paula · venció el 07',
+      'ling.h2': 'Un comprobante en el idioma del cliente',
+      'ling.p': 'Rosa recibió las carteras y pagará en dos cuotas. Elige un idioma para ver el ejemplo. En una venta real, abres el enlace y reenvías la imagen desde tu WhatsApp.',
       'ling.aria': 'Idioma del recibo',
       'perg.h2': 'Pregúntale y te responde al toque',
       'perg.1p': '¿quién está atrasado?', 'perg.1r': '<b>Atrasados</b><br>Wang: R$ 800,00<br>Rosa: R$ 350,00',
       'perg.2p': '¿cuánto me debe Rosa?', 'perg.2r': '<b>Rosa</b> te debe R$ 575,00.<br>Vencido: R$ 350,00.<br>Próxima: 22/12, R$ 225,00.',
       'perg.3p': '¿cuánto entró hoy?', 'perg.3r': 'Hoy entró <b>R$ 1.140,00</b>.<br>Wang: R$ 640,00 (Pix)<br>Rosa: R$ 500,00 (efectivo)',
       'perg.obs': 'Nombres y montos de ejemplo.',
-      'reg.h2': 'Hecho para el apuro del Brás',
+      'reg.h2': 'Para el ritmo del Brás',
       'reg.1t': 'Sirve para cualquier mercadería', 'reg.1': 'Carteras, mochilas, ropa, útiles, juguetes, llaveros, cartucheras. El producto nuevo se registra en la primera venta.',
       'reg.2t': 'Nada se anota sin tu SÍ', 'reg.2': 'Cada venta y cada pago pasan por ti antes de guardarse. Hasta 10 minutos para deshacer.',
       'reg.3t': 'La cuenta la hace el sistema, no la IA', 'reg.3': 'La inteligencia artificial solo entiende lo que dijiste. Total, cuotas y saldo los calcula el programa, centavo por centavo.',
-      'reg.4t': 'Protegido con PIN', 'reg.4': 'El reporte y el acceso por computadora piden tu PIN. Si alguien agarra tu celular, no ve tus números.',
+      'reg.4t': 'Protegido con PIN', 'reg.4': 'El PIN protege los informes de la cuenta de WhatsApp. Bloquea tu teléfono y no compartas tu PIN.',
       'ind.h2': '¿Conoces a alguien que todavía anota en cuaderno?',
       'ind.p': 'El vecino del puesto, el proveedor, el primo que vende en el Brás. Pásale MadruGO, ya en su idioma.',
       'ind.zap': 'Mandar por WhatsApp', 'ind.copiar': 'Copiar el link', 'ind.copiado': 'Link copiado ✅',
@@ -588,60 +708,80 @@ footer p{max-width:none}
       'fim.h2': 'Amaneció, y todo está anotado.',
       'fim.p': '¿Quieres registrar tu primera venta? Escríbenos por WhatsApp y prueba gratis.',
       'fim.zap': 'Escribir por WhatsApp', 'fim.app': 'o abrir la app en la computadora', 'fim.msg': '¡Hola! Quiero probar MadruGO.',
-      'rodape': 'Para quien fabrica y vende en la 25 de Março, el Brás y el Pari.',
+      'rodape': 'MadruGO. El aliado de quienes madrugan.',
       'ter.h2': '¿Cuánto de tus ventas a crédito podría atrasarse?', 'ter.sub': 'Simula en 1 minuto. La estimación se calcula en tu dispositivo con los rangos que elijas.',
-      'ter.q1': '¿Cuánto vendes al mes?', 'ter.v1': 'hasta R$ 10 mil', 'ter.v2': 'R$ 10 a 30 mil', 'ter.v3': 'R$ 30 a 80 mil', 'ter.v4': 'más de R$ 80 mil',
-      'ter.q2': '¿Cuánto de eso es fiado o a plazo?', 'ter.f1': 'poco', 'ter.f2': 'más o menos la mitad', 'ter.f3': 'la mayor parte', 'ter.f4': 'casi todo',
-      'ter.q3': 'De cada 10 clientes de fiado, ¿cuántos se atrasan?', 'ter.a1': '1 o ninguno', 'ter.a2': '2 o 3', 'ter.a3': '4 o 5', 'ter.a4': '6 o más',
-      'ter.q4': 'Marca lo que ya haces:', 'ter.k1': 'Anoto cada venta y cada pago el mismo día', 'ter.k2': 'Sé cuánto me quedó el mes pasado', 'ter.k3': 'Mando recibo en cada venta', 'ter.k4': 'Separo el dinero de la casa del dinero del negocio',
-      'ter.vazio': 'Responde las tres preguntas para ver la estimación.',
-      'ter.ok': 'Negocio protegido', 'ter.amb': 'Negocio en riesgo', 'ter.out': 'Negocio en peligro',
+      'ter.q1': '1. ¿Cuánto vendes al mes?', 'ter.v1': 'hasta R$ 10 mil', 'ter.v2': 'R$ 10 a 30 mil', 'ter.v3': 'R$ 30 a 80 mil', 'ter.v4': 'más de R$ 80 mil',
+      'ter.q2': '2. ¿Cuánto de eso es fiado o a plazo?', 'ter.f1': '15%', 'ter.f2': '40%', 'ter.f3': '65%', 'ter.f4': '90%',
+      'ter.a5': '8 o 9', 'ter.a6': '10',
+      'ter.q3': '3. De cada 10 clientes que compran a crédito, ¿cuántos se atrasan?', 'ter.a1': '1 cliente', 'ter.a2': '2 o 3', 'ter.a3': '4 o 5', 'ter.a4': '6 o 7',
+      'ter.q4': 'Hábitos de control (opcional)', 'ter.k1': 'Anoto cada venta y cada pago el mismo día', 'ter.k2': 'Sé cuánto me quedó el mes pasado', 'ter.k3': 'Mando recibo en cada venta', 'ter.k4': 'Separo el dinero de la casa del dinero del negocio',
+      'ter.vazio': 'Elige los rangos para ver una simulación.',
       'ter.parado': 'Podrían atrasarse unos {m} al mes. Si se repite cada mes, serían', 'ter.ano': '{a} en atrasos al año.',
       'ter.faz': 'Lo que MadruGO hace por ti:',
-      'ter.x.anota': '<b>Anota en 10 segundos</b>, por audio en WhatsApp, en el momento de la venta.', 'ter.x.lucro': '<b>Te muestra en la noche</b> cuánto entró, cuánto salió y qué quedó.',
-      'ter.x.recibo': '<b>Recibo firmado</b> en el idioma del cliente. Nadie dice que no recibió.', 'ter.x.separa': '<b>Separa la caja</b> del negocio y lo que va para la casa.',
-      'ter.x.cobra': '<b>Te avisa cada mañana</b> a quién cobrar, con el mensaje listo.', 'ter.x.tudo': '<b>Ya haces lo correcto.</b> MadruGO lo hace en segundos y sin cuaderno.',
+      'ter.x.anota': 'Registra cada venta y cada pago el mismo día.', 'ter.x.lucro': 'Compara ingresos y gastos al cierre del mes.',
+      'ter.x.recibo': 'Envía el comprobante con las fechas acordadas.', 'ter.x.separa': 'Separa el dinero de casa del de la tienda.',
+      'ter.x.cobra': 'Revisa las fechas antes de cobrar.', 'ter.x.tudo': 'Sigue revisando la caja al final del día.',
       'ter.cta': 'Quiero resolverlo gratis', 'ter.amigo': 'Enviar la prueba a un amigo',
-      'ter.nota': 'La simulación supone montos similares por cliente. Un atraso no implica una pérdida definitiva.',
+      'ter.nota': 'Usamos valores de referencia por rango y suponemos ventas similares por cliente. Un atraso se puede pagar después.',
       'ter.msg': '¡Hola! Usé la calculadora y quiero probar MadruGO.',
       'ter.msgAmigo': 'Estima en 1 minuto cuánto se puede atrasar con MadruGO. ',
       'nos.selo': 'También madrugamos', 'nos.p': '<b>MadruGO nació en una fábrica de cartucheras que vende en la 25 de Março y el Brás.</b> Entre un fardo y otro, necesitábamos registrar las ventas y saber quién aún nos debía al final del día.',
       'hero.cta': 'Probar gratis por WhatsApp', 'passo.1': '1 · En el momento de la venta', 'passo.2': '2 · En la noche',
       'ter.intro': 'Calculadora de ventas a crédito',
       'como.lead': 'Manda un audio o texto a tu manera, en medio del apuro. Te muestra el resumen y solo anota después de tu <b>SÍ</b>. ¿Te equivocaste? Manda “deshacer”.',
-      title: 'MadruGO: tu negocio ordenado en WhatsApp',
+      title: 'Ventas y cobros por WhatsApp | MadruGO',
     },
     zh: {
+      'desc': '通过 WhatsApp 语音记录销售，跟踪分期付款，并生成葡萄牙语、西班牙语或中文送货单。',
+      'faq.data': '隐私',
+      'faq.terms': '条款',
+      'faq.manual': '查看使用说明',
+      'faq.a4': '直接在应用里记的账保存在本机。要查看机器人记录的销售，请在 WhatsApp 中索取报表。转移数据前请阅读使用说明。',
+      'faq.q4': '应用和 WhatsApp 的数据一样吗？',
+      'faq.a3': '测试期间免费，无需银行卡，也不会自动续费。如推出付费方案，你会先看到价格和条款，再决定是否订阅。',
+      'faq.q3': '如何收费？',
+      'faq.a2': '确认前直接说明修改内容。回复“是”后，可在10分钟内发送“撤销”删除最后一条记录。',
+      'faq.q2': '记错了怎么办？',
+      'faq.a1': '发送“你好”，选择语言，说明卖什么和店名，再设置四位数密码。记账时说出客户、商品、数量、价格和付款日期。',
+      'faq.q1': '怎么开始使用？',
+      'faq': '常见问题',
+      'ter.tips': '日常建议',
+      'ter.zero': '此情况下没有逾期款。',
+      'ter.base': '估算依据',
+      'ter.a0': '没有',
+      'ter.f0': '不赊账',
+      'demo.msg': '看看 MadruGO 的销售示例。',
+      'demo.share': '把示例分享给朋友',
+      'demo.view': '查看送货单',
+      'demo.again': '重新演示',
+      'demo.balance': '待收款',
+      'demo.done': '模拟销售 · Rosa',
+      'demo.ok': '回复“是”确认',
+      'demo.wait': '这是演示，不会发送任何消息。',
+      'demo.go': '模拟发送语音',
+      'demo.label': '模拟演示 · 不录音',
       'nav.manual': '使用说明', 'nav.app': '打开应用', 'cta.curto': 'WhatsApp', 'cta.longo': '我要免费试用',
       'hero.selo': '专为在 25 de Março、Brás 和 Pari 做生产和批发的老板',
       'hero.h1': '你卖货，<br><em>MadruGO 记账。</em>',
-      'hero.sub': '发一条 WhatsApp 语音，MadruGO 帮你算分期、记赊账，生成葡萄牙语、西班牙语或中文单据，方便你发给客户。',
-      'hero.ver': '查看三语单据', 'hero.nota': '核对后回复“是”才会记录销售。',
+      'hero.sub': '发一条 WhatsApp 语音，MadruGO 帮你算分期、记赊账，还能用客户的语言生成送货单。',
+      'hero.ver': '模拟一笔销售', 'hero.nota': '测试期间免费，无需银行卡，不会自动扣款。',
       'hero.aria': 'WhatsApp 对话：老板发语音说卖给 Rosa 10个包、分2期；MadruGO 显示摘要，等你确认后发回收据。',
       'chat.audio': '“卖给 Rosa 10 个黑色包，每个 45 雷亚尔。12 月 15 日付一半，22 日付清。”',
-      'chat.resumo': '<b>卖给 Rosa</b><br>10个 黑色包 × R$ 45,00<br>合计 R$ 450,00<br>分2期，每期 R$ 225,00：15/12、22/12<br><br>回复 <b>是</b> 就记下来。',
+      'chat.resumo': '<b>卖给 Rosa</b><br>10个黑色包 × R$ 45,00<br>合计 R$ 450,00<br>分2期，每期 R$ 225,00：12月15日、12月22日<br><br>回复 <b>是</b> 就记下来。',
       'chat.sim': '是', 'chat.anotado': '已记录！单据已生成，可以发给 Rosa。',
-      'dor.h2': '很多好生意倒闭了，原因几乎都不是没生意。', 'dor.de10': ' / 10',
-      'dor.num': '在巴西，每10家商贸企业就有3家撑不过5年。商贸是倒闭最多的行业。',
-      'dor.fonte': '来源：Sebrae《企业存活率》，2020年。',
-      'dor.1t': '赊账记在本子上', 'dor.1': '本子会湿、会丢，谁付了多少没人记得。',
-      'dor.2t': '客户不认账', 'dor.2': '没有收据，就是你一句话对他一句话。',
-      'dor.3t': '钱混在一起', 'dor.3': '卖了很多，月底却不知道钱去哪了。',
-      'dor.4t': '没时间做表格', 'dor.4': '凌晨要装货、接客、赶时间，根本坐不下来记账。',
-      'dor.virada': '照 Sebrae 的说法，账管不清是生意关门的主要原因之一。<b>账算得清，生意才做得久。</b>MadruGO 帮你记，不用本子，也不用表格。',
       'como.h2': '怎么用',
       'como.1t': '想怎么说就怎么说', 'como.1': '语音或文字，再忙也能发。能听懂打、包、箱、大包、赊账和分期。', 'como.1q': '“Rosa 用 pix 付了 225”',
       'como.2t': '先确认再记录', 'como.2': '显示合计和日期的摘要，你回复“是”才记录。说错了？发“撤销”。', 'como.2q': '“不对，是每月”',
       'como.3t': '给客户的收据', 'como.3': '收据直接做好，用客户的语言。点一下，从你自己的 WhatsApp 发出。', 'como.3q': '“已记录 ✅”',
       'como.4t': '晚上看账', 'como.4': '卖了多少、收了多少、谁还欠钱。要报表，马上收到 PDF。', 'como.4q': '“发本周报表”',
       'painel.h2': '谁付了款，谁还欠款，一目了然',
-      'painel.p': '你在 WhatsApp 上记的每一笔，都会整齐地出现在电脑或手机上：销售、收款、谁逾期了、本周什么到期。',
+      'painel.p': '在 WhatsApp 里发送“发本周报表”。输入密码后，你会收到一份 PDF，列出销售额、收款和即将到期的款项。',
       'painel.aria': '示例面板：本周销售、收款和待催款客户',
       'painel.tit': '本周', 'painel.k1': '销售额', 'painel.k2': '已收款', 'painel.k3': '待收款', 'painel.k4': '已逾期',
       'painel.dias': '<span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span><span>日</span>',
-      'painel.c1': 'Wang · 5号到期', 'painel.c2': 'Rosa · 7号到期',
-      'ling.h2': '收据用客户的语言',
-      'ling.p': 'Rosa 的订单共 450 雷亚尔，分两期付款。选择语言，预览你可以发送的单据。',
+      'painel.c1': 'Wang · 5号到期', 'painel.c2': 'Paula · 7号到期',
+      'ling.h2': '用客户的语言生成送货单',
+      'ling.p': 'Rosa 已收到包，将分两期付款。选择语言查看示例。实际销售时，打开链接，通过自己的 WhatsApp 转发图片。',
       'ling.aria': '收据语言',
       'perg.h2': '你问，它就答',
       'perg.1p': '谁逾期了？', 'perg.1r': '<b>逾期客户</b><br>Wang：R$ 800,00<br>Rosa：R$ 350,00',
@@ -652,7 +792,7 @@ footer p{max-width:none}
       'reg.1t': '什么货都能记', 'reg.1': '包、服装、文具、玩具、钥匙扣、笔袋。新产品第一次卖时自动登记。',
       'reg.2t': '没有你的“是”，什么都不记', 'reg.2': '每笔销售和收款都先经过你确认。10分钟内可以撤销。',
       'reg.3t': '算账靠程序，不靠 AI', 'reg.3': '人工智能只负责听懂你说的话。合计、分期和余额都由程序精确到分计算。',
-      'reg.4t': '密码保护', 'reg.4': '看报表和在电脑上登录都要输入密码。别人拿到你的手机也看不到你的数字。',
+      'reg.4t': '密码保护', 'reg.4': '密码用于保护 WhatsApp 账户报表。请锁好手机，切勿透露密码。',
       'ind.h2': '认识还在用本子记账的人吗？',
       'ind.p': '隔壁档口的老板、供应商、在 Brás 做生意的亲戚。把 MadruGO 发给他，直接用他的语言。',
       'ind.zap': '通过 WhatsApp 发送', 'ind.copiar': '复制链接', 'ind.copiado': '已复制 ✅',
@@ -660,43 +800,43 @@ footer p{max-width:none}
       'fim.h2': '天亮了，账都记好了。',
       'fim.p': '想记录第一笔销售？通过 WhatsApp 联系我们，免费试用。',
       'fim.zap': '在 WhatsApp 上联系', 'fim.app': '或在电脑上打开应用', 'fim.msg': '你好！我想试用 MadruGO。',
-      'rodape': '专为在 25 de Março、Brás 和 Pari 做生产和批发的老板。',
+      'rodape': 'MadruGO，陪你早起做生意。',
       'ter.h2': '赊销款中可能有多少会逾期？', 'ter.sub': '一分钟估算。根据你选择的范围，在本机计算。',
-      'ter.q1': '你每个月卖多少？', 'ter.v1': '1万雷亚尔以内', 'ter.v2': '1万到3万', 'ter.v3': '3万到8万', 'ter.v4': '8万以上',
-      'ter.q2': '其中赊账或分期占多少？', 'ter.f1': '很少', 'ter.f2': '大约一半', 'ter.f3': '大部分', 'ter.f4': '几乎全部',
-      'ter.q3': '每10个赊账客户里，有几个拖欠？', 'ter.a1': '1个或没有', 'ter.a2': '2到3个', 'ter.a3': '4到5个', 'ter.a4': '6个以上',
-      'ter.q4': '勾选你已经在做的：', 'ter.k1': '每笔销售和收款当天就记下来', 'ter.k2': '知道上个月赚了多少', 'ter.k3': '每笔销售都给收据', 'ter.k4': '家里的钱和生意的钱分开',
-      'ter.vazio': '回答三个问题即可查看估算。',
-      'ter.ok': '生意很安全', 'ter.amb': '生意有风险', 'ter.out': '生意很危险',
+      'ter.q1': '1. 你每个月卖多少？', 'ter.v1': '1万雷亚尔以内', 'ter.v2': '1万到3万', 'ter.v3': '3万到8万', 'ter.v4': '8万以上',
+      'ter.q2': '2. 其中赊账或分期占多少？', 'ter.f1': '15%', 'ter.f2': '40%', 'ter.f3': '65%', 'ter.f4': '90%',
+      'ter.a5': '8或9个', 'ter.a6': '10',
+      'ter.q3': '3. 每10个赊账客户里，有几个拖欠？', 'ter.a1': '1个', 'ter.a2': '2到3个', 'ter.a3': '4到5个', 'ter.a4': '6或7个',
+      'ter.q4': '日常管理习惯（可选）', 'ter.k1': '每笔销售和收款当天就记下来', 'ter.k2': '知道上个月赚了多少', 'ter.k3': '每笔销售都给收据', 'ter.k4': '家里的钱和生意的钱分开',
+      'ter.vazio': '选择范围以查看估算。',
       'ter.parado': '每月约有 {m} 可能逾期。如果每月如此，', 'ter.ano': '全年逾期总额约为 {a}。',
       'ter.faz': 'MadruGO 帮你做到：',
-      'ter.x.anota': '<b>10秒记账</b>，卖货时在 WhatsApp 发条语音就行。', 'ter.x.lucro': '<b>每晚告诉你</b>进了多少、出了多少、剩了多少。',
-      'ter.x.recibo': '<b>签名收据</b>，用客户的语言。谁也不能说没收到货。', 'ter.x.separa': '<b>分开</b>生意的钱和家里的钱。',
-      'ter.x.cobra': '<b>每天早上提醒</b>该向谁收款，消息已经写好。', 'ter.x.tudo': '<b>你做得没错。</b>用 MadruGO 几秒钟就搞定，不用本子。',
+      'ter.x.anota': '当天记录每笔销售和收款。', 'ter.x.lucro': '月底核对收入和支出。',
+      'ter.x.recibo': '发送写明约定日期的单据。', 'ter.x.separa': '家庭和店铺的资金分开管理。',
+      'ter.x.cobra': '催款前先核对到期日。', 'ter.x.tudo': '每天收工后继续核对账目。',
       'ter.cta': '我要免费解决', 'ter.amigo': '把测试发给朋友',
-      'ter.nota': '假设每位客户的金额相近。逾期不代表最终损失。',
+      'ter.nota': '按各区间的参考值估算，假设每位客户的金额相近。逾期款项之后仍可收回。',
       'ter.msg': '你好！我用过计算器，想试试 MadruGO。',
       'ter.msgAmigo': '用 MadruGO 一分钟估算逾期金额。',
       'nos.selo': '我们也起早做生意', 'nos.p': '<b>MadruGO 诞生于一家给 25 de Março 和 Brás 供货的笔袋厂。</b>忙着发货的时候，我们得记下每笔生意，收工时还得知道谁没付清。',
       'hero.cta': '用 WhatsApp 免费试用', 'passo.1': '1 · 卖货的时候', 'passo.2': '2 · 晚上',
       'ter.intro': '赊账计算器',
       'como.lead': '忙的时候发条语音或文字就行。它先给你看汇总，等你回复<b>是</b>才记账。记错了？发“撤销”。',
-      title: 'MadruGO：用 WhatsApp 管好你的生意',
+      title: 'WhatsApp 销售与赊账管理 | MadruGO',
     },
   };
 
   // Recibo de exemplo, desenhado como o recibo de verdade do MadruGO, mas em texto (troca de língua na hora).
   const R = {
-    pt: { tit: 'Pedido de venda', emp: 'Bolsas da Ana', ext: 'quatrocentos e cinquenta reais', stamp: 'ENTREGUE', frase: 'Entregamos a Rosa a mercadoria abaixo, com pagamento em 2x.',
+    pt: { tit: 'Comprovante de entrega', emp: 'Bolsas da Ana', ext: 'quatrocentos e cinquenta reais', stamp: 'ENTREGUE', frase: 'Entregamos a Rosa a mercadoria abaixo, com pagamento em 2x.',
       g: [['CLIENTE', 'Rosa'], ['ENTREGUE EM', '08/12/2026'], ['ONDE', 'Brás'], ['PEÇAS', '10']], item: '10 bolsas pretas', parc: n => `${n}ª parcela`, tot: 'Total', pe: 'Anota, controla e resolve.' },
-    es: { tit: 'Pedido de venta', emp: 'Bolsas da Ana', ext: 'cuatrocientos cincuenta reales', stamp: 'ENTREGADO', frase: 'Entregamos a Rosa la mercadería detallada abajo, con pago en 2 cuotas.',
+    es: { tit: 'Comprobante de entrega', emp: 'Bolsas da Ana', ext: 'cuatrocientos cincuenta reales', stamp: 'ENTREGADO', frase: 'Entregamos a Rosa la mercadería detallada abajo, con pago en 2 cuotas.',
       g: [['CLIENTE', 'Rosa'], ['ENTREGADO EL', '08/12/2026'], ['LUGAR', 'Brás'], ['PIEZAS', '10']], item: '10 carteras negras', parc: n => `Cuota ${n}`, tot: 'Total', pe: 'Registra, controla y resuelve.' },
     zh: { tit: '送货单', emp: 'Bolsas da Ana', ext: '肆佰伍拾雷亚尔整', stamp: '已交货', frase: '已向Rosa交付以下货物，分2期付款。',
-      g: [['客户', 'Rosa'], ['交货日期', '08/12/2026'], ['地点', 'Brás'], ['件数', '10']], item: '10个 黑色包', parc: n => `第${n}期`, tot: '合计', pe: '记录、管理，轻松解决。' },
+      g: [['客户', 'Rosa'], ['交货日期', '08/12/2026'], ['地点', 'Brás'], ['件数', '10']], item: '10个黑色包', parc: n => `第${n}期`, tot: '合计', pe: '记录、管理，轻松解决。' },
   };
   const SOL = '<svg viewBox="0 0 64 56" aria-hidden="true"><circle cx="32" cy="18" r="9" fill="#FFB800"/><g stroke="#FFB800" stroke-width="3" stroke-linecap="round"><path d="M32 2v4M18 7l3 3M46 7l-3 3M12 18h4M48 18h4"/></g><path d="M4 50 20 24l12 16 12-16 16 26Z" fill="#0E1A3A"/><path d="M2 52h60" stroke="#FF6B2C" stroke-width="4" stroke-linecap="round"/></svg>';
   const recibo = l => { const r = R[l]; return `<div class="recibo" lang="${l === 'zh' ? 'zh-CN' : l}">
-    <div class="rc">${SOL}<div><b>${r.tit}</b><small>${r.emp}</small></div><div class="num">Nº P0042<br>08/12/2026</div></div>
+    <div class="rc">${SOL}<div><b>${r.tit}</b><small>${r.emp}</small></div><div class="num">Nº P0042<br><span>08/12/2026</span></div></div>
     <div class="faixa-v"><strong>R$ 450,00</strong><span>${r.ext}</span><div class="carimbo">${r.stamp}</div></div>
     <div class="corpo"><p class="frase">${r.frase}</p>
       <div class="grade">${r.g.map(([a, b]) => `<div><small>${a}</small><b>${b}</b></div>`).join('')}</div>
@@ -708,25 +848,46 @@ footer p{max-width:none}
 
   const LANG = { pt: 'pt-BR', es: 'es', zh: 'zh-CN' };
   let atual = 'pt';
-  const link = l => SITE + (l === 'pt' ? '/' : '/?l=' + l);
+  const link = l => SITE + '/?l=' + l;
   function aplicar(l) {
-    if (!T[l]) l = 'pt';
+    if (!Object.prototype.hasOwnProperty.call(T, l)) l = 'pt';
     atual = l;
     const t = T[l];
     document.documentElement.lang = LANG[l];
     document.title = t.title;
+    document.querySelector('meta[name="description"]').content = t.desc;
     document.querySelectorAll('[data-i]').forEach(el => { const v = t[el.dataset.i]; if (v != null) el.innerHTML = v; });
     document.querySelectorAll('[data-i-aria]').forEach(el => { const v = t[el.dataset.iAria]; if (v != null) el.setAttribute('aria-label', v); });
     document.querySelectorAll('[data-lang]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === l)));
     document.querySelectorAll('[data-manual]').forEach(a => a.href = '/manual/' + (l === 'pt' ? '' : '?l=' + l));
-    document.querySelector('[data-recibo="site"]').innerHTML = recibo(l);
+    atualizarDemo();
     mostrarRecibo(l);
     document.querySelectorAll('[data-cta]').forEach(a => a.href = whatsapp(t['fim.msg']));
+    document.querySelector('.cta-topo').textContent = matchMedia('(max-width:560px)').matches ? t['hero.cta'] : 'WhatsApp';
     document.getElementById('indicar-zap').href = 'https://wa.me/?text=' + encodeURIComponent(t['ind.msg'] + link(l));
     try { localStorage.setItem('madrugo-lingua', l); } catch (e) {}
     if (typeof termometro === 'function' && document.getElementById('ter-res')) termometro();
   }
+  let etapa = 0;
+  const simular = document.getElementById('simular');
+  function atualizarDemo() {
+    const demo = document.getElementById('demo');
+    demo.querySelector('.aviso').hidden = etapa !== 0;
+    demo.querySelector('.f2').hidden = etapa !== 1;
+    demo.querySelector('.saldo').hidden = etapa !== 2;
+    simular.textContent = T[atual][['demo.go', 'demo.ok', 'demo.again'][etapa]];
+    demo.classList.toggle('enviou', etapa === 1);
+  }
+  simular.addEventListener('click', () => {
+    etapa = (etapa + 1) % 3;
+    atualizarDemo();
+    if (etapa === 2) document.querySelector('.saldo a').focus({preventScroll:true});
+    if (simular.getBoundingClientRect().bottom > innerHeight - 85)
+      simular.scrollIntoView({block:'center'});
+  });
   function mostrarRecibo(l) {
+    document.getElementById('mostrar-exemplo').href = 'https://wa.me/?text=' +
+      encodeURIComponent(T[l]['demo.msg'] + link(l) + '#demo');
     document.querySelector('[data-recibo="vitrine"]').innerHTML = recibo(l);
     document.querySelectorAll('[data-rec]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.rec === l)));
   }
@@ -742,30 +903,36 @@ footer p{max-width:none}
   const brl = v => 'R$ ' + Math.round(v).toLocaleString('pt-BR');
   function termometro() {
     const t = T[atual], el = document.getElementById('ter-res');
-    if (TER.venda == null || TER.fiado == null || TER.atraso == null) { el.innerHTML = `<p>${t['ter.vazio']}</p>`; return null; }
+    if (TER.venda == null || TER.fiado == null || (TER.fiado > 0 && TER.atraso == null)) { el.innerHTML = `<p>${t['ter.vazio']}</p>`; return null; }
     const hab = [...document.querySelectorAll('#termometro [data-h]')];
     const sim = hab.filter(h => h.checked).length;
-    const mes = Math.round(TER.venda * TER.fiado * TER.atraso / 100) * 100, ano = mes * 12; // "cerca de": arredonda na centena
-    const pts = sim * 20 + ({ 0.1: 20, 0.25: 14, 0.45: 7, 0.65: 0 })[TER.atraso];
-    const nivel = pts >= 70 ? 'ok' : pts >= 40 ? 'amb' : 'out';
-    const cor = { ok: '#1FAF6B', amb: '#F59E0B', out: '#E5484D' }[nivel];
+    const atraso = TER.fiado ? TER.atraso : 0;
+    const mes = Math.round(TER.venda * TER.fiado * atraso), ano = mes * 12;
+    const base = [brl(TER.venda), Math.round(100 * TER.fiado) + '%', Math.round(100 * atraso) + '%'].join(' × ');
     const faltas = hab.filter(h => !h.checked).map(h => 'ter.x.' + h.dataset.h);
-    if (TER.atraso >= 0.25) faltas.push('ter.x.cobra');
+    if (atraso >= 0.25) faltas.push('ter.x.cobra');
     const itens = (faltas.length ? faltas : ['ter.x.tudo']).map(k => `<li>${t[k]}</li>`).join('');
     const cta = whatsapp(t['ter.msg']);
     const amigo = 'https://wa.me/?text=' + encodeURIComponent(t['ter.msgAmigo'] + link(atual) + '#termometro');
-    el.innerHTML = `<div class="luz" style="--c:${cor}"><i>${pts}</i><b>${t['ter.' + nivel]}</b></div>
-      <p class="parado">${t['ter.parado'].replace('{m}', `<b>${brl(mes)}</b>`)}<strong>${t['ter.ano'].replace('{a}', `<span class="ano-v">${brl(ano)}</span>`)}</strong></p>
-      <p>${t['ter.faz']}</p><ul class="falta">${itens}</ul>
-      <div class="botoes"><a class="botao" href="${cta}">${t['hero.cta']}</a><a class="amigo" href="${amigo}" target="_blank" rel="noopener">${t['ter.amigo']}</a></div>
-      <p class="nota">${t['ter.nota']}</p>`;
-    const av = el.querySelector('.ano-v');
-    if (av && ano !== termometro.ultimo) { termometro.ultimo = ano; contar(av, ano, brl); }
-    return { nivel, pts, mes, ano };
+    const resultado = mes ? t['ter.parado'].replace('{m}', `<b>${brl(mes)}</b>`) +
+      `<strong>${t['ter.ano'].replace('{a}', brl(ano))}</strong>` : `<b>R$ 0</b> · ${t['ter.zero']}`;
+    el.innerHTML = `<p class="parado">${resultado}</p>
+      <p class="nota">${t['ter.base']}<br>${base} ≈ ${brl(mes)}<br>${t['ter.nota']}</p>
+      <p><b>${t['ter.tips']}</b> · ${sim}/4</p><ul class="falta">${itens}</ul>
+      <div class="botoes"><a class="botao" href="${cta}">${t['hero.cta']}</a><a class="amigo" href="${amigo}" target="_blank" rel="noopener">${t['ter.amigo']}</a></div>`;
+    return { mes, ano };
   }
   document.querySelectorAll('#termometro [data-q]').forEach(g => g.addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
     TER[g.dataset.q] = +b.dataset.v;
+    if (g.dataset.q === 'fiado') {
+      const grupo = document.querySelector('[data-q="atraso"]');
+      grupo.hidden = document.getElementById('q3').hidden = TER.fiado === 0;
+      if (grupo.hidden) {
+        TER.atraso = null;
+        grupo.querySelectorAll('button').forEach(btn => btn.setAttribute('aria-pressed', 'false'));
+      }
+    }
     g.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
     termometro();
   }));
@@ -773,29 +940,24 @@ footer p{max-width:none}
   window.__termometro = termometro;
   window.__T = T;
 
-  // ---------- Animações (GSAP): só 3 momentos; sem GSAP ou com "reduzir movimento", mostra direto ----------
-  const mexe = () => window.gsap && !matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function contar(el, alvo, fmt) {
-    if (!mexe()) { el.textContent = fmt(alvo); return; }
-    const o = { v: 0 }; gsap.to(o, { v: alvo, duration: 1.1, ease: 'power2.out', onUpdate: () => { el.textContent = fmt(o.v); } });
-  }
-  const quandoAparecer = (el, fn) => {
-    if (!el) return;
-    if (!('IntersectionObserver' in window)) return fn();
-    const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { io.disconnect(); fn(); } }, { threshold: .4 });
-    io.observe(el);
-  };
-  window.addEventListener('load', () => {
-
-    quandoAparecer(document.querySelector('.painel .barras'), () => {
-      if (mexe()) gsap.from('.painel .barras div', { scaleY: 0, transformOrigin: '50% 100%', duration: .7, ease: 'power3.out', stagger: .07 });
+  const barras = document.querySelector('.painel .barras');
+  if (barras && 'IntersectionObserver' in window) {
+    const io = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) return;
+      barras.classList.add('visivel');
+      io.disconnect();
     });
-  });
+    io.observe(barras);
+  }
 
   let inicial = new URLSearchParams(location.search).get('l');
   if (!inicial) { try { inicial = localStorage.getItem('madrugo-lingua'); } catch (e) {} }
   if (!inicial) { const n = (navigator.language || '').toLowerCase(); inicial = n.startsWith('es') ? 'es' : n.startsWith('zh') ? 'zh' : 'pt'; }
   aplicar(inicial);
+  const compacto = matchMedia('(max-width:560px)');
+  compacto.addEventListener?.('change', () => {
+    document.querySelector('.cta-topo').textContent = compacto.matches ? T[atual]['hero.cta'] : 'WhatsApp';
+  });
   // No celular, exiba o atalho fixo só depois da chamada principal.
   if ('IntersectionObserver' in window) {
     const topo = document.querySelector('.barra-topo');
@@ -803,6 +965,12 @@ footer p{max-width:none}
       topo.classList.toggle('rolou', entrada.boundingClientRect.bottom <= 69);
     }, {rootMargin: '-68px 0px 0px 0px'});
     atalho.observe(document.querySelector('.abre [data-cta]'));
+    const blocos = new Set();
+    const evitarSobreposicao = new IntersectionObserver(entradas => {
+      entradas.forEach(e => e.isIntersecting ? blocos.add(e.target) : blocos.delete(e.target));
+      topo.classList.toggle('sem-atalho', blocos.size > 0);
+    });
+    document.querySelectorAll('#termometro,#comecar,#demo,.acoes-recibo').forEach(el => evitarSobreposicao.observe(el));
   }
 })();
 </script>
